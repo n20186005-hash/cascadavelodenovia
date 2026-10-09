@@ -10,6 +10,10 @@
   var metaDesc = document.querySelector('meta[name="description"]');
 
   function getLang() {
+    /* URL por ruta: /en/ y /zh/ definen el idioma por defecto de esa página. */
+    var path = location.pathname;
+    if (/^\/en\/?/.test(path)) return "en";
+    if (/^\/zh\/?/.test(path)) return "zh";
     var url = new URL(location.href);
     var fromUrl = url.searchParams.get("lang");
     if (fromUrl && LANGS.indexOf(fromUrl) !== -1) return fromUrl;

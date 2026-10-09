@@ -1,8 +1,8 @@
 /* Diccionario de traducciones (es = contenido estático del HTML) */
 window.CVDN_I18N = (function () {
   var zh = {
-    _title: "Cascada Velo de Novia（巴耶-德布拉沃）｜游览指南、开放时间与交通",
-    _desc: "了解墨西哥州巴耶-德布拉沃的新娘面纱瀑布（Cascada Velo de Novia）：观景点、费用、开放时间、实时天气、地图与游览建议。",
+    _title: "Cascada Velo de Novia（巴耶-德布拉沃，阿万多罗）｜游览指南、开放时间与交通",
+    _desc: "了解墨西哥州巴耶-德布拉沃（阿万多罗）的新娘面纱瀑布（Cascada Velo de Novia）：观景点、费用、开放时间、实时天气、地图与游览建议。",
     nav_about: "关于景点",
     nav_weather: "天气",
     nav_arrive: "交通指南",
@@ -15,7 +15,7 @@ window.CVDN_I18N = (function () {
     cta_weather: "查看实时天气",
     cta_map: "怎么去 + 地图",
     chip_rating: "评分",
-    chip_reviews: "（7,436 条点评）",
+    chip_reviews: "（7,448 条点评）",
     chip_height: "落差",
     chip_hours: "开放时间",
     chip_cost: "门票",
@@ -23,6 +23,7 @@ window.CVDN_I18N = (function () {
     chip_type: "类型",
     chip_type_val: "天然观景台 / 瀑布",
     hero_note: "*入园通常免费，停车与自愿维护费请见下文。",
+    hero_verify: "入园与费用信息已于 2026 年 10 月核实；出行前请在市政官方门户再次确认开放时间与收费。",
     k_weather: "出发前先看天气",
     h_weather: "新娘面纱瀑布的天气与气候",
     w_lead: "景区实时天气与 7 天预报，并附实用建议：穿什么、带什么、何时适合步行游览。",
@@ -165,8 +166,8 @@ window.CVDN_I18N = (function () {
   };
 
   var en = {
-    _title: "Cascada Velo de Novia (Valle de Bravo) – Visitor Guide, Hours & How to Get There",
-    _desc: "Everything about Cascada Velo de Novia (Bride's Veil Waterfall) in Valle de Bravo, State of Mexico: viewpoints, costs, hours, live weather, map and visit tips.",
+    _title: "Cascada Velo de Novia in Valle de Bravo (Avándaro) – Visitor Guide, Hours & How to Get There",
+    _desc: "Everything about Cascada Velo de Novia (Bride's Veil Waterfall) in Valle de Bravo (Avándaro), State of Mexico: viewpoints, costs, hours, live weather, map and visit tips.",
     nav_about: "About",
     nav_weather: "Weather",
     nav_arrive: "Getting there",
@@ -179,7 +180,7 @@ window.CVDN_I18N = (function () {
     cta_weather: "Live weather",
     cta_map: "How to get there + map",
     chip_rating: "Rating",
-    chip_reviews: "(7,436 reviews)",
+    chip_reviews: "(7,448 reviews)",
     chip_height: "Drop height",
     chip_hours: "Opening hours",
     chip_cost: "Entry",
@@ -187,6 +188,7 @@ window.CVDN_I18N = (function () {
     chip_type: "Type",
     chip_type_val: "Natural viewpoint / waterfall",
     hero_note: "*Free park entry; voluntary maintenance donation and parking fees apply – see below.",
+    hero_verify: "Access and fee information verified in October 2026. Confirm hours and rates on the municipality's official portal before travelling.",
     k_weather: "Plan ahead",
     h_weather: "Weather at Cascada Velo de Novia",
     w_lead: "Current conditions and a 7-day forecast for the falls, with practical tips on what to wear, what to bring and when to postpone your hike.",

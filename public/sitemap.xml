@@ -1,9 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://cascadavelodenovia.com/</loc>
-    <lastmod>2026-09-08</lastmod>
+    <lastmod>2026-10-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cascadavelodenovia.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cascadavelodenovia.com/en/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://cascadavelodenovia.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cascadavelodenovia.com/" />
+  </url>
+  <url>
+    <loc>https://cascadavelodenovia.com/en/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cascadavelodenovia.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cascadavelodenovia.com/en/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://cascadavelodenovia.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cascadavelodenovia.com/" />
+  </url>
+  <url>
+    <loc>https://cascadavelodenovia.com/zh/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cascadavelodenovia.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cascadavelodenovia.com/en/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://cascadavelodenovia.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cascadavelodenovia.com/" />
+  </url>
+  <url>
+    <loc>https://cascadavelodenovia.com/como-llegar/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cascadavelodenovia.com/como-llegar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cascadavelodenovia.com/como-llegar/" />
+  </url>
+  <url>
+    <loc>https://cascadavelodenovia.com/horarios-y-costos/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cascadavelodenovia.com/horarios-y-costos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cascadavelodenovia.com/horarios-y-costos/" />
+  </url>
+  <url>
+    <loc>https://cascadavelodenovia.com/senderismo-y-miradores/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cascadavelodenovia.com/senderismo-y-miradores/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cascadavelodenovia.com/senderismo-y-miradores/" />
+  </url>
+  <url>
+    <loc>https://cascadavelodenovia.com/mejor-epoca-para-visitar/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cascadavelodenovia.com/mejor-epoca-para-visitar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cascadavelodenovia.com/mejor-epoca-para-visitar/" />
+  </url>
+  <url>
+    <loc>https://cascadavelodenovia.com/que-ver-cerca/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cascadavelodenovia.com/que-ver-cerca/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cascadavelodenovia.com/que-ver-cerca/" />
   </url>
 </urlset>

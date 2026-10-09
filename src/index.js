@@ -125,6 +125,16 @@ async function handleWeather() {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const hostname = url.hostname;
+
+    // Redirección 308 de www -> dominio raíz (canonical sin www), para
+    // consolidar la versión preferida ante Google y evitar contenido duplicado.
+    if (hostname.startsWith("www.")) {
+      const target = new URL(request.url);
+      target.hostname = hostname.slice(4);
+      return Response.redirect(target.toString(), 308);
+    }
+
     const method = request.method;
 
     if (method === "OPTIONS") {
@@ -139,8 +149,27 @@ export default {
     }
 
     // Solicitudes de rutas amigables (no corresponden a un archivo estático):
-    // se devuelve index.html para que el enrutado del cliente funcione.
+    // se intenta servir primero un index de directorio existente (p. ej.
+    // /como-llegar -> /como-llegar/index.html) y, si no existe, se devuelve
+    // index.html para que el enrutado del cliente funcione.
     if (method === "GET" && !/\.\w{1,8}$/.test(url.pathname)) {
+      const p = url.pathname;
+      const candidates = p.endsWith("/")
+        ? [p + "index.html"]
+        : [p + "/index.html", p + "/"];
+      for (const c of candidates) {
+        try {
+          const a = await env.ASSETS.fetch(new URL(c, url.origin));
+          if (a && a.status === 200) {
+            return new Response(a.body, {
+              status: 200,
+              headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=3600", "X-Robots-Tag": "index,follow" },
+            });
+          }
+        } catch (_) {
+          /* la ruta no existe como archivo estático */
+        }
+      }
       const asset = await env.ASSETS.fetch(new URL("/index.html", url.origin));
       const html = await asset.text();
       return new Response(html, {

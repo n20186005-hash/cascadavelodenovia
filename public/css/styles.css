@@ -209,6 +209,32 @@ a:hover { color: var(--accent); }
 .chip small { color: var(--muted); }
 .hero-note { font-size: 13px; margin: 12px 0 0; color: #e7f6f0; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
 
+/* ---------- Subpáginas ---------- */
+.subhero {
+  background: linear-gradient(135deg, var(--teal) 0%, var(--teal-2) 100%);
+  color: #fff;
+  padding: 86px 0 38px;
+}
+.subhero .crumbs ol { color: #d9f2ea; }
+.subhero .crumbs a { color: #fff; }
+.subhero h1 { margin: 0; font-size: clamp(28px, 4.4vw, 46px); line-height: 1.14; letter-spacing: 0.3px; }
+.subhero .subhero-lead { margin: 12px 0 0; max-width: 780px; font-size: clamp(15px, 2vw, 18px); color: #e7f6f0; }
+.subnav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.subnav a {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 999px;
+  transition: background 0.2s;
+}
+.subnav a:hover { background: rgba(255, 255, 255, 0.3); color: #fff; }
+.rel-card a { color: var(--teal); text-decoration: none; }
+.rel-card a:hover { color: var(--accent); }
+
 /* ---------- Secciones ---------- */
 .section { padding: 64px 0; }
 .section-alt { background: #efe9db; }
