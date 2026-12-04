@@ -31,6 +31,10 @@ outing_labels = {
     'zh': ('跨镇游览', '半日游', '一日游'),
 }
 related_places = {
+    'museo-mineria-el-oro': ['teatro-juarez-el-oro'],
+    'teatro-juarez-el-oro': ['museo-mineria-el-oro'],
+    'nevado-de-toluca': ['piedra-herrada'],
+    'bosencheve': ['el-capulin'],
     'museo-arte-popular': ['jardin-central', 'mercado-de-artesanias', 'centro-regional-cultura'],
     'centro-regional-cultura': ['museo-pagaza', 'museo-arte-popular'],
     'salto-de-chihuahua': ['cascada-el-salto', 'corral-de-piedra'],

@@ -123,5 +123,73 @@
       "Access to the reserve’s viewing areas requires a ticket and a local guide. Check whether El Capulín is open on your date before planning a full-day trip.",
       "进入保护区的观蝶区域需购票并由当地向导带领。安排一日游前，先查询埃尔卡普林入口在计划到访日期是否开放。"
     ]
+  },
+  "bosencheve": {
+    "place": "Laguna Larga, Villa de Allende, Estado de México",
+    "trip": "full",
+    "photo": "https://commons.wikimedia.org/wiki/File:Parque_bosencheve.jpg",
+    "source": "https://descubreanp.conanp.gob.mx/es/conanp/ANP?suri=17",
+    "details": [
+      "Parque nacional de jurisdicción federal, decretado en 1940. Usa Laguna Larga como destino para el paseo, en lugar de navegar al centro del área protegida.",
+      "A federally protected national park established in 1940. Set the route destination to Laguna Larga for the lakeside visit.",
+      "这座联邦国家公园于 1940 年设立。湖边游览请把导航终点设为长湖。"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=Laguna+Larga+Parque+Nacional+Bosencheve+Villa+de+Allende"
+  },
+  "el-ocotal": {
+    "place": "Timilpan, Estado de México",
+    "trip": "full",
+    "photo": "https://www.milenio.com/politica/comunidad/parque-recreativo-el-ocotal-timilpan-edomex-actividades-y-atracciones",
+    "source": "https://cepanaf.edomex.gob.mx/zoologico_el_ocotal",
+    "details": [
+      "La CEPANAF identifica el acceso desde la carretera Atlacomulco–Jilotepec, con desviación en el km 14. Consulta allí los horarios del centro de conservación.",
+      "CEPANAF identifies the approach from the Atlacomulco–Jilotepec road, turning off at km 14. Check current hours for the conservation centre.",
+      "墨西哥州自然公园与动物管理委员会（CEPANAF）给出的路线从阿特拉科穆尔科—希洛特佩克公路第 14 公里转入。动物保护中心的开放时间可向园方查询。"
+    ]
+  },
+  "centro-ceremonial-mazahua": {
+    "place": "Santa Ana Nichi, San Felipe del Progreso, Estado de México",
+    "trip": "full",
+    "photo": "https://tolucalabellacd.com/2023/06/29/donde-ir/guia-para-llegar-y-disfrutar-al-maximo-del-centro-ceremonial-mazahua-070195/",
+    "source": "https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/gct/2022/nov011.pdf#page=146",
+    "details": [
+      "Área protegida estatal en un bosque de pino, adscrita a la CEPANAF. Consulta el acceso al museo y el calendario ceremonial antes de salir.",
+      "A state protected area in a pine forest under CEPANAF. Check museum access and the ceremonial calendar before setting out.",
+      "这座州级保护区位于松林中，由 CEPANAF 管理。出发前先查博物馆开放情况和仪式安排。"
+    ]
+  },
+  "nevado-de-toluca": {
+    "place": "Parque de los Venados, Estado de México",
+    "trip": "full",
+    "photo": "https://descubro.mx/tag/nevado-de-toluca/",
+    "source": "https://descubreanp.conanp.gob.mx/swb/conanp/ANP?suri=116",
+    "details": [
+      "La CONANP publica martes a domingo de 08:00 a 15:00, con entrada de MXN 125. Consulta la operación del día y el costo del traslado interno en el acceso.",
+      "CONANP lists Tuesday to Sunday, 08:00–15:00, and MXN 125 admission. Check same-day access and internal transport charges at the gate.",
+      "墨西哥国家自然保护区委员会（CONANP）列出的开放时间为周二至周日 08:00–15:00，门票 125 墨西哥比索。当天通行和园内接驳费用可在入口查询。"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+de+los+Venados+Nevado+de+Toluca"
+  },
+  "museo-mineria-el-oro": {
+    "place": "Colonia El Carmen, El Oro, Estado de México",
+    "trip": "full",
+    "photo": "https://visitmexico.com/en/destino/2688/museo-estatal-de-mineria",
+    "source": "https://visitmexico.com/en/destino/2688/museo-estatal-de-mineria",
+    "details": [
+      "Añade el museo a la excursión de día completo a El Oro. Consulta el acceso a las salas y el horario de la visita antes de salir.",
+      "Include the museum in a full-day trip to El Oro. Check gallery access and opening hours before setting out.",
+      "把博物馆排进埃尔奥罗一日游。出发前先查展厅开放情况和当天参观时间。"
+    ]
+  },
+  "teatro-juarez-el-oro": {
+    "place": "Avenida Juárez s/n, Centro, El Oro, 50600",
+    "trip": "full",
+    "photo": "https://www.eluniversaledomex.com.mx/turismo-y-diversion/el-oro-conserva-su-esencia-minera-y-celebra-13-anos-como-pueblo-magico/",
+    "source": "https://sic.cultura.gob.mx/ficha.php?table=teatro&table_id=58",
+    "details": [
+      "Recinto del Ayuntamiento de El Oro. Consulta el acceso al interior y la cartelera en el 711 125 08 82.",
+      "The theatre is run by El Oro’s municipal government. Call 711 125 08 82 for interior access and the programme.",
+      "剧院由埃尔奥罗市政府运营。室内参观和演出安排可致电 711 125 08 82 查询。"
+    ]
   }
 }
