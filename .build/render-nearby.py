@@ -23,7 +23,7 @@ photo_credits = {
     'museo-arqueologico': 'https://diarioportal.com/nacional/2023-06-11-lanzate-a-un-viaje-arqueologico-y-descubre-tierra-fertil-en-valle-de-bravo',
     'maranatha': 'https://www.tripadvisor.co.uk/Attraction_Review-g499427-d8504869-Reviews-Carmel_Maranatha-Valle_de_Bravo_Central_Mexico_and_Gulf_Coast.html',
 }
-downtown = {'jardin-central', 'mercado-municipal', 'museo-pagaza', 'parroquia', 'museo-arqueologico', 'lago-avandaro', 'santa-maria-ahuacatlan', 'mercado-de-artesanias', 'museo-arte-popular', 'el-pino', 'alameda-bicentenario'}
+downtown = {'jardin-central', 'mercado-municipal', 'museo-pagaza', 'parroquia', 'museo-arqueologico', 'lago-avandaro', 'santa-maria-ahuacatlan', 'mercado-de-artesanias', 'museo-arte-popular', 'el-pino', 'alameda-bicentenario', 'centro-regional-cultura'}
 practical = json.loads((root / '.build/nearby-practical.json').read_text())
 outing_labels = {
     'es': ('Excursiones a otros municipios', 'Media jornada', 'Día completo'),
@@ -31,7 +31,11 @@ outing_labels = {
     'zh': ('跨镇游览', '半日游', '一日游'),
 }
 related_places = {
-    'museo-arte-popular': ['jardin-central', 'mercado-de-artesanias'],
+    'museo-arte-popular': ['jardin-central', 'mercado-de-artesanias', 'centro-regional-cultura'],
+    'centro-regional-cultura': ['museo-pagaza', 'museo-arte-popular'],
+    'salto-de-chihuahua': ['cascada-el-salto', 'corral-de-piedra'],
+    'el-capulin': ['piedra-herrada'],
+    'piedra-herrada': ['el-capulin'],
     'jardin-central': ['museo-arte-popular'],
     'el-pino': ['santa-maria-ahuacatlan', 'alameda-bicentenario'],
     'santa-maria-ahuacatlan': ['el-pino', 'alameda-bicentenario'],

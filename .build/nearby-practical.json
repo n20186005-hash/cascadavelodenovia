@@ -91,5 +91,37 @@
       "A municipal recreation space. Add it as a break on a lakeside outing and allow time to walk back into the centre.",
       "这里是市政公共游憩空间，可作为湖边散步的休息点，再预留步行回镇中心的时间。"
     ]
+  },
+  "centro-regional-cultura": {
+    "place": "Calle De Manuel s/n, Valle de Bravo, 51200",
+    "photo": "https://www.mexicoescultura.com/recinto/57345/centro-regional-de-cultura-joaquin-arcadio-pagaza.html",
+    "source": "https://mexicoescultura.com/recinto/57345/centro-regional-de-cultura-joaquin-arcadio-pagaza.html",
+    "details": [
+      "México es Cultura indica lunes a sábado, 09:00–18:00. Teléfono del recinto: 726 262 4947. Las actividades pueden tener un horario propio.",
+      "México es Cultura lists Monday to Saturday, 09:00–18:00. Venue phone: 726 262 4947. Individual events can have their own hours.",
+      "墨西哥文化活动目录列出周一至周六 09:00–18:00，场地电话 726 262 4947。具体活动按各自场次安排。"
+    ]
+  },
+  "salto-de-chihuahua": {
+    "place": "Ixtapan del Oro y Donato Guerra, Estado de México",
+    "trip": "full",
+    "photo": "https://visitmexico.com/es/destino/18185/esparque-estatal-el-salto-de-chihuahuaensalto-de-chihuahua",
+    "source": "https://visitmexico.com/es/destino/18185/esparque-estatal-el-salto-de-chihuahuaensalto-de-chihuahua",
+    "details": [
+      "Reserva un día desde Valle de Bravo. El parque abarca dos municipios y es una salida distinta de la cascada El Salto del río El Molino. Consulta el acceso y la tarifa en el parque.",
+      "Allow a full day from Valle de Bravo. This park spans two municipalities and is a separate outing from El Salto waterfall on the El Molino river. Ask the park about access and fees.",
+      "从巴耶德布拉沃出发建议留一整天。公园横跨两座市镇，与埃尔莫利诺河上的埃尔萨尔托瀑布是两处景点。入园路线和费用向园方查询。"
+    ]
+  },
+  "el-capulin": {
+    "place": "El Capulín, Donato Guerra, Estado de México",
+    "trip": "full",
+    "photo": "https://marcocastrophoto.blogspot.com/2012/01/santuario-de-la-mariposa-monarca-donato.html",
+    "source": "https://conanp.gob.mx/conanp/dominios/rbmonarca/reglamentos.php",
+    "details": [
+      "El acceso a las zonas de observación de la reserva es con boleto y guía local. Consulta la apertura de El Capulín para tu fecha antes de organizar una excursión de día completo.",
+      "Access to the reserve’s viewing areas requires a ticket and a local guide. Check whether El Capulín is open on your date before planning a full-day trip.",
+      "进入保护区的观蝶区域需购票并由当地向导带领。安排一日游前，先查询埃尔卡普林入口在计划到访日期是否开放。"
+    ]
   }
 }
