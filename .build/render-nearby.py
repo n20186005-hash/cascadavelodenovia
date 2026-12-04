@@ -31,8 +31,12 @@ outing_labels = {
     'zh': ('跨镇游览', '半日游', '一日游'),
 }
 related_places = {
-    'museo-mineria-el-oro': ['teatro-juarez-el-oro'],
-    'teatro-juarez-el-oro': ['museo-mineria-el-oro'],
+    'museo-mineria-el-oro': ['teatro-juarez-el-oro', 'presa-brockman'],
+    'teatro-juarez-el-oro': ['museo-mineria-el-oro', 'palacio-municipal-el-oro'],
+    'palacio-municipal-el-oro': ['teatro-juarez-el-oro', 'presa-brockman'],
+    'presa-brockman': ['museo-mineria-el-oro'],
+    'museo-hermanos-lopez-rayon': ['santuario-carmen-tlalpujahua'],
+    'santuario-carmen-tlalpujahua': ['museo-hermanos-lopez-rayon'],
     'nevado-de-toluca': ['piedra-herrada'],
     'bosencheve': ['el-capulin'],
     'museo-arte-popular': ['jardin-central', 'mercado-de-artesanias', 'centro-regional-cultura'],
@@ -138,7 +142,7 @@ for i, (lang, labels) in enumerate(languages.items()):
             info_rows += f'<dt>{official}</dt><dd>{office_link}</dd>'
         related = ''.join(
             f'<li><a href="{hub}{other}/">{escape(names_by_slug[other][i])}</a></li>'
-            for other in related_places.get(slug, [])
+            for other in related_places.get(slug, []) if other in names_by_slug
         )
         nearby_section = section(nearby, f'<ul>{related}</ul>') if related else ''
         body = f"""<!doctype html>

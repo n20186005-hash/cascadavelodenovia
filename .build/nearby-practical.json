@@ -191,5 +191,49 @@
       "The theatre is run by El Oro’s municipal government. Call 711 125 08 82 for interior access and the programme.",
       "剧院由埃尔奥罗市政府运营。室内参观和演出安排可致电 711 125 08 82 查询。"
     ]
+  },
+  "palacio-municipal-el-oro": {
+    "place": "Centro, El Oro, Estado de México",
+    "trip": "full",
+    "photo": "https://visitmexico.com/es/destino/1964/el-oro-de-hidalgo",
+    "source": "https://copladem.edomex.gob.mx/sites/copladem.edomex.gob.mx/files/files/pdf/Planes%20y%20programas/Mpales-2022-2024/OroEl_PDM_2022-2024.pdf#page=158",
+    "details": [
+      "Inaugurado en 1910, el edificio es sede municipal. Consulta en la entrada cuándo se puede pasar al pórtico.",
+      "Opened in 1910, the building houses the municipal government. Ask at the entrance when the portico is open to visitors.",
+      "建筑于 1910 年启用，现为市政府办公地点。门廊参观时间可在入口查询。"
+    ]
+  },
+  "presa-brockman": {
+    "place": "El Oro, Estado de México",
+    "trip": "full",
+    "photo": "https://www.gob.mx/sectur/articulos/el-oro-estado-de-mexico",
+    "source": "https://www.eloromexico.gob.mx/GACETAS/2019/Gaceta87PlanMarkTur.pdf#page=15",
+    "details": [
+      "Para la salida desde Valle de Bravo, reserva un día si vas a combinar la presa con el centro de El Oro. Consulta acceso y tarifas al llegar.",
+      "Allow a day from Valle de Bravo if you plan to combine the reservoir with central El Oro. Ask about access and fees on arrival.",
+      "从巴耶德布拉沃出发，若要同时走水库和埃尔奥罗老城，建议留一整天。开放区域和收费可在现场查询。"
+    ]
+  },
+  "museo-hermanos-lopez-rayon": {
+    "place": "Torbellinos s/n, Centro, Tlalpujahua de Rayón, Michoacán",
+    "trip": "full",
+    "photo": "https://commons.wikimedia.org/wiki/File:Museo_Hermanos_L%C3%B3pez_Ray%C3%B3n.jpg",
+    "source": "https://sic.cultura.gob.mx/ficha.php?estado_id=16&table=museo&table_id=1074",
+    "details": [
+      "Lo administra el Patronato del Museo Hermanos López Rayón, A.C. El directorio cultural indica martes a domingo, 10:00–14:00 y 16:00–18:00.",
+      "The López Rayón Brothers Museum Trust operates the museum. The national cultural directory lists Tuesday to Sunday, 10:00–14:00 and 16:00–18:00.",
+      "博物馆由洛佩斯·拉永兄弟博物馆理事会管理。墨西哥文化目录列出的参观时段为周二至周日 10:00–14:00、16:00–18:00。"
+    ]
+  },
+  "santuario-carmen-tlalpujahua": {
+    "place": "Centro, Tlalpujahua de Rayón, Michoacán",
+    "trip": "full",
+    "photo": "https://www.magiaxploratours.com/pueblos-magicos.html",
+    "source": "https://www.inah.gob.mx/foto-del-dia/santuario-de-nuestra-senora-del-carmen-tlalpujahua-el-lenguaje-del-ornamento",
+    "details": [
+      "Es un santuario en uso. Combina la visita con el museo de los hermanos Rayón y consulta en la entrada el horario de culto.",
+      "The shrine is an active place of worship. Pair it with the López Rayón Brothers Museum and check the service schedule at the entrance.",
+      "这里仍举行宗教活动，可与洛佩斯·拉永兄弟博物馆串成老城步行线。礼仪时间可在入口查看。"
+    ]
   }
 }
