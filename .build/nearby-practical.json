@@ -1,0 +1,34 @@
+{
+  "santa-maria-ahuacatlan": {
+    "place": "Santa María Ahuacatlán, Valle de Bravo",
+    "photo": "https://airial.travel/attractions/mexico/valle-de-bravo/templo-de-santa-mar%C3%ADa-ahuacatl%C3%A1n-black-christ-MDAtu84P",
+    "source": "https://turismo.valledebravo.gob.mx/index-ingles.html",
+    "details": ["Templo de culto en el barrio de Santa María Ahuacatlán. Para visitar el interior, consulta el horario de culto en la entrada.", "An active church in Santa María Ahuacatlán. Check the service schedule at the entrance before visiting the interior.", "礼拜堂仍用于宗教活动。想入内看祭坛，可在入口查看礼仪时间。"]
+  },
+  "mercado-de-artesanias": {
+    "place": "Av. Benito Juárez, manzana 32, San Antonio, Valle de Bravo",
+    "photo": "https://sic.gob.mx/ficha.php?table=casa_artesania&table_id=504",
+    "source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf",
+    "details": ["El directorio municipal indica lunes a viernes 10:30–19:00 y fines de semana 10:00–20:00. Cada puesto vende por separado.", "The municipal directory lists 10:30–19:00 on weekdays and 10:00–20:00 at weekends. Pay each vendor directly.", "市文化路线列出的开放时间为周一至周五 10:30–19:00，周末 10:00–20:00。购买商品时直接向各摊主付款。"]
+  },
+  "monte-alto": {
+    "place": "Valle de Bravo, Estado de México",
+    "photo": "https://cepanaf.edomex.gob.mx/parque_monte_alto",
+    "source": "https://cepanaf.edomex.gob.mx/parque_monte_alto",
+    "details": ["La CEPANAF publica un horario de 09:00–17:00. Hay caseta administrativa, sanitarios secos y rutas ciclistas. Consulta la tarifa de tu actividad en la entrada.", "CEPANAF lists opening hours of 09:00–17:00, a staffed office, dry toilets and bike trails. Ask at the gate for the fee for your activity.", "墨西哥州自然公园与动物管理委员会（CEPANAF）公布的开放时间为 09:00–17:00。园内有管理亭、干式厕所和骑行道，各项活动收费可在入口查询。"]
+  },
+  "corral-de-piedra": {
+    "place": "Corral de Piedra, Amanalco, Estado de México",
+    "trip": "half",
+    "photo": "https://www.timeoutmexico.mx/ciudad-de-mexico/que-hacer/parque-ecoturistico-corral-de-piedra",
+    "source": "https://conanp.gob.mx/conanp/dominios/proyprod/documentos/MAPPA%202012.pdf#page=42",
+    "details": ["El parque turístico es un proyecto ejidal de Corral de Piedra. Reserva media jornada para la orilla y una caminata, o un día si vas a comer y hacer otra actividad. Confirma acceso y tarifas en el parque.", "The visitor park is a local ejido project. Allow half a day for the shore and a walk, or a full day if you add lunch and another activity. Check access and fees with the park.", "生态公园是当地科拉尔德彼德拉社区的集体土地项目。沿岸加步行可排半天，想加午餐和其他活动可留一整天。开放和收费向园方查询。"]
+  },
+  "piedra-herrada": {
+    "place": "San Mateo Almomoloa, Temascaltepec, Estado de México",
+    "trip": "full",
+    "photo": "https://www.getyourguide.com/piedra-herrada-sanctuary-l178964/",
+    "source": "https://visitmexico.com/es/destino/18169/essantuario-piedra-herrada-mariposa-monarcaensantuario-piedra-herrada-maripos-monarca",
+    "details": ["La temporada habitual va de noviembre a marzo. Organiza la salida como excursión de un día desde Valle de Bravo y revisa la apertura de temporada antes de reservar transporte.", "The usual viewing season runs from November to March. Plan this as a day trip from Valle de Bravo and check the seasonal opening before booking transport.", "帝王蝶通常在 11 月至次年 3 月可观赏。建议从巴耶德布拉沃安排一日游，订车前先看本季开放安排。"]
+  }
+}

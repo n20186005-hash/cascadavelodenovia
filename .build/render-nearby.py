@@ -23,7 +23,14 @@ photo_credits = {
     'museo-arqueologico': 'https://diarioportal.com/nacional/2023-06-11-lanzate-a-un-viaje-arqueologico-y-descubre-tierra-fertil-en-valle-de-bravo',
     'maranatha': 'https://www.tripadvisor.co.uk/Attraction_Review-g499427-d8504869-Reviews-Carmel_Maranatha-Valle_de_Bravo_Central_Mexico_and_Gulf_Coast.html',
 }
-downtown = {'jardin-central', 'mercado-municipal', 'museo-pagaza', 'parroquia', 'museo-arqueologico', 'lago-avandaro'}
+downtown = {'jardin-central', 'mercado-municipal', 'museo-pagaza', 'parroquia', 'museo-arqueologico', 'lago-avandaro', 'santa-maria-ahuacatlan', 'mercado-de-artesanias'}
+practical = json.loads((root / '.build/nearby-practical.json').read_text())
+outing_labels = {
+    'es': ('Excursiones a otros municipios', 'Media jornada', 'Día completo'),
+    'en': ('Trips to neighbouring towns', 'Half-day trip', 'Full-day trip'),
+    'zh': ('跨镇游览', '半日游', '一日游'),
+}
+source_labels = {'es': 'Información de visita', 'en': 'Visitor information', 'zh': '参观信息'}
 records = [line.split('|') for line in (root / '.build/nearby.txt').read_text().splitlines()]
 
 def section(heading, body, alt=False):
@@ -44,6 +51,8 @@ for i, (lang, labels) in enumerate(languages.items()):
     header = re.search(r'<body\b.*?<main id="contenido">', template, re.S).group()
     footer = re.search(r'<footer\b.*', template, re.S).group()
     cards = []
+    outings = []
+    outing_heading, half_day, full_day = outing_labels[lang]
     for slug, query, *translations in records:
         name, description = map(escape, (translations[i], translations[i+3]))
         path = f'{hub}{slug}/'
@@ -52,7 +61,10 @@ for i, (lang, labels) in enumerate(languages.items()):
         map_link = f'<a href="{escape(maps)}">{map_label}</a>'
         office_link = f'<a href="{tourism}">{office}</a>'
         photo = f'/images/nearby/{slug}.jpg'
-        credit = photo_credits.get(slug, tourism)
+        visit = practical.get(slug)
+        credit = visit['photo'] if visit else photo_credits.get(slug, tourism)
+        address = escape(visit['place'] if visit else query + ', Estado de México')
+        subhead = address if visit else 'Valle de Bravo · Estado de México'
         if slug == 'lago-avandaro':
             photo = '/images/lago-avandaro-valle-de-bravo-1.jpg'
             credit = ''
@@ -99,6 +111,12 @@ for i, (lang, labels) in enumerate(languages.items()):
                 f'Check current visitor access with the {office_link}.',
                 f'当天的参观安排可向{office_link}查询。',
             )[i]
+        info_rows = f'<dt>{location}</dt><dd>{address}</dd>'
+        if visit:
+            source = escape(visit['source'])
+            details = escape(visit['details'][i]) + f' <a href="{source}">{source_labels[lang]}</a>'
+        else:
+            info_rows += f'<dt>{official}</dt><dd>{office_link}</dd>'
         body = f"""<!doctype html>
 <html lang="{lang}" data-lang="{lang}">
 <head>
@@ -119,11 +137,11 @@ for i, (lang, labels) in enumerate(languages.items()):
 <section class="subhero"><div class="container">
 <p class="crumbs"><a href="{hub}">{nearby}</a></p>
 <h1>{name}</h1>
-<p class="subhero-lead">Valle de Bravo · Estado de México</p>
+<p class="subhero-lead">{subhead}</p>
 <div class="subnav">{map_link}<a href="{hub}#guias-de-lugares">{nearby}</a></div>
 </div></section>
 {section(planning, f'<p>{description}</p>{figure}')}
-{section(info, f'<dl><dt>{location}</dt><dd>{escape(query)}, Estado de México</dd><dt>{official}</dt><dd>{office_link}</dd></dl><p>{details}</p>', True)}
+{section(info, f'<dl>{info_rows}</dl><p>{details}</p>', True)}
 {section(location, f'<p>{transport}</p><p>{map_link}</p>')}
 {section(reviews, f'<p>{map_link}</p>', True)}
 </main>
@@ -132,8 +150,15 @@ for i, (lang, labels) in enumerate(languages.items()):
         target = public / path.strip('/') / 'index.html'
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(body)
-        cards.append(f'<li class="place-card rel-card"><h3><a href="{path}">{name}</a></h3><p>{description}</p></li>')
+        card = f'<h3><a href="{path}">{name}</a></h3>'
+        if visit and 'trip' in visit:
+            duration = half_day if visit['trip'] == 'half' else full_day
+            outings.append(f'<li class="place-card rel-card"><p class="kicker">{duration}</p>{card}<p>{description}</p></li>')
+        else:
+            cards.append(f'<li class="place-card rel-card">{card}<p>{description}</p></li>')
     grid = f'<section class="section" id="guias-de-lugares"><div class="container"><h2>{nearby}</h2><ul class="place-grid">{"".join(cards)}</ul></div></section>'
+    if outings:
+        grid += f'<section class="section section-alt" id="excursiones"><div class="container"><h2>{outing_heading}</h2><ul class="place-grid">{"".join(outings)}</ul></div></section>'
     hub_file.write_text(replace_or_insert(template, '<!-- nearby-guides:start -->', '<!-- nearby-guides:end -->', grid))
     home = public / prefix.strip('/') / 'index.html'
     homepage = home.read_text()
