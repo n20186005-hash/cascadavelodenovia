@@ -23,15 +23,26 @@ photo_credits = {
     'museo-arqueologico': 'https://diarioportal.com/nacional/2023-06-11-lanzate-a-un-viaje-arqueologico-y-descubre-tierra-fertil-en-valle-de-bravo',
     'maranatha': 'https://www.tripadvisor.co.uk/Attraction_Review-g499427-d8504869-Reviews-Carmel_Maranatha-Valle_de_Bravo_Central_Mexico_and_Gulf_Coast.html',
 }
-downtown = {'jardin-central', 'mercado-municipal', 'museo-pagaza', 'parroquia', 'museo-arqueologico', 'lago-avandaro', 'santa-maria-ahuacatlan', 'mercado-de-artesanias'}
+downtown = {'jardin-central', 'mercado-municipal', 'museo-pagaza', 'parroquia', 'museo-arqueologico', 'lago-avandaro', 'santa-maria-ahuacatlan', 'mercado-de-artesanias', 'museo-arte-popular', 'el-pino', 'alameda-bicentenario'}
 practical = json.loads((root / '.build/nearby-practical.json').read_text())
 outing_labels = {
     'es': ('Excursiones a otros municipios', 'Media jornada', 'Día completo'),
     'en': ('Trips to neighbouring towns', 'Half-day trip', 'Full-day trip'),
     'zh': ('跨镇游览', '半日游', '一日游'),
 }
+related_places = {
+    'museo-arte-popular': ['jardin-central', 'mercado-de-artesanias'],
+    'jardin-central': ['museo-arte-popular'],
+    'el-pino': ['santa-maria-ahuacatlan', 'alameda-bicentenario'],
+    'santa-maria-ahuacatlan': ['el-pino', 'alameda-bicentenario'],
+    'alameda-bicentenario': ['el-pino', 'lago-avandaro'],
+    'stupa-de-la-paz': ['stupa-bon'],
+    'stupa-bon': ['stupa-de-la-paz'],
+}
 source_labels = {'es': 'Información de visita', 'en': 'Visitor information', 'zh': '参观信息'}
 records = [line.split('|') for line in (root / '.build/nearby.txt').read_text().splitlines()]
+
+names_by_slug = {record[0]: record[2:5] for record in records}
 
 def section(heading, body, alt=False):
     cls = 'section section-alt' if alt else 'section'
@@ -57,11 +68,11 @@ for i, (lang, labels) in enumerate(languages.items()):
         name, description = map(escape, (translations[i], translations[i+3]))
         path = f'{hub}{slug}/'
         href = domain + path
-        maps = 'https://www.google.com/maps/search/?' + urlencode({'api': 1, 'query': query + ', Estado de México, México'})
+        visit = practical.get(slug, {})
+        maps = visit.get('map') or 'https://www.google.com/maps/search/?' + urlencode({'api': 1, 'query': query + ', Estado de México, México'})
         map_link = f'<a href="{escape(maps)}">{map_label}</a>'
         office_link = f'<a href="{tourism}">{office}</a>'
         photo = f'/images/nearby/{slug}.jpg'
-        visit = practical.get(slug)
         credit = visit['photo'] if visit else photo_credits.get(slug, tourism)
         address = escape(visit['place'] if visit else query + ', Estado de México')
         subhead = address if visit else 'Valle de Bravo · Estado de México'
@@ -117,6 +128,11 @@ for i, (lang, labels) in enumerate(languages.items()):
             details = escape(visit['details'][i]) + f' <a href="{source}">{source_labels[lang]}</a>'
         else:
             info_rows += f'<dt>{official}</dt><dd>{office_link}</dd>'
+        related = ''.join(
+            f'<li><a href="{hub}{other}/">{escape(names_by_slug[other][i])}</a></li>'
+            for other in related_places.get(slug, [])
+        )
+        nearby_section = section(nearby, f'<ul>{related}</ul>') if related else ''
         body = f"""<!doctype html>
 <html lang="{lang}" data-lang="{lang}">
 <head>
@@ -144,6 +160,7 @@ for i, (lang, labels) in enumerate(languages.items()):
 {section(info, f'<dl>{info_rows}</dl><p>{details}</p>', True)}
 {section(location, f'<p>{transport}</p><p>{map_link}</p>')}
 {section(reviews, f'<p>{map_link}</p>', True)}
+{nearby_section}
 </main>
 {footer}
 """

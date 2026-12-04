@@ -3,32 +3,93 @@
     "place": "Santa María Ahuacatlán, Valle de Bravo",
     "photo": "https://airial.travel/attractions/mexico/valle-de-bravo/templo-de-santa-mar%C3%ADa-ahuacatl%C3%A1n-black-christ-MDAtu84P",
     "source": "https://turismo.valledebravo.gob.mx/index-ingles.html",
-    "details": ["Templo de culto en el barrio de Santa María Ahuacatlán. Para visitar el interior, consulta el horario de culto en la entrada.", "An active church in Santa María Ahuacatlán. Check the service schedule at the entrance before visiting the interior.", "礼拜堂仍用于宗教活动。想入内看祭坛，可在入口查看礼仪时间。"]
+    "details": [
+      "Templo de culto en el barrio de Santa María Ahuacatlán. Para visitar el interior, consulta el horario de culto en la entrada.",
+      "An active church in Santa María Ahuacatlán. Check the service schedule at the entrance before visiting the interior.",
+      "礼拜堂仍用于宗教活动。想入内看祭坛，可在入口查看礼仪时间。"
+    ]
   },
   "mercado-de-artesanias": {
     "place": "Av. Benito Juárez, manzana 32, San Antonio, Valle de Bravo",
     "photo": "https://sic.gob.mx/ficha.php?table=casa_artesania&table_id=504",
     "source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf",
-    "details": ["El directorio municipal indica lunes a viernes 10:30–19:00 y fines de semana 10:00–20:00. Cada puesto vende por separado.", "The municipal directory lists 10:30–19:00 on weekdays and 10:00–20:00 at weekends. Pay each vendor directly.", "市文化路线列出的开放时间为周一至周五 10:30–19:00，周末 10:00–20:00。购买商品时直接向各摊主付款。"]
+    "details": [
+      "El directorio municipal indica lunes a viernes 10:30–19:00 y fines de semana 10:00–20:00. Cada puesto vende por separado.",
+      "The municipal directory lists 10:30–19:00 on weekdays and 10:00–20:00 at weekends. Pay each vendor directly.",
+      "市文化路线列出的开放时间为周一至周五 10:30–19:00，周末 10:00–20:00。购买商品时直接向各摊主付款。"
+    ]
   },
   "monte-alto": {
     "place": "Valle de Bravo, Estado de México",
     "photo": "https://cepanaf.edomex.gob.mx/parque_monte_alto",
     "source": "https://cepanaf.edomex.gob.mx/parque_monte_alto",
-    "details": ["La CEPANAF publica un horario de 09:00–17:00. Hay caseta administrativa, sanitarios secos y rutas ciclistas. Consulta la tarifa de tu actividad en la entrada.", "CEPANAF lists opening hours of 09:00–17:00, a staffed office, dry toilets and bike trails. Ask at the gate for the fee for your activity.", "墨西哥州自然公园与动物管理委员会（CEPANAF）公布的开放时间为 09:00–17:00。园内有管理亭、干式厕所和骑行道，各项活动收费可在入口查询。"]
+    "details": [
+      "La CEPANAF publica un horario de 09:00–17:00. Hay caseta administrativa, sanitarios secos y rutas ciclistas. Consulta la tarifa de tu actividad en la entrada.",
+      "CEPANAF lists opening hours of 09:00–17:00, a staffed office, dry toilets and bike trails. Ask at the gate for the fee for your activity.",
+      "墨西哥州自然公园与动物管理委员会（CEPANAF）公布的开放时间为 09:00–17:00。园内有管理亭、干式厕所和骑行道，各项活动收费可在入口查询。"
+    ]
   },
   "corral-de-piedra": {
     "place": "Corral de Piedra, Amanalco, Estado de México",
     "trip": "half",
     "photo": "https://www.timeoutmexico.mx/ciudad-de-mexico/que-hacer/parque-ecoturistico-corral-de-piedra",
     "source": "https://conanp.gob.mx/conanp/dominios/proyprod/documentos/MAPPA%202012.pdf#page=42",
-    "details": ["El parque turístico es un proyecto ejidal de Corral de Piedra. Reserva media jornada para la orilla y una caminata, o un día si vas a comer y hacer otra actividad. Confirma acceso y tarifas en el parque.", "The visitor park is a local ejido project. Allow half a day for the shore and a walk, or a full day if you add lunch and another activity. Check access and fees with the park.", "生态公园是当地科拉尔德彼德拉社区的集体土地项目。沿岸加步行可排半天，想加午餐和其他活动可留一整天。开放和收费向园方查询。"]
+    "details": [
+      "El parque turístico es un proyecto ejidal de Corral de Piedra. Reserva media jornada para la orilla y una caminata, o un día si vas a comer y hacer otra actividad. Confirma acceso y tarifas en el parque.",
+      "The visitor park is a local ejido project. Allow half a day for the shore and a walk, or a full day if you add lunch and another activity. Check access and fees with the park.",
+      "生态公园是当地科拉尔德彼德拉社区的集体土地项目。沿岸加步行可排半天，想加午餐和其他活动可留一整天。开放和收费向园方查询。"
+    ]
   },
   "piedra-herrada": {
     "place": "San Mateo Almomoloa, Temascaltepec, Estado de México",
     "trip": "full",
     "photo": "https://www.getyourguide.com/piedra-herrada-sanctuary-l178964/",
     "source": "https://visitmexico.com/es/destino/18169/essantuario-piedra-herrada-mariposa-monarcaensantuario-piedra-herrada-maripos-monarca",
-    "details": ["La temporada habitual va de noviembre a marzo. Organiza la salida como excursión de un día desde Valle de Bravo y revisa la apertura de temporada antes de reservar transporte.", "The usual viewing season runs from November to March. Plan this as a day trip from Valle de Bravo and check the seasonal opening before booking transport.", "帝王蝶通常在 11 月至次年 3 月可观赏。建议从巴耶德布拉沃安排一日游，订车前先看本季开放安排。"]
+    "details": [
+      "La temporada habitual va de noviembre a marzo. Organiza la salida como excursión de un día desde Valle de Bravo y revisa la apertura de temporada antes de reservar transporte.",
+      "The usual viewing season runs from November to March. Plan this as a day trip from Valle de Bravo and check the seasonal opening before booking transport.",
+      "帝王蝶通常在 11 月至次年 3 月可观赏。建议从巴耶德布拉沃安排一日游，订车前先看本季开放安排。"
+    ]
+  },
+  "museo-arte-popular": {
+    "place": "Calle Hidalgo 208, Centro, Valle de Bravo",
+    "photo": "https://www.tripadvisor.at/Attraction_Review-g499427-d24870908-Reviews-Museo_De_Arte_Popular_Valle_De_Bravo-Valle_de_Bravo_Central_Mexico_and_Gulf_Coas.html",
+    "source": "https://muapovalle.com.mx/",
+    "details": [
+      "El museo conserva el legado de la Fundación Mama Viña y Oscar. La visita general es gratuita y con reserva, de miércoles a domingo, 10:00–18:00. Se permiten fotos sin flash.",
+      "The museum preserves the collection of Fundación Mama Viña y Oscar. General admission is free by reservation, Wednesday to Sunday, 10:00–18:00. Photography without flash is allowed.",
+      "馆内收藏源自 Mama Viña y Oscar 基金会。普通参观免费，需预约，周三至周日 10:00–18:00。拍照请关闭闪光灯。"
+    ]
+  },
+  "el-pino": {
+    "place": "Calle 5 de Mayo, Santa María Ahuacatlán, Valle de Bravo",
+    "photo": "https://mxc.com.mx/2020/05/26/ahuehuete-valle-de-bravo-historia/",
+    "source": "https://sedui.edomex.gob.mx/sites/sedui.edomex.gob.mx/files/files/valledebravo/PMDU_VB_2020.pdf#page=162",
+    "details": [
+      "Combina la parada con el Templo de Santa María Ahuacatlán. Quédate en las zonas de paso y evita pisar las raíces.",
+      "Pair the stop with Santa María Ahuacatlán Church. Stay on the walking surface and keep off the roots.",
+      "可以和圣玛丽亚礼拜堂串成一段街区步行。沿公共通道参观，避开树根。"
+    ]
+  },
+  "stupa-de-la-paz": {
+    "place": "Valle de Bravo, Estado de México",
+    "map": "https://maps.app.goo.gl/kiBvMDbXN1BRvdMQ8",
+    "photo": "https://www.buencorazon.org/",
+    "source": "https://www.buencorazon.org/",
+    "details": [
+      "Buen Corazón, A.C. recibe visitantes todos los días de 10:00 a 17:00, con entrada libre. Sigue su ubicación para llegar a este recinto, distinto de la Gran Stupa Bön de Los Álamos.",
+      "Buen Corazón, A.C. welcomes visitors daily from 10:00 to 17:00, with free admission. Use its pin for this site, which is separate from the Great Bön Stupa in Los Álamos.",
+      "Buen Corazón 协会每天 10:00–17:00 接待游客，免费入场。请使用本页定位，这座和平佛塔与洛斯阿拉莫斯的苯教大佛塔分属两处。"
+    ]
+  },
+  "alameda-bicentenario": {
+    "place": "Valle de Bravo, Estado de México",
+    "photo": "https://www.wingontravel.com/discovery/scenic-alameda-del-bicentenario-136938136",
+    "source": "https://www.digitalmex.mx/municipios/story/22158/video-inauguran-obra-de-impacto-social-en-la-alameda-bicentenario-de-valledebravo",
+    "details": [
+      "Espacio público de recreación municipal. Añádelo como pausa al paseo junto al lago y deja tiempo para volver a pie al centro.",
+      "A municipal recreation space. Add it as a break on a lakeside outing and allow time to walk back into the centre.",
+      "这里是市政公共游憩空间，可作为湖边散步的休息点，再预留步行回镇中心的时间。"
+    ]
   }
 }
