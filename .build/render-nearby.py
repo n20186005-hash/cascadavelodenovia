@@ -84,6 +84,17 @@ management = {
     'jardin-central': ('Es un espacio público municipal de Valle de Bravo.', 'This is a municipal public space in Valle de Bravo.', '这里是巴耶德布拉沃的市政公共空间。'),
     'alameda-bicentenario': ('Es un espacio recreativo municipal de Valle de Bravo.', 'This is a municipal recreation space in Valle de Bravo.', '这里是巴耶德布拉沃的市政游憩空间。'),
 }
+photo_credits['mirador-de-la-cruz'] = 'https://tesiunamdocumentos.dgb.unam.mx/ptb2010/septiembre/0662195/0662195_A1.pdf#page=43'
+access = {
+    slug: (address, source, values)
+    for slug, address, source, *values in
+    (line.split('|') for line in (root / '.build/nearby-access.txt').read_text().splitlines())
+}
+visit_labels = {
+    'es': ('Datos básicos', 'Horario de visita', 'Entradas y tarifas', 'Antes de ir', 'Dónde alojarse', '¿Cómo organizo el resto del día?', '¿Qué debo preparar para la visita?', 'Nombre', 'Dirección y mapa', 'Guía de llegada'),
+    'en': ('Basic information', 'Opening hours', 'Admission and fees', 'Before you go', 'Where to stay', 'How should I plan the rest of the day?', 'What should I prepare for the visit?', 'Name', 'Address and map', 'Getting to the entrance'),
+    'zh': ('基础信息', '开放时间', '门票与费用', '游览须知', '住宿建议', '这站怎样和当天行程搭配？', '参观前要准备什么？', '景点名称', '地址与地图', '到达指南'),
+}
 photo_credits['mercado-municipal'] = 'https://www.minube.com/rincon/mercado-municipal-valle-de-bravo-a3671408'
 
 names_by_slug = {record[0]: record[2:5] for record in records}
@@ -106,6 +117,7 @@ for i, (lang, labels) in enumerate(languages.items()):
     header = re.search(r'<body\b.*?<main id="contenido">', template, re.S).group()
     footer = re.search(r'<footer\b.*', template, re.S).group()
     about_label, feature_label, route_label, photo_heading, faq_label, map_heading, *questions, _ = guide_labels[lang]
+    basics, hours_heading, admission_heading, caution_heading, stay_heading, combo_question, preparation_question, name_label, address_label, arrival_heading = visit_labels[lang]
     cards = []
     outings = []
     outing_heading, half_day, full_day = outing_labels[lang]
@@ -114,14 +126,16 @@ for i, (lang, labels) in enumerate(languages.items()):
         path = f'{hub}{slug}/'
         href = domain + path
         visit = practical.get(slug, {})
-        maps = visit.get('map') or 'https://www.google.com/maps/search/?' + urlencode({'api': 1, 'query': query + ', Estado de México, México'})
+        access_address, access_source, access_values = access.get(slug, ('', '', []))
+        place = access_address or visit.get('place') or query + ', Estado de México'
+        maps = visit.get('map') or 'https://www.google.com/maps/search/?' + urlencode({'api': 1, 'query': (query + ', ' + access_address if access_address else query) + ', México'})
         map_link = f'<a href="{escape(maps)}">{map_heading.format(name=name)}</a>'
         review_link = f'<a href="{escape(maps)}">{map_label}</a>'
         office_link = f'<a href="{tourism}">{office}</a>'
         photo = f'/images/nearby/{slug}.jpg'
         credit = visit['photo'] if visit else photo_credits.get(slug, tourism)
-        address = escape(visit['place'] if visit else query + ', Estado de México')
-        subhead = address if visit else 'Valle de Bravo · Estado de México'
+        address = escape(place)
+        subhead = address
         if slug == 'lago-avandaro':
             photo = '/images/lago-avandaro-valle-de-bravo-1.jpg'
             credit = ''
@@ -168,38 +182,98 @@ for i, (lang, labels) in enumerate(languages.items()):
                 f'Check current visitor access with the {office_link}.',
                 f'当天的参观安排可向{office_link}查询。',
             )[i]
-        info_rows = f'<dt>{location}</dt><dd>{address}</dd>'
         if visit:
             source = escape(visit['source'])
             details = escape(visit['details'][i]) + f' <a href="{source}">{source_labels[lang]}</a>'
-        else:
-            info_rows += f'<dt>{official}</dt><dd>{office_link}</dd>'
         related = ''.join(
             f'<li><a href="{hub}{other}/">{escape(names_by_slug[other][i])}</a></li>'
             for other in related_places.get(slug, []) if other in names_by_slug
         )
         nearby_section = section(nearby, f'<ul>{related}</ul>') if related else ''
-        observation = escape(observations[slug][i])
-        if slug in management:
-            about = escape(management[slug][i])
-        elif visit:
-            contact = (
-                'Consulta la información publicada por el recinto o la autoridad turística.',
-                'Use the visitor information published by the venue or tourism authority.',
-                '参观安排可查阅场馆或旅游部门发布的信息。',
-            )[i]
-            about = f'{contact} <a href="{source}">{source_labels[lang]}</a>'
+        visit_source = escape(access_source or visit.get('source') or tourism)
+        source_link = f'<a href="{visit_source}">{source_labels[lang]}</a>'
+        if access_values:
+            hours = escape(access_values[i])
+            admission = escape(access_values[i + 3])
         else:
+            hours = (
+                'Consulta el acceso del día en el enlace de visita antes de salir.',
+                'Check same-day visitor access using the visitor information link before you leave.',
+                '出发前通过参观信息链接查看当天开放安排。',
+            )[i]
+            admission = (
+                'Consulta las tarifas del servicio elegido antes de reservar.',
+                'Check the price of your chosen service before booking.',
+                '预约前先查询所选服务的费用。',
+            )[i]
+        if slug in {'museo-pagaza', 'museo-arqueologico'}:
             about = (
-                f'La {office_link} orienta a los visitantes sobre el acceso a este punto de Valle de Bravo.',
-                f'The {office_link} provides visitor access information for this Valle de Bravo site.',
-                f'这个地点位于巴耶德布拉沃，{office_link}提供参观与到达信息。',
+                'El Sistema de Información Cultural identifica al Gobierno del Estado de México como responsable cultural del recinto.',
+                'Mexico’s Cultural Information System lists the State of Mexico government as the venue’s cultural authority.',
+                '墨西哥文化信息系统将墨西哥州政府列为这里的主管文化部门。',
+            )[i]
+        elif slug not in management:
+            about = ''
+        else:
+            about = escape(management[slug][i])
+        if slug in {'museo-pagaza', 'museo-arqueologico'}:
+            details += f' {source_link}'
+        if slug in downtown:
+            preparation = (
+                'Lleva calzado cómodo para el adoquín y deja el coche en un estacionamiento antes de recorrer el centro.',
+                'Wear shoes suited to cobbles and leave your car in a car park before walking through the centre.',
+                '穿适合石板路的鞋。自驾可先把车停好，再步行逛镇中心。',
+            )[i]
+            stay = (
+                'Alójate en el centro de Valle de Bravo para encadenar esta visita con el Jardín Central y el paseo junto al lago a pie.',
+                'Stay in central Valle de Bravo to combine this stop with the Central Garden and waterfront on foot.',
+                '住巴耶德布拉沃镇中心，便于步行串联这一站、中央花园和湖滨。',
+            )[i]
+        elif slug in {'stupa-bon', 'stupa-de-la-paz', 'maranatha', 'santuario-carmen-tlalpujahua'}:
+            preparation = (
+                'Respeta las zonas de silencio y pregunta qué interiores se pueden visitar o fotografiar.',
+                'Respect quiet areas and ask which interiors are open to visitors and photography.',
+                '经过静修或礼拜区域时放低声音，进室内或拍照前先看场地指引。',
+            )[i]
+            stay = (
+                'Para una visita de mañana, elige alojamiento en la localidad que figura en el mapa y acuerda el traslado de regreso al reservar el viaje.',
+                'For a morning visit, choose a base in the town shown on the map and arrange return transport when booking the trip.',
+                '想早上到访，可住在地图所示的镇区，订车时一并安排返程。',
+            )[i]
+        else:
+            preparation = (
+                'Guarda el punto de llegada y la ruta de regreso antes de salir. Si hay un tramo de sendero, lleva agua y calzado con agarre.',
+                'Save the arrival point and return route before leaving. For any trail section, bring water and shoes with good grip.',
+                '出发前保存入口定位和返程路线。有步道的行程请带水，穿抓地力好的鞋。',
+            )[i]
+            stay = (
+                'Si haces la excursión en el día, usa Valle de Bravo como base y confirma el regreso antes de salir. Para dos visitas en la misma zona, busca alojamiento en el municipio indicado en el mapa.',
+                'For a day trip, use Valle de Bravo as a base and arrange the return trip before leaving. For two stops in the same area, look for lodging in the municipality shown on the map.',
+                '当天往返可住巴耶德布拉沃，出发前安排好回程。要在同一区域连逛两站，可在地图标出的市镇找住宿。',
+            )[i]
+        combo = (
+            f'Combina esta visita con otra parada de la zona: <ul>{related}</ul>',
+            f'Pair this visit with another nearby stop: <ul>{related}</ul>',
+            f'这站可以和以下景点串联。<ul>{related}</ul>',
+        )[i] if related else stay
+        observation = escape(observations[slug][i])
+        if not about:
+            about = (
+                f'La información para visitantes se publica aquí: {source_link}.',
+                f'Visitor information is available from the {source_link}.',
+                f'参观和到达安排可查阅{source_link}。',
             )[i]
         instructions = re.split(r'(?<=[.!?]) +', description) if lang != 'zh' else re.findall(r'[^。！？]+[。！？]?', description)
         route = '<ol>' + ''.join(f'<li>{step}</li>' for step in instructions) + '</ol>'
-        faq = '<div class="faq-list">' + ''.join(
-            f'<details><summary>{question}</summary><p>{answer}</p></details>'
-            for question, answer in zip(questions, [instructions[0], observation, details, f'{transport} {map_link}'])
+        facts_table = (
+            f'<table><tbody><tr><th scope="row">{name_label}</th><td>{name}</td></tr>'
+            f'<tr><th scope="row">{address_label}</th><td>{address}<br>{map_link}</td></tr>'
+            f'<tr><th scope="row">{hours_heading}</th><td>{hours}</td></tr>'
+            f'<tr><th scope="row">{admission_heading}</th><td>{admission}</td></tr></tbody></table>'
+        )
+        faq = '<div class="faq-list">'  + ''.join(
+            f'<details><summary>{question}</summary><div>{answer}</div></details>'
+            for question, answer in zip([*questions, combo_question, preparation_question], [instructions[0], observation, details, f'{transport} {map_link}', combo, preparation])
         ) + '</div>'
         about_section = section(about_label.format(name=name), f'<p>{about}</p>', True)
         if slug in {'piedra-herrada', 'el-capulin'}:
@@ -236,17 +310,24 @@ for i, (lang, labels) in enumerate(languages.items()):
 <p class="crumbs"><a href="{hub}">{nearby}</a></p>
 <h1>{name}</h1>
 <p class="subhero-lead">{subhead}</p>
+<p>{hours}</p>
 <div class="subnav">{map_link}<a href="{hub}#guias-de-lugares">{nearby}</a></div>
 </div></section>
 {about_section}
 {section(planning, f'<p>{description}</p>')}
 {section(feature_label, f'<p>{observation}</p>')}
-{section(info, f'<dl>{info_rows}</dl><p>{details}</p>', True)}
+{section(basics, facts_table, True)}
+{section(hours_heading, f'<p>{hours} {source_link}</p>')}
+{section(admission_heading, f'<p>{admission}</p>', True)}
+{section(info, f'<p>{details}</p>')}
+{section(location, f'<p>{transport}</p>', True)}
 {section(route_label, route)}
-{section(location, f'<p>{transport}</p><p>{map_link}</p>', True)}
+{section(caution_heading, f'<p>{preparation}</p>', True)}
 {photo_section}
 {section(faq_label, faq)}
+{section(stay_heading, f'<p>{stay}</p>')}
 {section(reviews, f'<p>{review_link}</p>', True)}
+{section(arrival_heading, f'<p>{address}</p><p>{map_link}</p>')}
 {nearby_section}
 </main>
 {footer}
