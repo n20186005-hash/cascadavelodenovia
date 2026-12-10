@@ -150,8 +150,8 @@ export default {
 
     // Solicitudes de rutas amigables (no corresponden a un archivo estático):
     // se intenta servir primero un index de directorio existente (p. ej.
-    // /como-llegar -> /como-llegar/index.html) y, si no existe, se devuelve
-    // index.html para que el enrutado del cliente funcione.
+    // /como-llegar -> /como-llegar/index.html). Las guías no encontradas
+    // devuelven 404; otras rutas conservan el fallback del cliente.
     if (method === "GET" && !/\.\w{1,8}$/.test(url.pathname)) {
       const p = url.pathname;
       const candidates = p.endsWith("/")
@@ -169,6 +169,9 @@ export default {
         } catch (_) {
           /* la ruta no existe como archivo estático */
         }
+      }
+      if (/^\/(?:en\/|zh\/)?que-ver-cerca(?:\/|$)/.test(p)) {
+        return new Response(null, { status: 404 });
       }
       const asset = await env.ASSETS.fetch(new URL("/index.html", url.origin));
       const html = await asset.text();

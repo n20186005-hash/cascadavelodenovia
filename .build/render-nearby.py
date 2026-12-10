@@ -51,6 +51,11 @@ related_places = {
     'stupa-de-la-paz': ['stupa-bon'],
     'stupa-bon': ['stupa-de-la-paz'],
 }
+review_snapshots = {
+    'mercado-de-artesanias': ('4.4', '5,397', 'https://www.google.com.ec/travel/hotels/entity/ChgIrba_n7qp4-iZARoLL2cvMXRmdjB3cWcQAQ'),
+    'museo-pagaza': ('4.6', '262', 'https://www.google.com.ec/travel/hotels/entity/ChgIrba_n7qp4-iZARoLL2cvMXRmdjB3cWcQAQ'),
+    'cosmovitral': ('4.7', '55,613', 'https://www.google.com/travel/hotels/entity/ChoI3vrSuMjcxfvgARoNL2cvMTFiNmpoNTJwMBAB'),
+}
 source_labels = {'es': 'Información de visita', 'en': 'Visitor information', 'zh': '参观信息'}
 records = [line.split('|') for line in (root / '.build/nearby.txt').read_text().splitlines()]
 
@@ -68,6 +73,9 @@ guide_labels = {
 }
 # These statements distinguish a documented operator from the local visitor contact.
 management = {
+    'lago-avandaro': ('La visita al lago se organiza desde el muelle municipal. Cada prestador opera sus propios paseos.', 'Plan your lake visit from the municipal pier. Individual operators run their own boat trips.', '湖上游览可从市政码头出发，游船由各服务商分别运营。'),
+    'mercado-municipal': ('El mercado es un espacio municipal. Cada vendedor atiende su propio puesto.', 'This is a municipal market. Each vendor runs their own stall.', '这里是市政市场，摊位由各摊主独立经营。'),
+    'museo-arte-popular': ('El museo conserva la colección y el legado de la Fundación Mama Viña y Oscar. Las reservas se tramitan con el museo.', 'The museum looks after the collection and legacy of the Fundación Mama Viña y Oscar. Book directly with the museum.', '博物馆保存 Mama Viña y Oscar 基金会的收藏与文化遗产。参观可直接向博物馆预约。'),
     'monte-alto': ('El parque está a cargo de la CEPANAF.', 'The park is administered by CEPANAF.', '公园由墨西哥州自然公园与动物管理委员会（CEPANAF）负责。'),
     'corral-de-piedra': ('El parque turístico es un proyecto del ejido de Corral de Piedra.', 'The visitor park is operated as a project of the Corral de Piedra ejido.', '生态公园是科拉尔德彼德拉社区的集体土地项目。'),
     'stupa-de-la-paz': ('La asociación Buen Corazón, A.C. gestiona las visitas a este recinto.', 'Buen Corazón, A.C. manages visits to the site.', '和平佛塔的参观由 Buen Corazón 协会负责。'),
@@ -96,6 +104,46 @@ visit_labels = {
     'zh': ('基础信息', '开放时间', '门票与费用', '游览须知', '住宿建议', '这站怎样和当天行程搭配？', '参观前要准备什么？', '景点名称', '地址与地图', '到达指南'),
 }
 photo_credits['mercado-municipal'] = 'https://www.minube.com/rincon/mercado-municipal-valle-de-bravo-a3671408'
+
+expansion = json.loads((root / '.build/nearby-expansion.json').read_text())
+areas = {
+    'valle': 'Valle de Bravo, Estado de México',
+    'cultura': 'Valle de Bravo, Estado de México',
+    'oro': 'El Oro de Hidalgo, Estado de México',
+    'mich': 'Tlalpujahua, Michoacán',
+    'toluca': 'Toluca, Estado de México',
+    'inah': 'San Francisco Calixtlahuaca, Toluca, Estado de México',
+    'metepec': 'Metepec, Estado de México',
+    'zacango': 'Calimaya, Estado de México',
+}
+area_groups = {}
+for line in (root / '.build/nearby-expansion.txt').read_text().splitlines():
+    area, slug, es, en, zh, *texts = line.split('|')
+    visit = expansion[slug]
+    address = visit.get('address', areas[area])
+    query = f'{es}, {address}'
+    records.append([slug, query, es, en, zh, *texts[:3]])
+    observations[slug] = texts[3:]
+    practical[slug] = {
+        'place': address,
+        'source': visit['source'],
+        'photo': visit.get('photo', visit['source']),
+        'details': visit.get('details', texts[3:]),
+    }
+    if area not in {'valle', 'cultura'}:
+        practical[slug]['trip'] = 'full'
+    if 'operator' in visit:
+        management[slug] = visit['operator']
+    if 'hours' in visit:
+        access[slug] = (address, visit['source'], visit['hours'] + visit['admission'])
+    area_groups.setdefault(area, []).append(slug)
+
+for area, group in area_groups.items():
+    for index, slug in enumerate(group):
+        related_places[slug] = (group[index + 1:] + group[:index])[:2]
+related_places['muelle-municipal'] = ['lago-avandaro', 'alameda-bicentenario']
+related_places['calixtlahuaca'] = ['cosmovitral', 'museo-virreinal-zinacantepec']
+related_places['zacango'] = ['museo-del-barro', 'parque-bicentenario-metepec']
 
 names_by_slug = {record[0]: record[2:5] for record in records}
 
@@ -131,6 +179,21 @@ for i, (lang, labels) in enumerate(languages.items()):
         maps = visit.get('map') or 'https://www.google.com/maps/search/?' + urlencode({'api': 1, 'query': (query + ', ' + access_address if access_address else query) + ', México'})
         map_link = f'<a href="{escape(maps)}">{map_heading.format(name=name)}</a>'
         review_link = f'<a href="{escape(maps)}">{map_label}</a>'
+        review_summary = ''
+        if slug in review_snapshots:
+            rating, count, review_source = review_snapshots[slug]
+            review_label = (
+                f'{rating}/5 · {count} reseñas de Google',
+                f'{rating}/5 · {count} Google reviews',
+                f'{rating}/5 · {count} 条 Google 评价',
+            )[i]
+            snapshot_label = (
+                'Extracto de Google Travel consultado el 10 dic. 2026',
+                'Google Travel excerpt consulted 10 Dec 2026',
+                '2026 年 12 月 10 日查阅的 Google Travel 摘录',
+            )[i]
+            review_summary = f'<p><strong>{review_label}</strong><br><a href="{review_source}">{snapshot_label}</a></p>'
+
         office_link = f'<a href="{tourism}">{office}</a>'
         photo = f'/images/nearby/{slug}.jpg'
         credit = visit['photo'] if visit else photo_credits.get(slug, tourism)
@@ -146,7 +209,7 @@ for i, (lang, labels) in enumerate(languages.items()):
         figure = ''
         if (public / photo.lstrip('/')).is_file():
             photo_label = ('Foto', 'Photo', '照片')[i]
-            caption = f'<figcaption><a href="{credit}">{photo_label}</a></figcaption>' if credit else ''
+            caption = f'<figcaption><a href="{escape(credit)}">{photo_label}</a></figcaption>' if credit else ''
             figure = f'<figure class="figure-card figure-inline"><img src="{photo}" alt="{name}" decoding="async">{caption}</figure>'
         locale_header = header.replace('/que-ver-cerca/">', f'/que-ver-cerca/{slug}/">')
         alternates = {code: f'{domain}{values[0]}/que-ver-cerca/{slug}/' for code, values in languages.items()}
@@ -155,7 +218,13 @@ for i, (lang, labels) in enumerate(languages.items()):
         schema = {'@context':'https://schema.org','@type':'TouristAttraction','name':translations[i], 'url':href,'description':translations[i+3],'hasMap':maps,'inLanguage':lang}
         if figure:
             schema['image'] = domain + photo
-        if slug in downtown:
+        if slug in expansion:
+            transport = (
+                f'Usa el punto de llegada de {name} del mapa. {description}',
+                f'Use the map pin for {name} as your destination. {description}',
+                f'导航时以{name}的地图定位为目的地。{description}',
+            )[i]
+        elif slug in downtown:
             transport = (
                 'Empieza en el centro de Valle de Bravo y completa el último tramo a pie. Si llegas en auto, el directorio municipal reúne opciones de estacionamiento.',
                 'Start in central Valle de Bravo and walk the final stretch. If driving, use the municipal directory for parking options.',
@@ -216,6 +285,8 @@ for i, (lang, labels) in enumerate(languages.items()):
             about = ''
         else:
             about = escape(management[slug][i])
+            if slug in expansion:
+                about += f' {source_link}'
         if slug in {'museo-pagaza', 'museo-arqueologico'}:
             details += f' {source_link}'
         if slug in downtown:
@@ -257,6 +328,11 @@ for i, (lang, labels) in enumerate(languages.items()):
             f'这站可以和以下景点串联。<ul>{related}</ul>',
         )[i] if related else stay
         observation = escape(observations[slug][i])
+        if slug == 'lago-avandaro':
+            lake_source = expansion['muelle-municipal']['source']
+            about += f' <a href="{escape(lake_source)}">{source_labels[lang]}</a>'
+        if slug == 'museo-arte-popular':
+            about += f' {source_link}'
         if not about:
             about = (
                 f'La información para visitantes se publica aquí: {source_link}.',
@@ -310,7 +386,7 @@ for i, (lang, labels) in enumerate(languages.items()):
 <p class="crumbs"><a href="{hub}">{nearby}</a></p>
 <h1>{name}</h1>
 <p class="subhero-lead">{subhead}</p>
-<p>{hours}</p>
+<p>{hours}</p>{review_summary}
 <div class="subnav">{map_link}<a href="{hub}#guias-de-lugares">{nearby}</a></div>
 </div></section>
 {about_section}
@@ -326,7 +402,7 @@ for i, (lang, labels) in enumerate(languages.items()):
 {photo_section}
 {section(faq_label, faq)}
 {section(stay_heading, f'<p>{stay}</p>')}
-{section(reviews, f'<p>{review_link}</p>', True)}
+{section(reviews, f'{review_summary}<p>{review_link}</p>', True)}
 {section(arrival_heading, f'<p>{address}</p><p>{map_link}</p>')}
 {nearby_section}
 </main>

@@ -1,0 +1,357 @@
+{
+  "muelle-municipal": {
+    "source": "https://www.valledebravo.gob.mx/documentos/gacetas/Gaceta_12_2024.pdf#page=102",
+    "address": "Embarcadero Municipal, Valle de Bravo, Estado de México",
+    "operator": [
+      "Ayuntamiento de Valle de Bravo (muelle público). Los paseos se contratan con cada prestador.",
+      "Valle de Bravo municipality (public pier). Book trips with the individual boat operators.",
+      "公共码头属于巴耶德布拉沃市政设施。游船由各服务商分别经营。"
+    ],
+    "photo": "https://getnofilter.com/es/spot/embarcadero-municipal-valle-de-bravo-in-valle-de-bravo-mexico"
+  },
+  "centro-ceramista-otumba": {
+    "source": "https://sic.cultura.gob.mx/ficha.php?table=casa_artesania&table_id=507",
+    "address": "Alfareros 125, Otumba, Valle de Bravo",
+    "operator": [
+      "Contacto del taller en el directorio municipal: 726 262 4117.",
+      "The municipal directory lists 726 262 4117 as the workshop contact.",
+      "市文化目录提供的陶艺中心电话为 726 262 4117。"
+    ],
+    "photo": "https://sic.cultura.gob.mx/ficha.php?table=casa_artesania&table_id=507",
+    "hours": [
+      "Todos los días 09:00–18:00.",
+      "Daily 09:00–18:00.",
+      "每天 09:00–18:00。"
+    ],
+    "admission": [
+      "Los artículos tienen precio individual. Pregunta al taller antes de reservar una actividad.",
+      "Items are priced individually. Contact the workshop before booking an activity.",
+      "陶器单件定价。想参加活动可先联系作坊。"
+    ]
+  },
+  "centro-literario-tres-arboles": {
+    "source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf",
+    "address": "Manzana 041, Centro, Valle de Bravo"
+  },
+  "espacio-odiseo": {
+    "source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf",
+    "address": "Parque Santa María Ahuacatlán 10, Valle de Bravo"
+  },
+  "gaspart-studio": {
+    "source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf",
+    "address": "Espinazo del Diablo 80, Otumba, Valle de Bravo",
+    "operator": [
+      "Gaspar Téllez y Fatimah Aranera imparten ebanistería y cerámica, respectivamente.",
+      "Gaspar Téllez teaches woodworking and Fatimah Aranera teaches ceramics.",
+      "加斯帕尔·特列斯和法蒂玛·阿拉内拉分别教授木工和陶艺。"
+    ]
+  },
+  "proyecto-panoramica": {
+    "source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf",
+    "address": "Calle Panorámica, esquina con Nicolás Bravo, Centro, Valle de Bravo",
+    "operator": [
+      "Proyecto de Mariblanca Navarro. Visitas con cita.",
+      "A project by Mariblanca Navarro. Visits by appointment.",
+      "由马里布兰卡·纳瓦罗策划运营，参观需预约。"
+    ],
+    "hours": [
+      "Visita previa cita.",
+      "Visits by appointment.",
+      "参观需预约。"
+    ],
+    "admission": [
+      "Consulta las tarifas en el enlace de visita.",
+      "See visitor information for current prices.",
+      "费用请查看参观信息。"
+    ]
+  },
+  "taller-sergio-lopez-orozco": {
+    "source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf",
+    "address": "Panorámica 9, Centro, Valle de Bravo",
+    "operator": [
+      "Taller del artista Sergio López Orozco. Visitas con cita.",
+      "Artist Sergio López Orozco’s studio. Visits by appointment.",
+      "塞尔希奥·洛佩斯·奥罗斯科的工作室，参观需预约。"
+    ],
+    "hours": [
+      "Visita previa cita.",
+      "Visits by appointment.",
+      "参观需预约。"
+    ],
+    "admission": [
+      "Consulta las tarifas en el enlace de visita.",
+      "See visitor information for current prices.",
+      "费用请查看参观信息。"
+    ]
+  },
+  "nane-wenhamar": {
+    "source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf",
+    "address": "San Pablo Xitla 20, San Antonio, Valle de Bravo",
+    "hours": [
+      "Visita previa cita.",
+      "Visits by appointment.",
+      "参观需预约。"
+    ],
+    "admission": [
+      "Consulta las tarifas en el enlace de visita.",
+      "See visitor information for current prices.",
+      "费用请查看参观信息。"
+    ]
+  },
+  "estacion-ferrocarril-el-oro": {
+    "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/3252",
+    "address": "Av. del Ferrocarril, Centro, El Oro de Hidalgo, Estado de México"
+  },
+  "tiro-norte-el-oro": {
+    "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_el_oro.pdf#page=38",
+    "photo": "https://www.reforma.com/viaja-al-pasado-minero-en-el-pueblo-magico-el-oro/ar2013723"
+  },
+  "presa-victoria": {
+    "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_el_oro.pdf#page=38"
+  },
+  "mercado-el-oro": {
+    "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_el_oro.pdf#page=38"
+  },
+  "mina-dos-estrellas": {
+    "source": "https://sic.gob.mx/ficha.php?table=museo&table_id=1125",
+    "address": "Carret. El Oro-Tlalpujahua s/n, Col. Dos Estrellas, CP 61060, Tlalpujahua, Michoacán",
+    "operator": [
+      "El SIC identifica a Rescate Ecológico Cultural y Minero, A.C. como responsable del museo.",
+      "The Cultural Information System lists Rescate Ecológico Cultural y Minero, A.C. as the museum operator.",
+      "墨西哥文化信息系统将运营方列为 Rescate Ecológico Cultural y Minero 协会。"
+    ],
+    "hours": [
+      "Todos los días 10:00–17:00.",
+      "Daily 10:00–17:00.",
+      "每天 10:00–17:00。"
+    ],
+    "admission": [
+      "Cooperación voluntaria.",
+      "Voluntary contribution.",
+      "自愿捐助。"
+    ]
+  },
+  "parque-rayon": {
+    "source": "https://simec.conanp.gob.mx/informacion/ficha/56",
+    "operator": [
+      "El parque nacional está bajo la administración de CONANP.",
+      "Mexico’s national protected areas commission (CONANP) administers the park.",
+      "国家公园由墨西哥国家自然保护区委员会（CONANP）管理。"
+    ]
+  },
+  "casa-santa-claus-tlalpujahua": {
+    "source": "https://sic.gob.mx/ficha.php?table=casa_artesania&table_id=373",
+    "address": "Allende 10, Centro, CP 61060, Tlalpujahua, Michoacán de Ocampo"
+  },
+  "cosmovitral": {
+    "source": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=51",
+    "address": "Juárez y Sebastián Lerdo de Tejada s/n, Centro, CP 50000, Toluca, Estado de México",
+    "operator": [
+      "Secretaría de Cultura y Turismo del Estado de México.",
+      "State of Mexico Department of Culture and Tourism.",
+      "墨西哥州文化与旅游厅。"
+    ]
+  },
+  "museo-acuarela-toluca": {
+    "source": "https://sic.gob.mx/ficha.php?table=museo&table_id=471",
+    "address": "Melchor Ocampo 105, Barrio de la Merced, CP 50080, Toluca, Estado de México",
+    "operator": [
+      "Secretaría de Cultura y Turismo del Estado de México.",
+      "State of Mexico Department of Culture and Tourism.",
+      "墨西哥州文化与旅游厅。"
+    ],
+    "hours": [
+      "Martes a sábado 10:00–18:00. Domingos y festivos 10:00–15:00.",
+      "Tuesday–Saturday 10:00–18:00. Sundays and public holidays 10:00–15:00.",
+      "周二至周六 10:00–18:00。周日和节假日 10:00–15:00。"
+    ],
+    "admission": [
+      "Entrada general MXN 10.",
+      "General admission MXN 10.",
+      "普通门票 10 墨西哥比索。"
+    ]
+  },
+  "museo-estampa-toluca": {
+    "source": "https://sic.gob.mx/ficha.php?table=museo&table_id=489",
+    "address": "Plutarco González 305, Col. La Merced, CP 50080, Toluca, Estado de México",
+    "operator": [
+      "Secretaría de Cultura y Turismo del Estado de México.",
+      "State of Mexico Department of Culture and Tourism.",
+      "墨西哥州文化与旅游厅。"
+    ],
+    "hours": [
+      "Martes a sábado 10:00–18:00. Domingos y festivos 10:00–15:00.",
+      "Tuesday–Saturday 10:00–18:00. Sundays and public holidays 10:00–15:00.",
+      "周二至周六 10:00–18:00。周日和节假日 10:00–15:00。"
+    ],
+    "admission": [
+      "Entrada general MXN 10.",
+      "General admission MXN 10.",
+      "普通门票 10 墨西哥比索。"
+    ]
+  },
+  "bellas-artes-toluca": {
+    "source": "https://sic.gob.mx/ficha.php?table=museo&table_id=498",
+    "address": "Santos Degollado 102, Centro, CP 50000, Toluca, Estado de México",
+    "operator": [
+      "Secretaría de Cultura y Turismo del Estado de México.",
+      "State of Mexico Department of Culture and Tourism.",
+      "墨西哥州文化与旅游厅。"
+    ],
+    "hours": [
+      "Martes a sábado 10:00–18:00. Domingo 10:00–15:00.",
+      "Tuesday–Saturday 10:00–18:00. Sunday 10:00–15:00.",
+      "周二至周六 10:00–18:00。周日 10:00–15:00。"
+    ],
+    "admission": [
+      "Entrada libre.",
+      "Free admission.",
+      "免费入场。"
+    ]
+  },
+  "casa-toluca-1920": {
+    "source": "https://sic.gob.mx/ficha.php?table=museo&table_id=2162",
+    "address": "Miguel Hidalgo Poniente 506, Barrio de la Merced, Toluca",
+    "operator": [
+      "Secretaría de Cultura y Turismo del Estado de México.",
+      "State of Mexico Department of Culture and Tourism.",
+      "墨西哥州文化与旅游厅。"
+    ],
+    "hours": [
+      "Martes a domingo 10:00–18:00.",
+      "Tuesday–Sunday 10:00–18:00.",
+      "周二至周日 10:00–18:00。"
+    ],
+    "admission": [
+      "Entrada general MXN 20.",
+      "General admission MXN 20.",
+      "普通门票 20 墨西哥比索。"
+    ]
+  },
+  "torres-bicentenario": {
+    "source": "https://sic.gob.mx/ficha.php?table=museo&table_id=1471",
+    "address": "Av. José María Morelos Ote. s/n, Col. Reforma y Ferrocarriles Nacionales, CP 50070, Toluca, Estado de México",
+    "operator": [
+      "Secretaría de Cultura y Turismo del Estado de México.",
+      "State of Mexico Department of Culture and Tourism.",
+      "墨西哥州文化与旅游厅。"
+    ],
+    "hours": [
+      "Martes a sábado 10:00–18:00. Domingos y festivos 10:00–15:00.",
+      "Tuesday–Saturday 10:00–18:00. Sundays and public holidays 10:00–15:00.",
+      "周二至周六 10:00–18:00。周日和节假日 10:00–15:00。"
+    ],
+    "admission": [
+      "Entrada libre.",
+      "Free admission.",
+      "免费入场。"
+    ]
+  },
+  "museo-antropologia-toluca": {
+    "source": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=500",
+    "address": "Jesús Reyes Heroles 302, Col. Delegación San Buenaventura, CP 50110, Toluca, Estado de México",
+    "operator": [
+      "Secretaría de Cultura y Turismo del Estado de México.",
+      "State of Mexico Department of Culture and Tourism.",
+      "墨西哥州文化与旅游厅。"
+    ],
+    "hours": [
+      "Martes a sábado 10:00–18:00. Domingos y festivos 10:00–15:00.",
+      "Tuesday–Saturday 10:00–18:00. Sundays and public holidays 10:00–15:00.",
+      "周二至周六 10:00–18:00。周日和节假日 10:00–15:00。"
+    ],
+    "admission": [
+      "Entrada general MXN 10.",
+      "General admission MXN 10.",
+      "普通门票 10 墨西哥比索。"
+    ]
+  },
+  "museo-arte-moderno-toluca": {
+    "source": "https://sic.gob.mx/ficha.php?table=museo&table_id=488",
+    "address": "Blvd. Jesús Reyes Heroles 302, Col. San Buenaventura, CP 50110, Toluca, Estado de México",
+    "operator": [
+      "Secretaría de Cultura y Turismo del Estado de México.",
+      "State of Mexico Department of Culture and Tourism.",
+      "墨西哥州文化与旅游厅。"
+    ],
+    "hours": [
+      "Martes a sábado 10:00–18:00. Domingo 10:00–15:00.",
+      "Tuesday–Saturday 10:00–18:00. Sunday 10:00–15:00.",
+      "周二至周六 10:00–18:00。周日 10:00–15:00。"
+    ],
+    "admission": [
+      "Entrada general MXN 10.",
+      "General admission MXN 10.",
+      "普通门票 10 墨西哥比索。"
+    ]
+  },
+  "museo-virreinal-zinacantepec": {
+    "source": "https://sic.gob.mx/ficha.php?table=museo&table_id=262",
+    "address": "Independencia 101, Centro, CP 51350, Zinacantepec, Estado de México",
+    "operator": [
+      "Secretaría de Cultura y Turismo del Estado de México.",
+      "State of Mexico Department of Culture and Tourism.",
+      "墨西哥州文化与旅游厅。"
+    ],
+    "hours": [
+      "Martes a sábado 10:00–18:00. Domingos y festivos 10:00–15:00.",
+      "Tuesday–Saturday 10:00–18:00. Sundays and public holidays 10:00–15:00.",
+      "周二至周六 10:00–18:00。周日和节假日 10:00–15:00。"
+    ],
+    "admission": [
+      "Entrada general MXN 10.",
+      "General admission MXN 10.",
+      "普通门票 10 墨西哥比索。"
+    ]
+  },
+  "calixtlahuaca": {
+    "source": "https://sic.gob.mx/ficha.php?table=zona_arqueologica&table_id=32",
+    "address": "Cto. perimetral (Hidalgo) Loc. de San Francisco Calixtlahuaca, Centro, CP 55855, Toluca, México",
+    "operator": [
+      "La zona arqueológica está a cargo del INAH.",
+      "Mexico’s National Institute of Anthropology and History (INAH) oversees the site.",
+      "遗址由墨西哥国家人类学与历史研究所（INAH）管理。"
+    ]
+  },
+  "museo-del-barro": {
+    "source": "https://sic.gob.mx/ficha.php?table=museo&table_id=1658",
+    "address": "Av. Estado de México 10, Barrio de Santiaguito, CP 52140, Metepec, Estado de México",
+    "operator": [
+      "El Ayuntamiento de Metepec administra el museo.",
+      "The Metepec municipal government runs the museum.",
+      "博物馆由梅特佩克市政府管理。"
+    ],
+    "hours": [
+      "Martes a domingo 10:00–18:00.",
+      "Tuesday–Sunday 10:00–18:00.",
+      "周二至周日 10:00–18:00。"
+    ],
+    "admission": [
+      "Entrada libre.",
+      "Free admission.",
+      "免费入场。"
+    ]
+  },
+  "exconvento-san-juan-bautista": {
+    "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_metepec.pdf#page=7"
+  },
+  "calvario-metepec": {
+    "source": "https://arquidiocesistoluca.org.mx/templo-del-calvario-de-metepec/"
+  },
+  "mercado-artesanias-metepec": {
+    "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_metepec.pdf#page=7"
+  },
+  "parque-bicentenario-metepec": {
+    "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_metepec.pdf#page=7",
+    "photo": "https://miescaparate.com.mx/parque-bicentenario-metepec/"
+  },
+  "zacango": {
+    "source": "https://cepanaf.edomex.gob.mx/",
+    "operator": [
+      "El parque forma parte de la CEPANAF.",
+      "The park is under the State of Mexico parks and wildlife commission (CEPANAF).",
+      "公园由墨西哥州自然公园与动物管理委员会（CEPANAF）负责。"
+    ],
+    "photo": "https://antena125.com/noticias/invitan-a-convivir-con-baras-lemur-jirafas-y-rinocerontes-en-el-parque-ecologico"
+  }
+}
