@@ -33,12 +33,13 @@
     "place": "Corral de Piedra, Amanalco, Estado de México",
     "trip": "half",
     "photo": "https://www.timeoutmexico.mx/ciudad-de-mexico/que-hacer/parque-ecoturistico-corral-de-piedra",
-    "source": "https://conanp.gob.mx/conanp/dominios/proyprod/documentos/MAPPA%202012.pdf#page=42",
+    "source": "https://ri.uaemex.mx/bitstream/handle/20.500.11799/135504/Tesis.Alan%206%20sep%202022%20JGGC.pdf?sequence=1#page=232",
     "details": [
-      "El parque turístico es un proyecto ejidal de Corral de Piedra. Reserva media jornada para la orilla y una caminata, o un día si vas a comer y hacer otra actividad. Confirma acceso y tarifas en el parque.",
-      "The visitor park is a local ejido project. Allow half a day for the shore and a walk, or a full day if you add lunch and another activity. Check access and fees with the park.",
-      "生态公园是当地科拉尔德彼德拉社区的集体土地项目。沿岸加步行可排半天，想加午餐和其他活动可留一整天。开放和收费向园方查询。"
-    ]
+      "El parque turístico es un proyecto ejidal de Corral de Piedra. Reserva media jornada para la orilla y una caminata, o un día si vas a comer y hacer otra actividad. Confirma acceso y tarifas en el parque. Conduce al punto del parque en la localidad Corral de Piedra. Usa los letreros del ejido para el último tramo y confirma el acceso antes de salir.",
+      "The visitor park is a local ejido project. Allow half a day for the shore and a walk, or a full day if you add lunch and another activity. Check access and fees with the park. Drive to the park pin in the community of Corral de Piedra. Follow the ejido signs for the final stretch and check access before leaving.",
+      "生态公园是当地科拉尔德彼德拉社区的集体土地项目。沿岸加步行可排半天，想加午餐和其他活动可留一整天。开放和收费向园方查询。 导航到科拉尔德彼德拉社区的生态公园定位，最后一段按当地路标行驶，出发前先确认开放安排。"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=19.211028%2C-99.958111"
   },
   "piedra-herrada": {
     "place": "San Mateo Almomoloa, Temascaltepec, Estado de México",
@@ -234,6 +235,17 @@
       "Es un santuario en uso. Combina la visita con el museo de los hermanos Rayón y consulta en la entrada el horario de culto.",
       "The shrine is an active place of worship. Pair it with the López Rayón Brothers Museum and check the service schedule at the entrance.",
       "这里仍举行宗教活动，可与洛佩斯·拉永兄弟博物馆串成老城步行线。礼仪时间可在入口查看。"
+    ]
+  },
+  "cascada-el-molino": {
+    "place": "Ruta del Bosque 122, Avándaro, Valle de Bravo",
+    "map": "https://www.google.com/maps/search/?api=1&query=Cascada+Piedra+de+Molino%2C+Ruta+del+Bosque+122%2C+Av%C3%A1ndaro%2C+Valle+de+Bravo&query_place_id=ChIJV97zXoxkzYURHhZLk0O8pNQ",
+    "photo": "https://www.civitatis.com/en/mexico-city/valle-de-bravo-day-trip/",
+    "source": "https://turismo.valledebravo.gob.mx/",
+    "details": [
+      "La cascada junto a Ruta del Bosque figura también como Piedra de Molino. El mirador de carretera es la primera parada de la ruta.",
+      "The falls by Ruta del Bosque also go by Piedra de Molino. The roadside viewpoint is the first stop on the route.",
+      "Ruta del Bosque 路旁的这座瀑布也叫 Piedra de Molino。半日路线先从临路观景处开始。"
     ]
   }
 }

@@ -1,0 +1,44 @@
+{
+  "es": {
+    "title": "Ruta de media jornada: Avándaro, San Mateo Acatitlán y Amanalco",
+    "lead": "Un recorrido en coche con tres paradas cortas: la cascada junto al camino en Avándaro, la estupa del bosque cerca de San Mateo Acatitlán y el atrio de la parroquia en Amanalco de Becerra.",
+    "order": "Paradas y orden de visita",
+    "steps": [
+      "Empieza en Ruta del Bosque 122. Dedica 20–30 minutos al mirador de la Cascada El Molino y a volver al coche. Si el firme está mojado, quédate en la parte alta junto al acceso.",
+      "Sigue hacia San Mateo Acatitlán y Los Álamos para visitar la Gran Stupa Bön. Reserva 35–50 minutos en el recinto, además del traslado. Usa el punto de la estupa y toma el último tramo de terracería con calma.",
+      "Continúa por carretera hacia Amanalco de Becerra. Dedica 25–40 minutos al atrio y al centro. Si hay culto, céntrate en la fachada y el campanario."
+    ],
+    "planning": "Cómo organizar la mañana",
+    "timing": "Reserva unas 4–5 horas para las tres paradas, los traslados y el regreso a Valle de Bravo. Es un margen de planificación. Comprueba el tráfico y el acceso de la estupa ese día. Carga el mapa antes de salir y acuerda con el conductor la espera y el regreso si no vas en tu propio coche.",
+    "extra": "Si tienes el día completo",
+    "extension": "Deja el Parque Ecoturístico Corral de Piedra para después del tramo principal o para otra mañana. Es un destino distinto del centro de Amanalco. Usa el punto del parque, confirma el acceso con el ejido y deja luz para la vuelta."
+  },
+  "en": {
+    "title": "Half-day drive through Avándaro, San Mateo Acatitlán and Amanalco",
+    "lead": "Three short stops by car: the roadside falls in Avándaro, the forest stupa near San Mateo Acatitlán and the parish church forecourt in Amanalco de Becerra.",
+    "order": "Stops in order",
+    "steps": [
+      "Start at Ruta del Bosque 122. Allow 20–30 minutes for the El Molino Falls viewpoint and the walk back to the car. If the surface is wet, stay on the upper section by the entrance.",
+      "Continue towards San Mateo Acatitlán and Los Álamos for the Gran Stupa Bön. Allow 35–50 minutes at the site plus driving time. Use the stupa pin and take the final unpaved stretch slowly.",
+      "Continue by road to Amanalco de Becerra. Allow 25–40 minutes for the church forecourt and town centre. If a service is under way, spend your time outside looking at the façade and bell tower."
+    ],
+    "planning": "Planning your morning",
+    "timing": "Set aside around 4–5 hours for the three stops, driving and the return to Valle de Bravo. This is a planning allowance. Check traffic and stupa access on the day. Save the route before leaving and arrange waiting time and the return trip if you are hiring a driver.",
+    "extra": "If you have a full day",
+    "extension": "Save Corral de Piedra Ecotourism Park for after the main route or for another morning. The park is a separate destination from central Amanalco. Use the park pin, check access with the local ejido and leave daylight for the return."
+  },
+  "zh": {
+    "title": "阿万达罗—圣马特奥阿卡蒂特兰—阿马纳尔科半日自驾",
+    "lead": "开车串联三站，在阿万达罗看路边瀑布，在圣马特奥阿卡蒂特兰附近看林中佛塔，最后到阿马纳尔科德贝塞拉镇中心逛教堂前庭。",
+    "order": "三站游览顺序",
+    "steps": [
+      "先导航到 Ruta del Bosque 122 号。给埃尔莫利诺瀑布观景和步行返回停车处留 20–30 分钟。路面湿滑时，在入口旁的上层区域观景。",
+      "经圣马特奥阿卡蒂特兰往洛斯阿拉莫斯，抵达苯教大佛塔。除车程外，留 35–50 分钟参观。用佛塔地点导航，最后一段未铺装路慢行。",
+      "沿公路到阿马纳尔科德贝塞拉。教堂前庭和镇中心可留 25–40 分钟。遇到礼拜，就在外面看正立面和钟楼。"
+    ],
+    "planning": "怎么安排半天",
+    "timing": "三站、途中车程和返回巴耶德布拉沃共预留约 4–5 小时。出发当天看路况与佛塔开放安排，提前保存导航路线。包车时先约好各站等候时间和返程。",
+    "extra": "有一天时间怎么加站",
+    "extension": "科拉尔德彼德拉生态公园可放到主线之后，或另留一上午。公园与阿马纳尔科镇中心是两个目的地。导航到公园，并向当地集体土地管理方确认开放安排，留足日照返程。"
+  }
+}

@@ -52,6 +52,10 @@ related_places = {
     'stupa-bon': ['stupa-de-la-paz'],
 }
 review_snapshots = {
+    'stupa-bon': ('4.6', '378', 'https://www.google.com.do/travel/hotels/entity/CgsItY-C-ZqN0ZrzARAB'),
+    'corral-de-piedra': ('4.6', '725', 'https://www.google.co.ve/travel/hotels/entity/CgoIzcuF8ZbarMh1EAE'),
+    'cascada-el-molino': ('4.6', '161', 'https://wanderlog.com/place/details/10530913/cascada-piedra-de-molino'),
+
     'mercado-de-artesanias': ('4.4', '5,397', 'https://www.google.com.ec/travel/hotels/entity/ChgIrba_n7qp4-iZARoLL2cvMXRmdjB3cWcQAQ'),
     'museo-pagaza': ('4.6', '262', 'https://www.google.com.ec/travel/hotels/entity/ChgIrba_n7qp4-iZARoLL2cvMXRmdjB3cWcQAQ'),
     'cosmovitral': ('4.7', '55,613', 'https://www.google.com/travel/hotels/entity/ChoI3vrSuMjcxfvgARoNL2cvMTFiNmpoNTJwMBAB'),
@@ -115,6 +119,7 @@ areas = {
     'inah': 'San Francisco Calixtlahuaca, Toluca, Estado de México',
     'metepec': 'Metepec, Estado de México',
     'zacango': 'Calimaya, Estado de México',
+    'amanalco': 'Amanalco de Becerra, Estado de México',
 }
 area_groups = {}
 for line in (root / '.build/nearby-expansion.txt').read_text().splitlines():
@@ -131,7 +136,7 @@ for line in (root / '.build/nearby-expansion.txt').read_text().splitlines():
         'details': visit.get('details', texts[3:]),
     }
     if area not in {'valle', 'cultura'}:
-        practical[slug]['trip'] = 'full'
+        practical[slug]['trip'] = visit.get('trip', 'full')
     if 'operator' in visit:
         management[slug] = visit['operator']
     if 'hours' in visit:
@@ -146,6 +151,59 @@ related_places['calixtlahuaca'] = ['cosmovitral', 'museo-virreinal-zinacantepec'
 related_places['zacango'] = ['museo-del-barro', 'parque-bicentenario-metepec']
 
 names_by_slug = {record[0]: record[2:5] for record in records}
+route_slug = 'ruta-avandaro-acatitlan-amanalco'
+route_stops = ('cascada-el-molino', 'stupa-bon', 'parroquia-san-jeronimo-amanalco')
+route_copy = json.loads((root / '.build/amanalco-route.json').read_text())
+
+def guide_url(prefix, slug):
+    return f'{prefix}/que-ver-cerca/{slug}/'
+
+def alternate_urls(slug):
+    result = {lang: domain + guide_url(values[0], slug) for lang, values in languages.items()}
+    return result | {'x-default': result['es']}
+
+def html_alternates(slug):
+    return '\n'.join(f'<link rel="alternate" hreflang="{code}" href="{url}">' for code, url in alternate_urls(slug).items())
+
+def render_route(lang, prefix, index, header, footer):
+    copy = {key: [escape(step) for step in value] if isinstance(value, list) else escape(value)
+            for key, value in route_copy[lang].items()}
+    path = guide_url(prefix, route_slug)
+    nearby_label = escape(languages[lang][1])
+    steps = ''.join(
+        f'<li><p><a href="{guide_url(prefix, slug)}">{escape(names_by_slug[slug][index])}</a> {step}</p></li>'
+        for slug, step in zip(route_stops, copy['steps'])
+    )
+    extra_slug = 'corral-de-piedra'
+    extra = f'<p>{copy["extension"]} <a href="{guide_url(prefix, extra_slug)}">{escape(names_by_slug[extra_slug][index])}</a></p>'
+    route_header = header.replace('/que-ver-cerca/">', f'/que-ver-cerca/{route_slug}/">')
+    target = public / path.strip('/') / 'index.html'
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(f"""<!doctype html>
+<html lang="{lang}" data-lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{copy['title']} | Cascada Velo de Novia</title>
+<meta name="description" content="{copy['lead']}">
+<link rel="canonical" href="{domain}{path}">
+{html_alternates(route_slug)}
+<link rel="icon" href="/images/icon-192.png">
+<link rel="stylesheet" href="/css/styles.css">
+</head>
+{route_header}
+<section class="subhero"><div class="container">
+<p class="crumbs"><a href="{prefix}/que-ver-cerca/">{nearby_label}</a></p>
+<h1>{copy['title']}</h1>
+<p class="subhero-lead">{copy['lead']}</p>
+</div></section>
+{section(copy['order'], f'<ol>{steps}</ol>')}
+{section(copy['planning'], f'<p>{copy["timing"]}</p>', True)}
+{section(copy['extra'], extra)}
+</main>
+{footer}
+""")
+
 
 def section(heading, body, alt=False):
     cls = 'section section-alt' if alt else 'section'
@@ -176,7 +234,14 @@ for i, (lang, labels) in enumerate(languages.items()):
         visit = practical.get(slug, {})
         access_address, access_source, access_values = access.get(slug, ('', '', []))
         place = access_address or visit.get('place') or query + ', Estado de México'
+        if slug == 'stupa-bon':
+            place = 'Los Álamos, San Mateo Acatitlán, Valle de Bravo'
         maps = visit.get('map') or 'https://www.google.com/maps/search/?' + urlencode({'api': 1, 'query': (query + ', ' + access_address if access_address else query) + ', México'})
+        if slug == 'stupa-bon':
+            maps = 'https://www.google.com/maps/search/?' + urlencode({
+                'api': 1, 'query': 'Gran Stupa Bön, Los Álamos, Valle de Bravo',
+                'query_place_id': 'ChIJT1UuUV57zYURos4Mg9davAA',
+            })
         map_link = f'<a href="{escape(maps)}">{map_heading.format(name=name)}</a>'
         review_link = f'<a href="{escape(maps)}">{map_label}</a>'
         review_summary = ''
@@ -192,6 +257,12 @@ for i, (lang, labels) in enumerate(languages.items()):
                 'Google Travel excerpt consulted 10 Dec 2026',
                 '2026 年 12 月 10 日查阅的 Google Travel 摘录',
             )[i]
+            if slug == 'cascada-el-molino':
+                snapshot_label = (
+                    'Reseñas de Google reproducidas en Wanderlog, consulta 10 dic. 2026',
+                    'Google reviews reproduced on Wanderlog, consulted 10 Dec 2026',
+                    '2026 年 12 月 10 日查阅的 Wanderlog 所载 Google 评价',
+                )[i]
             review_summary = f'<p><strong>{review_label}</strong><br><a href="{review_source}">{snapshot_label}</a></p>'
 
         office_link = f'<a href="{tourism}">{office}</a>'
@@ -209,6 +280,9 @@ for i, (lang, labels) in enumerate(languages.items()):
         figure = ''
         if (public / photo.lstrip('/')).is_file():
             photo_label = ('Foto', 'Photo', '照片')[i]
+            photographer = expansion.get(slug, {}).get('photographer')
+            if photographer:
+                photo_label = f'{photo_label} · {escape(photographer)}'
             caption = f'<figcaption><a href="{escape(credit)}">{photo_label}</a></figcaption>' if credit else ''
             figure = f'<figure class="figure-card figure-inline"><img src="{photo}" alt="{name}" decoding="async">{caption}</figure>'
         locale_header = header.replace('/que-ver-cerca/">', f'/que-ver-cerca/{slug}/">')
@@ -351,6 +425,9 @@ for i, (lang, labels) in enumerate(languages.items()):
             f'<details><summary>{question}</summary><div>{answer}</div></details>'
             for question, answer in zip([*questions, combo_question, preparation_question], [instructions[0], observation, details, f'{transport} {map_link}', combo, preparation])
         ) + '</div>'
+        if slug in {*route_stops, 'corral-de-piedra'}:
+            route_title = escape(route_copy[lang]['title'])
+            nearby_section += section(route_title, f'<p><a href="{guide_url(prefix, route_slug)}">{route_title}</a></p>')
         about_section = section(about_label.format(name=name), f'<p>{about}</p>', True)
         if slug in {'piedra-herrada', 'el-capulin'}:
             photo_tip = ('Fotografía desde el punto que indique el guía y desactiva el flash antes de llegar a la colonia.', 'Take photos from the spot indicated by the guide and turn off flash before reaching the colony.', '在向导指定的位置拍摄，到达蝶群前先关闭闪光灯。')[i]
@@ -417,6 +494,11 @@ for i, (lang, labels) in enumerate(languages.items()):
             outings.append(f'<li class="place-card rel-card"><p class="kicker">{duration}</p>{card}<p>{description}</p></li>')
         else:
             cards.append(f'<li class="place-card rel-card">{card}<p>{description}</p></li>')
+    render_route(lang, prefix, i, header, footer)
+    route_title = escape(route_copy[lang]['title'])
+    route_lead = escape(route_copy[lang]['lead'])
+    route_card = f'<li class="place-card rel-card"><h3><a href="{guide_url(prefix, route_slug)}">{route_title}</a></h3><p>{route_lead}</p></li>'
+    cards.insert(0, route_card)
     grid = f'<section class="section" id="guias-de-lugares"><div class="container"><h2>{nearby}</h2><ul class="place-grid">{"".join(cards)}</ul></div></section>'
     if outings:
         grid += f'<section class="section section-alt" id="excursiones"><div class="container"><h2>{outing_heading}</h2><ul class="place-grid">{"".join(outings)}</ul></div></section>'
@@ -443,8 +525,8 @@ sitemap = public / 'sitemap.xml'
 xml = sitemap.read_text()
 xml = re.sub(r'<!-- nearby-guides:start -->.*?<!-- nearby-guides:end -->\s*', '', xml, flags=re.S)
 rows = []
-for slug, *_ in records:
-    urls = {lang: f'{domain}{values[0]}/que-ver-cerca/{slug}/' for lang, values in languages.items()}
-    links = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{lang}" href="{url}" />' for lang, url in (urls | {'x-default': urls['es']}).items())
-    rows.extend(f'  <url>\n    <loc>{url}</loc>{links}\n  </url>' for url in urls.values())
+for slug in [*(record[0] for record in records), route_slug]:
+    urls = alternate_urls(slug)
+    links = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{lang}" href="{url}" />' for lang, url in urls.items())
+    rows.extend(f'  <url>\n    <loc>{urls[lang]}</loc>{links}\n  </url>' for lang in languages)
 sitemap.write_text(xml.replace('</urlset>', '<!-- nearby-guides:start -->\n' + '\n'.join(rows) + '\n<!-- nearby-guides:end -->\n</urlset>'))

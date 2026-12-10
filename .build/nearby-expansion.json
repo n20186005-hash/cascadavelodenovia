@@ -30,8 +30,14 @@
     ]
   },
   "centro-literario-tres-arboles": {
-    "source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf",
-    "address": "Manzana 041, Centro, Valle de Bravo"
+    "source": "https://www.valledebravo.gob.mx/documentos/INFORME_2025.pdf#page=95",
+    "address": "Manzana 041, Centro, Valle de Bravo",
+    "photo": "https://www.valledebravo.gob.mx/documentos/INFORME_2025.pdf#page=95",
+    "operator": [
+      "Centro literario del Ayuntamiento de Valle de Bravo.",
+      "Literary centre operated by the Valle de Bravo municipality.",
+      "文学中心由巴耶德布拉沃市政府运营。"
+    ]
   },
   "espacio-odiseo": {
     "source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf",
@@ -107,7 +113,9 @@
     "photo": "https://www.reforma.com/viaja-al-pasado-minero-en-el-pueblo-magico-el-oro/ar2013723"
   },
   "presa-victoria": {
-    "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_el_oro.pdf#page=38"
+    "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_el_oro.pdf#page=38",
+    "photo": "https://commons.wikimedia.org/wiki/File:Presa_Victoria_de_El_Oro.jpg",
+    "photographer": "Alitzel Gwyneth Nava González"
   },
   "mercado-el-oro": {
     "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_el_oro.pdf#page=38"
@@ -141,7 +149,8 @@
   },
   "casa-santa-claus-tlalpujahua": {
     "source": "https://sic.gob.mx/ficha.php?table=casa_artesania&table_id=373",
-    "address": "Allende 10, Centro, CP 61060, Tlalpujahua, Michoacán de Ocampo"
+    "address": "Allende 10, Centro, CP 61060, Tlalpujahua, Michoacán de Ocampo",
+    "photo": "https://cnnespanol.cnn.com/2023/12/23/tlalpujahua-pueblo-mexico-esferas-navidad-orix"
   },
   "cosmovitral": {
     "source": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=51",
@@ -333,13 +342,15 @@
     ]
   },
   "exconvento-san-juan-bautista": {
-    "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_metepec.pdf#page=7"
+    "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_metepec.pdf#page=7",
+    "photo": "https://www.reforma.com/descubre-en-familia-el-pueblo-magico-de-metepec/ar2037027"
   },
   "calvario-metepec": {
     "source": "https://arquidiocesistoluca.org.mx/templo-del-calvario-de-metepec/"
   },
   "mercado-artesanias-metepec": {
-    "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_metepec.pdf#page=7"
+    "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_metepec.pdf#page=7",
+    "photo": "https://x.com/MetepecGobierno/status/1967241935980265830"
   },
   "parque-bicentenario-metepec": {
     "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_metepec.pdf#page=7",
@@ -353,5 +364,26 @@
       "公园由墨西哥州自然公园与动物管理委员会（CEPANAF）负责。"
     ],
     "photo": "https://antena125.com/noticias/invitan-a-convivir-con-baras-lemur-jirafas-y-rinocerontes-en-el-parque-ecologico"
+  },
+  "parroquia-san-jeronimo-amanalco": {
+    "source": "https://sitiosymonumentos.cultura.gob.mx/monumentos-inmuebles-de-propiedad-federal/parroquia-san-jeronimo/",
+    "address": "Centro, Amanalco de Becerra, Estado de México",
+    "operator": [
+      "Parroquia de San Jerónimo. La Secretaría de Cultura cataloga el inmueble histórico.",
+      "San Jerónimo parish. The Ministry of Culture lists the historic building.",
+      "教堂供圣热罗尼莫堂区使用，历史建筑由墨西哥文化部登记。"
+    ],
+    "hours": [
+      "Consulta en la parroquia el horario de culto antes de visitar el interior.",
+      "Check service times with the parish before visiting the interior.",
+      "计划入内参观时，可先向堂区查看礼拜时间。"
+    ],
+    "admission": [
+      "El recorrido exterior empieza en el atrio. Consulta con la parroquia las condiciones de acceso interior.",
+      "Start the exterior visit in the forecourt. Ask the parish about access inside.",
+      "外观从前庭开始参观，入内安排向堂区查询。"
+    ],
+    "trip": "half",
+    "photo": "https://visitmexico.com/es/destino/17786/amanalco-de-becerra-pueblo-con-encanto"
   }
 }
