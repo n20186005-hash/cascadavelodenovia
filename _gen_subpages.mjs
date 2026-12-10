@@ -1076,7 +1076,7 @@ function buildBody(slug, page, lang) {
         <a href="${langPath}/#cuando">${lang === 'zh' ? '何时去' : lang === 'en' ? 'When to go' : 'Cuándo ir'}</a>
         <a href="${langPath}/#faq">${lang === 'zh' ? '常见问题' : lang === 'en' ? 'FAQ' : 'Preguntas'}</a>
       </nav>
-      <div class="lang-switch" role="group" aria-label="Idioma">
+      <div class="lang-switch" role="group" aria-label="${lang === 'zh' ? '语言' : lang === 'en' ? 'Language' : 'Idioma'}">
         <a class="lang-btn${lang === 'es' ? ' is-active' : ''}" href="/${slug}/">es</a>
         <a class="lang-btn${lang === 'zh' ? ' is-active' : ''}" href="/zh/${slug}/">中</a>
         <a class="lang-btn${lang === 'en' ? ' is-active' : ''}" href="/en/${slug}/">en</a>
@@ -1087,7 +1087,7 @@ function buildBody(slug, page, lang) {
   <main id="contenido">
     <section class="subhero">
       <div class="container">
-        <nav class="crumbs" aria-label="Ruta de navegación">
+        <nav class="crumbs" aria-label="${lang === 'zh' ? '面包屑导航' : lang === 'en' ? 'Breadcrumb' : 'Ruta de navegación'}">
           <ol>
             <li><a href="${langPath}/">${HOME[lang]}</a></li>
             <li>${t(page.label)}</li>
@@ -1122,7 +1122,7 @@ ${explora}
         <p><strong>Cascada Velo de Novia · Valle de Bravo</strong></p>
         <p>${lang === 'zh' ? '本网站为独立的非营利景点科普项目，不代表任何政府或商家。' : lang === 'en' ? 'An independent, non-profit visitor-information project. Not an official site and not affiliated with any government or service provider.' : 'Proyecto independiente y sin ánimo de lucro de divulgación turística y natural. No es un sitio oficial; no representa a ningún gobierno ni prestador de servicios.'}</p>
       </div>
-      <nav aria-label="Enlaces del pie">
+      <nav aria-label="${lang === 'zh' ? '页脚链接' : lang === 'en' ? 'Footer links' : 'Enlaces del pie'}">
         <a href="${langPath}/#sobre">${lang === 'zh' ? '关于景点' : lang === 'en' ? 'About' : 'Sobre el lugar'}</a>
         <a href="${langPath}/#clima">${lang === 'zh' ? '天气' : lang === 'en' ? 'Weather' : 'Clima'}</a>
         <a href="${langPath}/#llegar">${lang === 'zh' ? '如何前往' : lang === 'en' ? 'Getting there' : 'Cómo llegar'}</a>
@@ -1131,7 +1131,7 @@ ${explora}
       </nav>
     </div>
     <div class="container foot-legal">
-      <p>© 2026 ${DOMAIN} · <a href="https://turismo.valledebravo.gob.mx/" target="_blank" rel="noopener noreferrer">Turismo Valle de Bravo</a></p>
+      <p>© 2026 ${DOMAIN} · <a href="https://turismo.valledebravo.gob.mx/" target="_blank" rel="noopener noreferrer">${lang === 'zh' ? '巴耶德布拉沃旅游局' : lang === 'en' ? 'Valle de Bravo Tourism' : 'Turismo Valle de Bravo'}</a></p>
     </div>
   </footer>
 

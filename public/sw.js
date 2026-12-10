@@ -1,8 +1,10 @@
 /* Service Worker – caché de la guía para acceso sin conexión */
-const VERSION = "cvdn-v1";
+const VERSION = "cvdn-v2";
 const CORE_ASSETS = [
   "/",
   "/index.html",
+  "/en/",
+  "/zh/",
   "/css/styles.css",
   "/js/main.js",
   "/js/i18n.js",
@@ -56,7 +58,9 @@ self.addEventListener("fetch", (event) => {
         .catch(() => {
           if (cached) return cached;
           if (event.request.mode === "navigate") {
-            return caches.match("/index.html");
+            const locale = url.pathname.split("/")[1];
+            const homepage = locale === "en" || locale === "zh" ? `/${locale}/` : "/index.html";
+            return caches.match(homepage);
           }
           return new Response("", { status: 503, statusText: "Sin conexión" });
         });

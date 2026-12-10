@@ -24,7 +24,7 @@
   <meta property="og:site_name" content="Cascada Velo de Novia" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:image" content="https://cascadavelodenovia.com/images/cascada-velo-de-novia-vista-principal-1.jpg" />
-  <meta property="og:image:alt" content="Cascada Velo de Novia en Valle de Bravo, Estado de México" />
+  <meta property="og:image:alt" content="Cascada Velo de Novia in Valle de Bravo, Estado de México" />
   <meta property="og:image:width" content="1600" />
   <meta property="og:image:height" content="1200" />
 
@@ -178,11 +178,11 @@
 </head>
 
 <body id="inicio">
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <a class="skip-link" href="#contenido">Skip to content</a>
 
   <header class="site-head">
     <div class="container head-inner">
-      <a class="brand" href="#inicio" aria-label="Cascada Velo de Novia – inicio">
+      <a class="brand" href="#inicio" aria-label="Cascada Velo de Novia – home">
         <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
           <path fill="#ffffff" d="M16 2C9 9 5 13.5 5 18.5a11 11 0 0 0 22 0C27 13.5 23 9 16 2Z" />
           <path fill="#8fd3d0" d="M16 6.5c-1.2 3.2-1.9 5.6-2 8.3 1 .6 1.9 1 3 1.3a13 13 0 0 1 1.3-.5c.1-2.9-.7-5.6-2.3-9.1Z" />
@@ -190,20 +190,20 @@
         <span class="brand-name">Cascada <em>Velo de Novia</em></span>
       </a>
 
-      <nav class="main-nav" aria-label="Navegación principal">
-        <a href="#sobre" data-t="nav_about">Sobre el lugar</a>
-        <a href="#clima" data-t="nav_weather">Clima</a>
-        <a href="#llegar" data-t="nav_arrive">Cómo llegar</a>
-        <a href="#alrededor" data-t="nav_around">Qué ver cerca</a>
-        <a href="#cuando" data-t="nav_when">Cuándo ir</a>
-        <a href="#faq" data-t="nav_faq">Preguntas frecuentes</a>
-        <a href="#fuentes" data-t="nav_sources">Fuentes</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#sobre" data-t="nav_about">About</a>
+        <a href="#clima" data-t="nav_weather">Weather</a>
+        <a href="#llegar" data-t="nav_arrive">Getting there</a>
+        <a href="#alrededor" data-t="nav_around">Nearby sights</a>
+        <a href="#cuando" data-t="nav_when">Best time</a>
+        <a href="#faq" data-t="nav_faq">FAQ</a>
+        <a href="#fuentes" data-t="nav_sources">Sources</a>
       </nav>
 
-      <div class="lang-switch" role="group" aria-label="Idioma">
-        <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">es</button>
-        <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中</button>
-        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">en</button>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a class="lang-btn" hreflang="es" href="/">es</a>
+        <a class="lang-btn" hreflang="zh" href="/zh/">中</a>
+        <a class="lang-btn is-active" hreflang="en" href="/en/" aria-current="page">en</a>
       </div>
     </div>
   </header>
@@ -212,49 +212,43 @@
     <!-- Portada -->
     <section class="hero" id="cascada-velo-de-novia">
       <img class="hero-img" src="/images/cascada-velo-de-novia-vista-principal-1.jpg"
-        alt="Cascada Velo de Novia – vista principal en Valle de Bravo, Estado de México"
+        alt="Main view of Cascada Velo de Novia in Valle de Bravo, State of Mexico"
         width="1600" height="1200" fetchpriority="high" decoding="async" />
       <div class="hero-overlay"></div>
       <div class="container hero-content">
-        <nav class="crumbs" aria-label="Ruta de navegación">
+        <nav class="crumbs" aria-label="Breadcrumb">
           <ol>
-            <li><a href="#inicio" data-t="crumb_home">Inicio</a></li>
-            <li>Cascada Velo de Novia → Valle de Bravo → Estado de México → México</li>
+            <li><a href="#inicio" data-t="crumb_home">Home</a></li>
+            <li>Cascada Velo de Novia → Valle de Bravo → State of Mexico → Mexico</li>
           </ol>
         </nav>
-        <h1>Cascada Velo de Novia en Valle de Bravo <span class="h1-city">(Avándaro)</span></h1>
-        <p class="hero-lead" data-t="hero_lead">
-          Guía informativa y gratuita del impresionante mirador natural de ~35&nbsp;m en el corazón del
-          Pueblo Mágico de Valle de Bravo. Clima en vivo, cómo llegar, costos, rutas, historia y consejos de visitante responsable.
-        </p>
+        <h1>Cascada Velo de Novia in Valle de Bravo <span class="h1-city">(Avándaro)</span></h1>
+        <p class="hero-lead" data-t="hero_lead">A non-profit visitor guide to the ~35 m Bride's Veil waterfall in the heart of Valle de Bravo, a Pueblo Mágico in State of Mexico. Live weather, directions, costs, routes, history and responsible-visit tips.</p>
         <div class="hero-cta">
-          <a class="btn btn-light" href="#clima" data-t="cta_weather">Ver clima ahora</a>
-          <a class="btn btn-ghost" href="#llegar" data-t="cta_map">Cómo llegar + mapa</a>
+          <a class="btn btn-light" href="#clima" data-t="cta_weather">Live weather</a>
+          <a class="btn btn-ghost" href="#llegar" data-t="cta_map">How to get there + map</a>
         </div>
 
-        <ul class="chips" aria-label="Datos rápidos">
-          <li class="chip"><span data-t="chip_rating">Valoración</span> <strong>4.7/5</strong> <small data-t="chip_reviews">(7 448 reseñas)</small></li>
-          <li class="chip"><span data-t="chip_height">Altura de caída</span> <strong>≈ 35 m</strong></li>
-          <li class="chip"><span data-t="chip_hours">Horario</span> <strong>6:00–18:30</strong></li>
-          <li class="chip"><span data-t="chip_cost">Entrada</span> <strong data-t="chip_cost_free">Gratuita*</strong></li>
-          <li class="chip"><span data-t="chip_type">Tipo</span> <strong data-t="chip_type_val">Mirador natural / cascada</strong></li>
+        <ul class="chips" aria-label="Quick facts">
+          <li class="chip"><span data-t="chip_rating">Rating</span> <strong>4.7/5</strong> <small data-t="chip_reviews">(7,448 reviews)</small></li>
+          <li class="chip"><span data-t="chip_height">Drop height</span> <strong>≈ 35 m</strong></li>
+          <li class="chip"><span data-t="chip_hours">Opening hours</span> <strong>6:00–18:30</strong></li>
+          <li class="chip"><span data-t="chip_cost">Entry</span> <strong data-t="chip_cost_free">Free*</strong></li>
+          <li class="chip"><span data-t="chip_type">Type</span> <strong data-t="chip_type_val">Natural viewpoint / waterfall</strong></li>
         </ul>
-        <p class="hero-note" data-t="hero_note">*Cooperación voluntaria de ~20–50&nbsp;MXN para mantenimiento del parque.</p>
-        <p class="hero-verify">Datos de acceso y costos verificados en octubre de 2026. Confirma horarios y tarifas en el portal oficial del municipio antes de viajar.</p>
+        <p class="hero-note" data-t="hero_note">*Free park entry; voluntary maintenance donation and parking fees apply – see below.</p>
+        <p class="hero-verify">Access and fees reviewed in October 2026. Check opening hours and prices on the municipal tourism website before your trip.</p>
       </div>
     </section>
 
     <!-- Clima en vivo -->
     <section class="section" id="clima" aria-labelledby="titulo-clima">
       <div class="container">
-        <p class="kicker" data-t="k_weather">Planifica tu visita</p>
-        <h2 id="titulo-clima" data-t="h_weather">Clima y tiempo en la Cascada Velo de Novia</h2>
-        <p class="section-lead" data-t="w_lead">
-          Condiciones actuales y pronóstico de 7 días junto a la cascada, con recomendaciones prácticas:
-          qué ponerse, qué llevar y cuándo conviene aplazar la caminata.
-        </p>
+        <p class="kicker" data-t="k_weather">Plan ahead</p>
+        <h2 id="titulo-clima" data-t="h_weather">Weather at Cascada Velo de Novia</h2>
+        <p class="section-lead" data-t="w_lead">Current conditions and a 7-day forecast for the falls, with practical tips on what to wear, what to bring and when to postpone your hike.</p>
         <div id="weather-root" class="weather-root" aria-live="polite">
-          <div class="weather-loading" data-t="w_loading">Consultando el tiempo…</div>
+          <div class="weather-loading" data-t="w_loading">Checking the weather…</div>
         </div>
       </div>
     </section>
@@ -262,97 +256,61 @@
     <!-- Qué es / Sobre -->
     <section class="section section-alt" id="sobre" aria-labelledby="titulo-sobre">
       <div class="container">
-        <p class="kicker" data-t="k_about">Conoce el lugar</p>
-        <h2 id="titulo-sobre" data-t="h_about">Sobre la Cascada Velo de Novia</h2>
+        <p class="kicker" data-t="k_about">Discover</p>
+        <h2 id="titulo-sobre" data-t="h_about">About Cascada Velo de Novia</h2>
 
-        <p data-t="p_intro">
-          Bienvenido a la <strong>Cascada Velo de Novia</strong>, el gran atractivo natural de
-          <strong>San Lorenzo</strong>, reconocida como el <strong>Velo de Novia</strong> de
-          <strong>Valle de Bravo</strong>, <strong>Estado de México</strong>, <strong>México</strong>.
-          Este destino es el punto de encuentro de familias, parejas y viajeros que buscan naturaleza,
-          aire fresco de montaña y uno de los miradores de cascada más fotografiados de la región.
-        </p>
-        <p data-t="p_about_1">
-          Su caída de unos <strong>35 metros</strong> se desliza entre paredes de roca volcánica
-          formando una cortina de agua blanca que, según los lugareños, semeja el <em>velo de una novia</em>.
-          El salto se encuentra dentro del <strong>Parque Velo de Novia</strong>, un bosque de pino y oyamel
-          con áreas de descanso, asadores y pequeños senderos que suben por la cañada hasta los miradores altos.
-        </p>
+        <p data-t="p_intro">Welcome to <strong>Cascada Velo de Novia</strong>, the great natural landmark of <strong>San Lorenzo</strong>, widely recognized as the iconic <strong>Velo de Novia</strong> of <strong>Valle de Bravo</strong>, <strong>State of Mexico</strong>, <strong>Mexico</strong>. This destination is where families, couples and nature lovers come together to enjoy mountain air and one of the region's most photographed waterfall viewpoints.</p>
+        <p data-t="p_about_1">Its roughly <strong>35-metre</strong> drop slides down volcanic rock walls as a white curtain of water that locals say resembles a <em>bride's veil</em>. The falls sit inside <strong>Parque Velo de Novia</strong>, a pine and oyamel forest with rest areas, grills and short trails climbing the ravine to upper viewpoints.</p>
 
         <div class="grid2 media-grid">
           <figure class="figure-card">
             <img src="/images/cascada-velo-de-novia-salto-agua-1.jpg" width="1050" height="1400" loading="lazy" decoding="async"
-              alt="Salto de agua de la Cascada Velo de Novia entre la vegetación, Valle de Bravo" />
-            <figcaption data-t="cap_fall">La cortina de agua que da nombre al sitio.</figcaption>
+              alt="Cascada Velo de Novia falling through vegetation in Valle de Bravo" />
+            <figcaption data-t="cap_fall">The white water curtain that gives the site its name.</figcaption>
           </figure>
           <figure class="figure-card">
             <img src="/images/mirador-velo-de-novia-bosque-1.jpg" width="1050" height="1400" loading="lazy" decoding="async"
-              alt="Mirador de la Cascada Velo de Novia rodeado de bosque de montaña" />
-            <figcaption data-t="cap_view">Miradores del parque entre el bosque de montaña.</figcaption>
+              alt="Cascada Velo de Novia viewpoint surrounded by mountain forest" />
+            <figcaption data-t="cap_view">Forest viewpoints of the park.</figcaption>
           </figure>
         </div>
 
-        <h3 data-t="sub_geology">Geología y entorno</h3>
-        <p data-t="p_geo">
-          Valle de Bravo se asienta sobre el cinturón volcánico mexicano. Los arroyos que nacen en las laderas
-          boscosas de la sierra descienden por cañadas de origen volcánico hasta el vaso de la presa
-          <strong>Lago de Valle de Bravo (Avándaro)</strong>. La Cascada Velo de Novia es uno de estos saltos:
-          el agua corre sobre roca basáltica, excava pozas poco profundas y mantiene un microclima fresco y húmedo
-          que favorece una vegetación exuberante de pino, oyamel, encino y musgos.
-        </p>
+        <h3 data-t="sub_geology">Geology and surroundings</h3>
+        <p data-t="p_geo">Valle de Bravo lies on the Mexican Volcanic Belt. Streams born in the forested ridges run down volcanic ravines into the <strong>Valle de Bravo reservoir (Lake Avándaro)</strong>. Cascada Velo de Novia is one of those falls: water flows over basaltic rock, scours shallow pools and keeps a cool, moist microclimate that supports lush pine, oyamel, oak and moss.</p>
 
-        <h3 data-t="sub_legend">Historia, nombre y leyenda</h3>
-        <p data-t="p_legend_1">
-          El nombre <em>Velo de Novia</em> se explica por sí solo: en temporada de lluvias la caída se ensancha
-          hasta parecer la tela blanca y traslúcida de un velo nupcial. Aunque algunas personas escriben
-          <em>«cascada de la novia»</em> o simplemente <em>«velo de novia»</em>, el nombre oficial del salto
-          es <strong>Cascada Velo de Novia</strong>.
-        </p>
-        <p data-t="p_legend_2">
-          Una leyenda local cuenta que una joven del pueblo, desconsolada por un amor no correspondido,
-          solía sentarse a contemplar el agua; con el tiempo, la caída se volvió el símbolo de su historia:
-          un velo blanco que cae como lágrimas entre la montaña. La tradición oral de la región y los guiños
-          románticos del nombre han convertido el sitio en un lugar favorito para pedidas de mano y sesiones
-          fotográficas de novios.
-        </p>
+        <h3 data-t="sub_legend">History, name and legend</h3>
+        <p data-t="p_legend_1">The name Velo de Novia means 'bride's veil': in the rainy season the curtain widens until it looks like a white, translucent wedding veil. Some people write 'cascada de la novia' or simply 'velo de novia', but the official name of the falls is <strong>Cascada Velo de Novia</strong>.</p>
+        <p data-t="p_legend_2">A local legend tells of a young woman heartbroken by unrequited love who used to sit and gaze at the water; in time the falls became the symbol of her story – a white veil falling like tears through the mountain. That oral tradition, plus the romance of the name, makes the site a favourite for proposals and wedding photo shoots.</p>
       </div>
     </section>
 
     <!-- Ubicación y cómo llegar -->
     <section class="section" id="llegar" aria-labelledby="titulo-llegar">
       <div class="container">
-        <p class="kicker" data-t="k_arrive">Ubicación</p>
-        <h2 id="titulo-llegar" data-t="h_arrive">Ubicación y cómo llegar a la Cascada Velo de Novia en Valle de Bravo</h2>
+        <p class="kicker" data-t="k_arrive">Location</p>
+        <h2 id="titulo-llegar" data-t="h_arrive">Location & how to visit Velo de Novia in Valle de Bravo</h2>
 
         <div class="grid2">
           <div>
             <address class="address-card">
-              <strong data-t="addr_title">Dirección</strong><br />
+              <strong data-t="addr_title">Address</strong><br />
               Manzana 025, San Lorenzo,<br />
               51200 Valle de Bravo,<br />
               Estado de México, México<br />
-              <span data-t="addr_plus">Código Plus:</span> 5V75+J4 · <span data-t="addr_coord">Coordenadas:</span> 19.16409, -100.44700<br />
-              <a href="https://maps.app.goo.gl/ackDBs5M4dCWDmJu6" target="_blank" rel="noopener noreferrer" data-t="addr_mapbtn">Abrir en Google Maps →</a>
+              <span data-t="addr_plus">Plus Code:</span> 5V75+J4 · <span data-t="addr_coord">Coordinates:</span> 19.16409, -100.44700<br />
+              <a href="https://maps.app.goo.gl/ackDBs5M4dCWDmJu6" target="_blank" rel="noopener noreferrer" data-t="addr_mapbtn">Open in Google Maps →</a>
             </address>
-            <p data-t="p_locate_1">
-              La cascada está en la localidad de <strong>San Lorenzo</strong>, al sur del vaso de la presa,
-              dentro del <strong>Parque Velo de Novia</strong>. Desde el centro de Valle de Bravo se llega en
-              unos <strong>20 minutos en auto</strong> siguiendo la salida hacia <strong>Avándaro</strong> y
-              los señalamientos del parque; el último tramo es por camino rural con pendientes moderadas.
-            </p>
+            <p data-t="p_locate_1">The falls are in <strong>San Lorenzo</strong>, south of the reservoir, inside <strong>Parque Velo de Novia</strong>. From Valle de Bravo's centre it takes about <strong>20 minutes by car</strong> towards <strong>Avándaro</strong>, following the park signs; the final stretch is a rural road with moderate slopes.</p>
           </div>
           <div>
-            <h3 data-t="sub_how">Cómo llegar</h3>
+            <h3 data-t="sub_how">How to get there</h3>
             <ol class="steps">
-              <li data-t="step_1"><strong>Desde CDMX o Toluca:</strong> toma la autopista/carretera a Toluca y sigue hacia Valle de Bravo (≈ 2 h 15 min–2 h 45 min desde CDMX).</li>
-              <li data-t="step_2"><strong>En el pueblo:</strong> pasa por el centro y dirige hacia Avándaro / San Lorenzo.</li>
-              <li data-t="step_3"><strong>Al llegar:</strong> estaciona en la zona habilitada junto a la entrada del Parque Velo de Novia y registra tu llegada.</li>
-              <li data-t="step_4"><strong>Transporte público:</strong> autobús CDMX/Toluca → Valle de Bravo; después taxi o colectivo a San Lorenzo.</li>
+              <li data-t="step_1"><strong>From Mexico City or Toluca:</strong> take the highway to Toluca, then continue to Valle de Bravo (about 2 h 15 min–2 h 45 min from Mexico City).</li>
+              <li data-t="step_2"><strong>In town:</strong> pass through the centre and head towards Avándaro / San Lorenzo.</li>
+              <li data-t="step_3"><strong>Arriving:</strong> park in the designated area next to the Parque Velo de Novia entrance and check in.</li>
+              <li data-t="step_4"><strong>Public transport:</strong> bus (Mexico City/Toluca → Valle de Bravo), then taxi or shared van to San Lorenzo.</li>
             </ol>
-            <p class="note-box" data-t="note_parking">
-              El sendero principal es de dificultad ligera a moderada (≈ 3.7 km ida y vuelta). Usa calzado cerrado
-              antiderrapante; en lluvias el piso es resbaloso.
-            </p>
+            <p class="note-box" data-t="note_parking">The main trail is light to moderate (about 3.7 km round trip). Wear closed, non-slip shoes; the ground is slippery in the rain.</p>
           </div>
         </div>
 
@@ -361,7 +319,7 @@
             src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d429005.01823858713!2d-100.4470019!3d19.1640919!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cd64410accf57b%3A0x2caaba11846de1cb!2sCascada%20Velo%20de%20Novia!5e1!3m2!1szh-CN!2s!4v1788838713630!5m2!1szh-CN!2s"
             width="100%" height="460" style="border:0;" allowfullscreen=""
             loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
-            title="Mapa de la Cascada Velo de Novia, Valle de Bravo"></iframe>
+            title="Map of Cascada Velo de Novia, Valle de Bravo"></iframe>
         </div>
       </div>
     </section>
@@ -369,74 +327,64 @@
     <!-- Alrededores -->
     <section class="section section-alt" id="alrededor" aria-labelledby="titulo-alrededor">
       <div class="container">
-        <p class="kicker" data-t="k_around">Alrededores</p>
-        <h2 id="titulo-alrededor" data-t="h_around">Atracciones y puntos de interés alrededor de la Cascada Velo de Novia</h2>
-        <p data-t="p_cluster">
-          Cuando visitas la <strong>Cascada Velo de Novia</strong> puedes explorar fácilmente otros hitos del
-          Pueblo Mágico, como el <strong>Lago de Valle de Bravo</strong> y el <strong>Centro Histórico de
-          Valle de Bravo</strong>. Aquí tienes los sitios más cercanos para armar un recorrido:
-        </p>
+        <p class="kicker" data-t="k_around">Nearby</p>
+        <h2 id="titulo-alrededor" data-t="h_around">Landmarks & attractions around Velo de Novia</h2>
+        <p data-t="p_cluster">When visiting <strong>Cascada Velo de Novia</strong> you can easily explore other highlights of the Pueblo Mágico, such as <strong>Lake Valle de Bravo</strong> and the <strong>Historic Centre of Valle de Bravo</strong>. Great options to combine in one trip:</p>
 
         <p class="section-foot" id="nearby-guides-link"><a href="/en/que-ver-cerca/#guias-de-lugares">Nearby attraction guides</a></p>
         <ul class="place-grid">
           <li class="place-card">
-            <a href="/en/que-ver-cerca/lago-avandaro/"><h3 data-t="pl_lake">Lago de Valle de Bravo (Avándaro)</h3></a>
-            <p data-t="pl_lake_d">Embarcadero, paseos en lancha y miradores sobre el vaso de la presa, a pocos minutos de la cascada.</p>
+            <a href="/en/que-ver-cerca/lago-avandaro/"><h3 data-t="pl_lake">Lake Valle de Bravo (Avándaro)</h3></a>
+            <p data-t="pl_lake_d">Boardwalk, boat rides and reservoir viewpoints just minutes from the falls.</p>
           </li>
           <li class="place-card">
-            <h3 data-t="pl_centro">Centro Histórico de Valle de Bravo</h3>
-            <p data-t="pl_centro_d">Plaza principal, parroquia de San Francisco de Asís, callejones empedrados, cafés y mercados de artesanías.</p>
+            <h3 data-t="pl_centro">Historic Centre of Valle de Bravo</h3>
+            <p data-t="pl_centro_d">Main square, San Francisco de Asís parish, cobbled lanes, cafés and craft markets.</p>
           </li>
           <li class="place-card">
-            <a href="/en/que-ver-cerca/la-pena/"><h3 data-t="pl_pena">Mirador La Peña</h3></a>
-            <p data-t="pl_pena_d">Atardeceres y despegue de parapente con vista panorámica del pueblo y la laguna.</p>
+            <a href="/en/que-ver-cerca/la-pena/"><h3 data-t="pl_pena">La Peña viewpoint</h3></a>
+            <p data-t="pl_pena_d">Paragliding take-off with panoramic sunset views of the town and the lake.</p>
           </li>
           <li class="place-card">
             <a href="/en/que-ver-cerca/cascada-el-molino/"><h3 data-t="pl_molino">Cascada El Molino</h3></a>
-            <p data-t="pl_molino_d">Otra caída cercana en la misma zona boscosa de San Lorenzo, ideal para combinar en la misma salida.</p>
+            <p data-t="pl_molino_d">Another nearby waterfall in the same forested area of San Lorenzo – easy to combine.</p>
           </li>
           <li class="place-card">
             <a href="/en/que-ver-cerca/mirador-de-la-cruz/"><h3 data-t="pl_cruz">Mirador de la Cruz</h3></a>
-            <p data-t="pl_cruz_d">Corto ascenso con vista amplia de la presa y el pueblo.</p>
+            <p data-t="pl_cruz_d">A short climb with wide views over the reservoir and town.</p>
           </li>
           <li class="place-card">
-            <a href="/en/que-ver-cerca/stupa-bon/"><h3 data-t="pl_stupa">La Stupa Bön (jardín oriental)</h3></a>
-            <p data-t="pl_stupa_d">Recinto budista al aire libre con jardines serenos, a unos minutos del centro.</p>
+            <a href="/en/que-ver-cerca/stupa-bon/"><h3 data-t="pl_stupa">La Stupa Bön (oriental garden)</h3></a>
+            <p data-t="pl_stupa_d">An open-air Buddhist garden a few minutes from the centre.</p>
           </li>
         </ul>
         <!-- recent-nearby:start -->
 <div class="section-foot" id="new-nearby"><h2>More places and routes to explore</h2><ul class="place-grid"><li class="place-card"><h3><a href="/en/que-ver-cerca/muelle-municipal/">Municipal Pier</a></h3></li><li class="place-card"><h3><a href="/en/que-ver-cerca/centro-literario-tres-arboles/">Tres Árboles Literary Centre</a></h3></li><li class="place-card"><h3><a href="/en/que-ver-cerca/parroquia-san-jeronimo-amanalco/">San Jerónimo Parish Church in Amanalco</a></h3></li><li class="place-card"><h3><a href="/en/que-ver-cerca/ruta-avandaro-acatitlan-amanalco/">Half-day drive through Avándaro, San Mateo Acatitlán and Amanalco</a></h3></li></ul></div>
 <!-- recent-nearby:end -->
-        <p class="section-foot" data-t="p_around_more">
-          Consulta el calendario y el mapa turístico en el portal oficial del municipio:
-          <a href="https://turismo.valledebravo.gob.mx/" target="_blank" rel="noopener noreferrer">turismo.valledebravo.gob.mx</a>.
-        </p>
+        <p class="section-foot" data-t="p_around_more">Check the events calendar and official tourist map of the municipality:</p>
       </div>
     </section>
 
     <!-- Servicios y facilidades -->
     <section class="section" id="servicios" aria-labelledby="titulo-servicios">
       <div class="container">
-        <p class="kicker" data-t="k_services">Antes de salir</p>
-        <h2 id="titulo-servicios" data-t="h_services">Servicios y facilidades cercanas</h2>
-        <p data-t="p_services">
-          Guía neutral de servicios en la zona (no mencionamos establecimientos particulares): qué encontrar,
-          cómo prepararte y qué conviene llevar.
-        </p>
+        <p class="kicker" data-t="k_services">Plan before you go</p>
+        <h2 id="titulo-servicios" data-t="h_services">Visitor services & nearby facilities</h2>
+        <p data-t="p_services">A neutral guide to local facilities (we don't name specific businesses) so you can prepare.</p>
         <ul class="fac-list">
-          <li><strong data-t="f_wc">Baños / sanitarios:</strong> <span data-t="f_wc_d">existen aseos en la zona de estacionamiento (a veces con cuota simbólica); lleva papel higiénico y gel antibacterial.</span></li>
-          <li><strong data-t="f_park">Estacionamiento:</strong> <span data-t="f_park_d">área vigilada junto al acceso, ~50 MXN por día; los fines de semana se llena desde temprano.</span></li>
-          <li><strong data-t="f_food">Comida y bebida:</strong> <span data-t="f_food_d">puestos locales de antojitos, fruta y bebidas cerca de la entrada (efectivo); restaurantes de cocina mexicana en el centro del pueblo.</span></li>
-          <li><strong data-t="f_lodge">Hospedaje:</strong> <span data-t="f_lodge_d">en Valle de Bravo y Avándaro hay cabañas, hoteles boutique, hostales y casas vacacionales; reserva con anticipación en temporada alta.</span></li>
-          <li><strong data-t="f_shop">Abarrotes y supermercados:</strong> <span data-t="f_shop_d">tiendas de conveniencia y supermercados en el centro; compra agua y víveres antes de entrar al parque.</span></li>
-          <li><strong data-t="f_fuel">Gasolina y carga eléctrica:</strong> <span data-t="f_fuel_d">gasolineras en la carretera de acceso y periferia; hay puntos de carga para vehículos eléctricos en la zona céntrica (verifica disponibilidad en las aplicaciones de tu vehículo).</span></li>
-          <li><strong data-t="f_atm">Cajeros y farmacia:</strong> <span data-t="f_atm_d">cajeros automáticos y farmacias disponibles en el centro de Valle de Bravo.</span></li>
-          <li><strong data-t="f_signal">Conectividad:</strong> <span data-t="f_signal_d">la señal celular es irregular dentro del parque; descarga el mapa sin conexión antes de llegar.</span></li>
+          <li><strong data-t="f_wc">Restrooms:</strong> <span data-t="f_wc_d">Toilets exist near the parking area (sometimes a small fee); bring your own paper and hand gel.</span></li>
+          <li><strong data-t="f_park">Parking:</strong> <span data-t="f_park_d">A supervised lot near the entrance costs about 50 MXN/day; it fills up early on weekends.</span></li>
+          <li><strong data-t="f_food">Food & drink:</strong> <span data-t="f_food_d">Local snack stalls near the entrance (cash); Mexican restaurants in the town centre.</span></li>
+          <li><strong data-t="f_lodge">Lodging:</strong> <span data-t="f_lodge_d">Valle de Bravo and Avándaro offer cabins, boutique hotels, hostels and vacation homes; book ahead in high season.</span></li>
+          <li><strong data-t="f_shop">Groceries & supermarkets:</strong> <span data-t="f_shop_d">Convenience stores and supermarkets in the centre – buy water and snacks before entering the park.</span></li>
+          <li><strong data-t="f_fuel">Fuel & EV charging:</strong> <span data-t="f_fuel_d">Petrol stations on the access road and town outskirts; EV chargers in the central area (check availability in your vehicle's app).</span></li>
+          <li><strong data-t="f_atm">ATMs & pharmacy:</strong> <span data-t="f_atm_d">ATMs and pharmacies are available in the centre of Valle de Bravo.</span></li>
+          <li><strong data-t="f_signal">Connectivity:</strong> <span data-t="f_signal_d">Cell signal is patchy inside the park; download an offline map first.</span></li>
         </ul>
         <figure class="figure-card figure-inline">
           <img src="/images/lago-avandaro-valle-de-bravo-1.jpg" width="1050" height="1400" loading="lazy" decoding="async"
-            alt="Lago de Valle de Bravo (Avándaro) cerca de la Cascada Velo de Novia" />
-          <figcaption data-t="cap_lake">El Lago de Valle de Bravo, vecino inmediato de la cascada.</figcaption>
+            alt="Valle de Bravo Lake (Avándaro) near Cascada Velo de Novia" />
+          <figcaption data-t="cap_lake">Lake Valle de Bravo, the waterfall's immediate neighbour.</figcaption>
         </figure>
       </div>
     </section>
@@ -444,103 +392,87 @@
     <!-- Mejor época / estrategia trimestral -->
     <section class="section section-alt" id="cuando" aria-labelledby="titulo-cuando">
       <div class="container">
-        <p class="kicker" data-t="k_when">Planifica por temporada</p>
-        <h2 id="titulo-cuando" data-t="h_when">Cuándo visitar: estrategia por estaciones</h2>
-        <p data-t="p_when">
-          Tabla orientativa basada en el comportamiento climático histórico de la región (referencia de promedios
-          multianuales del Servicio Meteorológico Nacional). El caudal real depende de las lluvias recientes.
-        </p>
+        <p class="kicker" data-t="k_when">By season</p>
+        <h2 id="titulo-cuando" data-t="h_when">When to visit: seasonal strategy table</h2>
+        <p data-t="p_when">Based on the region's long-term climate averages (compiled from multi-year records). Actual water flow depends on recent rainfall.</p>
         <div class="table-scroll">
           <table class="styled-table">
             <thead>
               <tr>
-                <th scope="col" data-t="th_period">Temporada / meses</th>
-                <th scope="col" data-t="th_weather">Clima típico</th>
-                <th scope="col" data-t="th_water">Caudal y agua</th>
-                <th scope="col" data-t="th_nature">Naturaleza</th>
-                <th scope="col" data-t="th_tip">Recomendación</th>
+                <th scope="col" data-t="th_period">Season / months</th>
+                <th scope="col" data-t="th_weather">Typical weather</th>
+                <th scope="col" data-t="th_water">Flow & water</th>
+                <th scope="col" data-t="th_nature">Nature</th>
+                <th scope="col" data-t="th_tip">Recommendation</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td data-t="q1_p">Secas-frías<br />Dic–Feb</td>
-                <td data-t="q1_w">Días templados 18–24 °C, noches frías (5–10 °C)</td>
-                <td data-t="q1_wa">Caudal moderado; la cortina se ve clara y definida</td>
-                <td data-t="q1_n">Aves invernantes en la laguna; bosque de tonos ocres</td>
-                <td data-t="q1_t">Ideal para caminar; lleva capas de ropa y chamarra</td>
+                <td data-t="q1_p">Cool dry season<br/>Dec–Feb</td>
+                <td data-t="q1_w">Mild days 18–24 °C, cold nights (5–10 °C)</td>
+                <td data-t="q1_wa">Moderate flow; the curtain looks clear and defined</td>
+                <td data-t="q1_n">Wintering birds on the lake; ochre forest tones</td>
+                <td data-t="q1_t">Great for hiking; wear layers and a jacket</td>
               </tr>
               <tr>
-                <td data-t="q2_p">Secas-cálidas<br />Mar–May</td>
-                <td data-t="q2_w">Días calurosos (hasta ~28–30 °C al mediodía), UV muy alto</td>
-                <td data-t="q2_wa">Menor caudal conforme avanza la temporada</td>
-                <td data-t="q2_n">Floración de plantas de monte; lagartijas y aves cantoras</td>
-                <td data-t="q2_t">Madruga para caminar; sombra, gorra y bastante agua</td>
+                <td data-t="q2_p">Warm dry season<br/>Mar–May</td>
+                <td data-t="q2_w">Hot days (up to ~28–30 °C at noon), very high UV</td>
+                <td data-t="q2_wa">Flow decreases as the dry season advances</td>
+                <td data-t="q2_n">Mountain plants bloom; lizards and songbirds active</td>
+                <td data-t="q2_t">Hike early; seek shade and carry plenty of water</td>
               </tr>
               <tr>
-                <td data-t="q3_p">Lluvias<br />Jun–Sep</td>
-                <td data-t="q3_w">Lluvias casi diarias por la tarde; tormentas eléctricas ocasionales</td>
-                <td data-t="q3_wa">Máximo caudal: el salto se vuelve espectacular; agua crecida y piso resbaloso</td>
-                <td data-t="q3_n">Bosque verde intenso, hongos y niebla en la cañada</td>
-                <td data-t="q3_t">Visita por la mañana; no cruces arroyos crecidos ni te acerques al borde</td>
+                <td data-t="q3_p">Rainy season<br/>Jun–Sep</td>
+                <td data-t="q3_w">Rain nearly every afternoon; occasional thunderstorms</td>
+                <td data-t="q3_wa">Maximum flow: the falls turn spectacular; rising water, slippery ground</td>
+                <td data-t="q3_n">Vivid green forest, mushrooms and ravine mist</td>
+                <td data-t="q3_t">Go in the morning; never cross swollen streams or edge close to the drop</td>
               </tr>
               <tr>
-                <td data-t="q4_p">Transición<br />Oct–Nov</td>
-                <td data-t="q4_w">Templado 18–26 °C, lluvia escasa</td>
-                <td data-t="q4_wa">Buen caudal que va bajando; laguna en niveles cómodos</td>
-                <td data-t="q4_n">Paisaje otoñal suave y menos visitantes</td>
-                <td data-t="q4_t">Excelente equilibrio entre paisaje, clima y poca gente</td>
+                <td data-t="q4_p">Transition<br/>Oct–Nov</td>
+                <td data-t="q4_w">Mild 18–26 °C, little rain</td>
+                <td data-t="q4_wa">Good flow easing down; comfortable lake levels</td>
+                <td data-t="q4_n">Soft autumn colours, fewer visitors</td>
+                <td data-t="q4_t">Best balance of scenery, weather and crowds</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p class="note-box" data-t="p_when_note">
-          No nades en zonas no señalizadas y respeta los avisos del parque: las pozas cambian con el caudal y
-          pueden existir corrientes ocultas.
-        </p>
+        <p class="note-box" data-t="p_when_note">Do not swim in unmarked areas and respect park notices: pools change with the flow and can hide currents.</p>
       </div>
     </section>
 
     <!-- Rutas sugeridas -->
     <section class="section" id="rutas" aria-labelledby="titulo-rutas">
       <div class="container">
-        <p class="kicker" data-t="k_routes">Ideas de recorrido</p>
-        <h2 id="titulo-rutas" data-t="h_routes">Rutas y planes recomendados</h2>
-        <p data-t="p_routes">Elige según tu grupo, tu ritmo y tu nivel de exigencia física.</p>
+        <p class="kicker" data-t="k_routes">Route ideas</p>
+        <h2 id="titulo-rutas" data-t="h_routes">Recommended routes & itineraries</h2>
+        <p data-t="p_routes">Choose according to your group, pace and fitness level.</p>
 
         <div class="route-grid">
           <article class="route-card">
-            <h3 data-t="r_family">Familias con niños</h3>
-            <p data-t="r_family_d">Sendero principal hasta el mirador bajo, pozas con supervisión constante, picnic en las mesas y regreso por la misma vereda. Lleva snack, agua y muda de ropa. Duración cómoda: 1.5–2 h dentro del parque.</p>
+            <h3 data-t="r_family">Families with kids</h3>
+            <p data-t="r_family_d">Main trail to the lower viewpoint, supervised play near the shallow pools, picnic at the tables and back the same way. Bring snacks, water and a change of clothes. Comfortable time inside: 1.5–2 h.</p>
           </article>
           <article class="route-card">
-            <h3 data-t="r_photo">Fotografía y naturaleza</h3>
-            <p data-t="r_photo_d">Madruga (6:00–8:00) para luz suave y menos gente; tras lluvias la niebla y el caudal dan tomas espectaculares. Trípode para larga exposición y lente macro para flora y hongos.</p>
+            <h3 data-t="r_photo">Photography & nature</h3>
+            <p data-t="r_photo_d">Arrive at 6:00–8:00 for soft light and few people; after rain, mist and flow are spectacular. Bring a tripod for long exposures and a macro lens for flora and fungi.</p>
           </article>
           <article class="route-card">
-            <h3 data-t="r_easy">Paseo ligero y accesible</h3>
-            <p data-t="r_easy_d">Si buscas poco esfuerzo, quédate en el mirador junto a la entrada, la terraza y las áreas de descanso con vista a la caída. Aviso: la mayor parte del sendero es irregular y no está acondicionado para sillas de ruedas.</p>
+            <h3 data-t="r_easy">Easy & accessible visit</h3>
+            <p data-t="r_easy_d">For little effort, stay at the viewpoint by the entrance, the terrace and the rest areas overlooking the falls. Note: most of the trail is uneven and not wheelchair-friendly.</p>
           </article>
         </div>
 
-        <h3 data-t="h_itin">Ejemplo de itinerarios</h3>
+        <h3 data-t="h_itin">Sample itineraries</h3>
         <div class="grid2 itin">
           <div class="itin-card">
-            <h4 data-t="itin_half_t">Medio día en la cascada</h4>
-            <ol data-t="itin_half">
-              <li>Salida temprano hacia San Lorenzo.</li>
-              <li>Senderismo y fotos en los miradores (1.5–2 h).</li>
-              <li>Almuerzo en puestos locales o picnic.</li>
-              <li>Regreso al centro de Valle de Bravo por la tarde.</li>
-            </ol>
+            <h4 data-t="itin_half_t">Half day at the falls</h4>
+            <ol data-t="itin_half"><li>Leave early for San Lorenzo.</li><li>Hike and photograph the viewpoints (1.5–2 h).</li><li>Lunch at local stalls or picnic.</li><li>Return to Valle de Bravo centre in the afternoon.</li></ol>
           </div>
           <div class="itin-card">
-            <h4 data-t="itin_full_t">Día completo en Valle de Bravo</h4>
-            <ol data-t="itin_full">
-              <li>Mañana: Cascada Velo de Novia y senderos del parque.</li>
-              <li>Comida en el centro o Avándaro.</li>
-              <li>Tarde: paseo en el embarcadero o Mirador La Peña.</li>
-              <li>Atardecer en el centro histórico, plaza y quiosco.</li>
-            </ol>
+            <h4 data-t="itin_full_t">Full day in Valle de Bravo</h4>
+            <ol data-t="itin_full"><li>Morning: Cascada Velo de Novia and park trails.</li><li>Lunch in the centre or Avándaro.</li><li>Afternoon: boardwalk boat ride or La Peña viewpoint.</li><li>Sunset at the historic centre, plaza and bandstand.</li></ol>
           </div>
         </div>
       </div>
@@ -549,15 +481,15 @@
     <!-- Responsabilidad -->
     <section class="section section-alt" id="respeto" aria-labelledby="titulo-respeto">
       <div class="container">
-        <p class="kicker" data-t="k_respect">Visita responsable</p>
-        <h2 id="titulo-respeto" data-t="h_respect">Recomendaciones de seguridad y respeto al entorno</h2>
+        <p class="kicker" data-t="k_respect">Visit responsibly</p>
+        <h2 id="titulo-respeto" data-t="h_respect">Safety & environmental guidelines</h2>
         <ul class="check-list">
-          <li data-t="c1"><strong>No dejes rastro:</strong> llévate toda tu basura; usa los asadores señalizados y apágalos por completo.</li>
-          <li data-t="c2"><strong>No alimentes a la fauna</strong> ni recolectes plantas, piedras u hongos.</li>
-          <li data-t="c3"><strong>Mantente en los senderos</strong> y no cruces vallas cerca del borde de la caída.</li>
-          <li data-t="c4"><strong>Con lluvia o tormenta:</strong> aléjate del agua y de zonas abiertas; evita cruzar arroyos crecidos.</li>
-          <li data-t="c5"><strong>Supervisa a los niños</strong> en todo momento: las rocas mojadas resbalan.</li>
-          <li data-t="c6"><strong>Apoya a la comunidad local:</strong> compra en los puestos de la zona y respeta los espacios compartidos.</li>
+          <li data-t="c1"><strong>Leave no trace:</strong> take all your rubbish out; only use designated grills and put them out completely.</li>
+          <li data-t="c2"><strong>Don't feed wildlife</strong> or collect plants, stones or fungi.</li>
+          <li data-t="c3"><strong>Stay on the trails</strong> and don't cross fences near the edge of the drop.</li>
+          <li data-t="c4"><strong>In rain or thunder:</strong> move away from water and open areas; avoid crossing swollen streams.</li>
+          <li data-t="c5"><strong>Supervise children</strong> at all times – wet rocks are slippery.</li>
+          <li data-t="c6"><strong>Support the local community:</strong> buy from local stalls and respect shared spaces.</li>
         </ul>
       </div>
     </section>
@@ -565,36 +497,36 @@
     <!-- FAQ -->
     <section class="section" id="faq" aria-labelledby="titulo-faq">
       <div class="container narrow">
-        <p class="kicker" data-t="k_faq">Dudas comunes</p>
-        <h2 id="titulo-faq" data-t="h_faq">Preguntas frecuentes sobre la Cascada Velo de Novia</h2>
+        <p class="kicker" data-t="k_faq">Common questions</p>
+        <h2 id="titulo-faq" data-t="h_faq">Frequently asked questions about Cascada Velo de Novia</h2>
         <div class="faq-list">
           <details>
-            <summary data-t="faq1_q">¿Dónde está la Cascada Velo de Novia?</summary>
-            <p data-t="faq1_a">Está en Manzana 025, San Lorenzo, 51200 Valle de Bravo, Estado de México, dentro del Parque Velo de Novia, a unos 20 minutos en auto del centro por la zona de Avándaro.</p>
+            <summary data-t="faq1_q">Where is Cascada Velo de Novia located?</summary>
+            <p data-t="faq1_a">It is located at Manzana 025, San Lorenzo, 51200 Valle de Bravo, State of Mexico, inside Parque Velo de Novia – about 20 minutes by car from the town centre towards Avándaro.</p>
           </details>
           <details>
-            <summary data-t="faq2_q">¿Cuánto mide y por qué se llama «Velo de Novia»?</summary>
-            <p data-t="faq2_a">Su caída mide unos 35 metros. El agua cae como una cortina blanca semejante al velo de una novia. Algunas personas escriben «cascada de la novia», pero el nombre oficial es Cascada Velo de Novia.</p>
+            <summary data-t="faq2_q">How high is it and why is it called 'Bride's Veil'?</summary>
+            <p data-t="faq2_a">Its drop is about 35 metres. The water falls like a white curtain resembling a bride's veil. Some people write 'cascada de la novia', but the official name is Cascada Velo de Novia.</p>
           </details>
           <details>
-            <summary data-t="faq3_q">¿Cuánto cuesta la entrada?</summary>
-            <p data-t="faq3_a">La entrada al parque es gratuita, con cooperación voluntaria de ~20–50 MXN para mantenimiento; el estacionamiento cuesta ~50 MXN. Lleva efectivo.</p>
+            <summary data-t="faq3_q">How much does it cost to enter?</summary>
+            <p data-t="faq3_a">Park entry is free, with a voluntary maintenance donation of about 20–50 MXN; parking costs about 50 MXN. Bring cash.</p>
           </details>
           <details>
-            <summary data-t="faq4_q">¿Qué horarios tiene?</summary>
-            <p data-t="faq4_a">Suele abrir de 6:00 a 18:30 todos los días. Llega temprano para disfrutar con calma y buena luz.</p>
+            <summary data-t="faq4_q">What are the opening hours?</summary>
+            <p data-t="faq4_a">It is usually open daily from 6:00 to 18:30. Arrive early for good light and fewer crowds.</p>
           </details>
           <details>
-            <summary data-t="faq5_q">¿Cuál es la mejor época del año?</summary>
-            <p data-t="faq5_a">De junio a septiembre hay mayor caudal y el salto se ve espectacular; de noviembre a mayo el clima es más estable para caminar. Revisa el clima en vivo antes de ir.</p>
+            <summary data-t="faq5_q">What is the best time of year to visit?</summary>
+            <p data-t="faq5_a">From June to September the flow is at its maximum and the falls look spectacular; from November to May the weather is more stable for hiking. Check the live weather before you go.</p>
           </details>
           <details>
-            <summary data-t="faq6_q">¿Se puede nadar o hacer rappel?</summary>
-            <p data-t="faq6_a">En el parque se ofrecen actividades como senderismo, paseos a caballo y rappel guiado con reservación. No nades en zonas no señalizadas ni te acerques al borde.</p>
+            <summary data-t="faq6_q">Can you swim or do rappel?</summary>
+            <p data-t="faq6_a">The park offers hiking, horse riding and guided rappel by reservation. Don't swim in unmarked areas or get close to the edge.</p>
           </details>
           <details>
-            <summary data-t="faq7_q">¿Es un sitio apto para niños o personas mayores?</summary>
-            <p data-t="faq7_a">El mirador de la entrada y las áreas de descanso son accesibles sin gran esfuerzo; el sendero principal exige calzado firme y tiene pendientes, por lo que requiere mayor cuidado.</p>
+            <summary data-t="faq7_q">Is it suitable for children or elderly visitors?</summary>
+            <p data-t="faq7_a">The entrance viewpoint and rest areas are easy to reach; the main trail has slopes and needs firm footwear, so it demands more care.</p>
           </details>
         </div>
       </div>
@@ -603,29 +535,25 @@
     <!-- Fuentes -->
     <section class="section section-alt" id="fuentes" aria-labelledby="titulo-fuentes">
       <div class="container">
-        <p class="kicker" data-t="k_sources">Transparencia</p>
-        <h2 id="titulo-fuentes" data-t="h_sources">Fuentes y créditos</h2>
-        <p data-t="p_sources">Este sitio es un proyecto informativo y sin ánimo de lucro. La información se contrasta con fuentes oficiales y públicas; verifica horarios y costos antes de viajar.</p>
+        <p class="kicker" data-t="k_sources">Transparency</p>
+        <h2 id="titulo-fuentes" data-t="h_sources">Sources & credits</h2>
+        <p data-t="p_sources">This website is a non-profit, educational project. Information is cross-checked with official and public sources; always verify hours and costs before travelling.</p>
         <ul class="src-list">
-          <li><a href="https://turismo.valledebravo.gob.mx/" target="_blank" rel="noopener noreferrer">Turismo de Valle de Bravo – portal oficial del municipio (.gob.mx)</a></li>
-          <li><a href="https://experiencia.edomex.gob.mx/" target="_blank" rel="noopener noreferrer">Secretaría de Cultura y Turismo del Estado de México (.gob.mx)</a></li>
-          <li><a href="https://www.gob.mx/sectur" target="_blank" rel="noopener noreferrer">Secretaría de Turismo federal – Gob.mx</a></li>
-          <li><a href="https://maps.app.goo.gl/ackDBs5M4dCWDmJu6" target="_blank" rel="noopener noreferrer">Ficha de Google Maps – Cascada Velo de Novia</a></li>
-          <li><a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Datos meteorológicos en vivo: Open-Meteo</a></li>
-          <li><a href="https://diariopuntual.com/horizonte/2026/02/09/1350/guia-completa-para-visitar-la-cascada-velo-de-novia-en-valle-de-bravo" target="_blank" rel="noopener noreferrer">Diario Puntual – Guía de visita (2026)</a></li>
+          <li><a href="https://turismo.valledebravo.gob.mx/" target="_blank" rel="noopener noreferrer">Valle de Bravo municipal tourism website (.gob.mx)</a></li>
+          <li><a href="https://experiencia.edomex.gob.mx/" target="_blank" rel="noopener noreferrer">State of Mexico Department of Culture and Tourism (.gob.mx)</a></li>
+          <li><a href="https://www.gob.mx/sectur" target="_blank" rel="noopener noreferrer">Mexico’s federal Ministry of Tourism – Gob.mx</a></li>
+          <li><a href="https://maps.app.goo.gl/ackDBs5M4dCWDmJu6" target="_blank" rel="noopener noreferrer">Google Maps listing – Cascada Velo de Novia</a></li>
+          <li><a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Live weather data: Open-Meteo</a></li>
+          <li><a href="https://diariopuntual.com/horizonte/2026/02/09/1350/guia-completa-para-visitar-la-cascada-velo-de-novia-en-valle-de-bravo" target="_blank" rel="noopener noreferrer">Diario Puntual – Visitor guide (2026)</a></li>
         </ul>
-        <h3 data-t="h_photos">Fotografías</h3>
+        <h3 data-t="h_photos">Photographs</h3>
         <ul class="src-list small">
-          <li><a href="https://commons.wikimedia.org/wiki/File:Cascada_Velo_de_Novia,_Valle_de_Bravo,_M%C3%A9xico.jpg" target="_blank" rel="noopener noreferrer">Vista principal</a> — Contribucion · CC BY 4.0</li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Cascada_velo_de_novia,_Valle_de_Bravo.jpg" target="_blank" rel="noopener noreferrer">Salto de agua</a> — GaroroNa · CC BY-SA 4.0</li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Observatorio_cascada_velo_de_novia.jpg" target="_blank" rel="noopener noreferrer">Mirador entre el bosque</a> — GaroroNa · CC BY-SA 4.0</li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Av%C3%A1ndaro,_Valle_de_Bravo.jpg" target="_blank" rel="noopener noreferrer">Lago Avándaro</a> — GaroroNa · CC BY-SA 4.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Cascada_Velo_de_Novia,_Valle_de_Bravo,_M%C3%A9xico.jpg" target="_blank" rel="noopener noreferrer">Main view</a> — Contribucion · CC BY 4.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Cascada_velo_de_novia,_Valle_de_Bravo.jpg" target="_blank" rel="noopener noreferrer">Waterfall</a> — GaroroNa · CC BY-SA 4.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Observatorio_cascada_velo_de_novia.jpg" target="_blank" rel="noopener noreferrer">Forest viewpoint</a> — GaroroNa · CC BY-SA 4.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Av%C3%A1ndaro,_Valle_de_Bravo.jpg" target="_blank" rel="noopener noreferrer">Lake Avándaro</a> — GaroroNa · CC BY-SA 4.0</li>
         </ul>
-        <p class="note-box" data-t="photo_rights">
-          Declaración de derechos de imagen: todas las fotografías mostradas en este sitio pertenecen y son
-          copyright de sus respectivos autores / 本网站所展示的所有图片产权及版权均归原摄影者所有 /
-          All photographs displayed on this website are the property and copyright of their respective photographers.
-        </p>
+        <p class="note-box" data-t="photo_rights">Image rights: all photographs displayed on this website are the property and copyright of their respective photographers.</p>
       </div>
     </section>
   </main>
@@ -634,19 +562,19 @@
     <div class="container foot-grid">
       <div>
         <p><strong>Cascada Velo de Novia · Valle de Bravo</strong></p>
-        <p data-t="f_disclaimer">Proyecto independiente y sin ánimo de lucro de divulgación turística y natural. No es un sitio oficial; no representa a ningún gobierno ni prestador de servicios.</p>
-        <p data-t="f_license">Contenido con fines educativos. Los datos de clima se actualizan cada 15 minutos.</p>
+        <p data-t="f_disclaimer">An independent, non-profit travel and nature education project. Not an official site; it represents no government or service provider.</p>
+        <p data-t="f_license">Content is provided for educational purposes. Weather data updates about every 15 minutes.</p>
       </div>
-      <nav aria-label="Enlaces del pie">
-        <a href="#sobre" data-t="nav_about">Sobre el lugar</a>
-        <a href="#clima" data-t="nav_weather">Clima</a>
-        <a href="#llegar" data-t="nav_arrive">Cómo llegar</a>
-        <a href="#faq" data-t="nav_faq">Preguntas frecuentes</a>
-        <a href="#fuentes" data-t="nav_sources">Fuentes</a>
+      <nav aria-label="Footer links">
+        <a href="#sobre" data-t="nav_about">About</a>
+        <a href="#clima" data-t="nav_weather">Weather</a>
+        <a href="#llegar" data-t="nav_arrive">Getting there</a>
+        <a href="#faq" data-t="nav_faq">FAQ</a>
+        <a href="#fuentes" data-t="nav_sources">Sources</a>
       </nav>
     </div>
     <div class="container foot-legal">
-      <p>© 2026 cascadavelodenovia.com · <a href="https://turismo.valledebravo.gob.mx/" target="_blank" rel="noopener noreferrer">Turismo Valle de Bravo</a> · <span data-t="f_made">Hecho con respeto por este rincón del Estado de México.</span></p>
+      <p>© 2026 cascadavelodenovia.com · <a href="https://turismo.valledebravo.gob.mx/" target="_blank" rel="noopener noreferrer">Valle de Bravo Tourism</a> · <span data-t="f_made">Made with respect for this corner of the State of Mexico.</span></p>
     </div>
   </footer>
 
