@@ -1,0 +1,58 @@
+{
+  "water": {
+    "slugs": "lago-avandaro presa-victoria presa-brockman muelle-municipal",
+    "labels": ["Lago y ribera", "Lake and waterfront", "湖泊与岸边游览"],
+    "plan": ["Decide al llegar si harás el paseo de orilla o una actividad en el agua. Deja un punto de encuentro en tierra para el regreso.", "Decide on arrival whether to walk the shore or book a water activity. Set a meeting point on land for the return.", "到场后再决定沿岸走还是参加水上活动。同行人若分开行动，先约好岸上的会合点。"],
+    "question": ["¿Cómo preparo un paseo en el agua?", "How should I plan a trip on the water?", "想参加水上活动，要提前问什么？"],
+    "answer": ["Pregunta al prestador por el embarque, la duración, el material de seguridad y el precio total antes de pagar.", "Before paying, ask the operator about the boarding point, duration, safety equipment and total price.", "付款前向服务商问清登船点、时长、安全装备和总价。"]
+  },
+  "trail": {
+    "slugs": "la-pena cascada-el-molino mirador-de-la-cruz cascada-el-salto monte-alto corral-de-piedra salto-de-chihuahua bosencheve nevado-de-toluca parque-rayon parque-bicentenario-metepec",
+    "labels": ["Paseo al aire libre", "Outdoor walk", "户外步行游览"],
+    "plan": ["Antes de empezar, localiza el regreso al acceso. Si el suelo está húmedo, reserva más tiempo para la vuelta y acorta el recorrido al primer punto de interés.", "Before setting out, locate the route back to the entrance. If the ground is wet, leave more time for the return and turn back after the first point of interest.", "出发前先看清返回入口的路线。地面湿滑时，给回程多留时间，可以走到第一个看点就折返。"],
+    "question": ["¿Qué hago si voy con poco tiempo?", "What if I only have a short time?", "时间有限怎么游览？"],
+    "answer": ["Haz un tramo corto de ida y vuelta desde el acceso y reserva el resto para la vuelta. Lleva el mapa guardado en el teléfono.", "Take a short out-and-back walk from the entrance and save time to retrace your steps. Keep the map saved on your phone.", "从入口沿同一条路线往返，留足折返时间，并提前把地图保存到手机。"]
+  },
+  "wildlife": {
+    "slugs": "piedra-herrada el-capulin el-ocotal zacango",
+    "labels": ["Observación de fauna", "Wildlife viewing", "动物观察"],
+    "plan": ["En el acceso, identifica el recorrido que puedes hacer y los puntos autorizados para detenerte. Deja margen si la observación requiere esperar.", "At the entrance, find the route available to you and the designated stops. Allow time to wait for wildlife to come into view.", "到入口先问当天可走哪条路线、在哪些点可以停留。观察动物要留些等候时间。"],
+    "question": ["¿Cómo observo la fauna sin interrumpir el recorrido?", "How can I watch wildlife without blocking the route?", "怎样观察动物又不挡住通道？"],
+    "answer": ["Detente en los puntos indicados, deja paso al grupo y usa el zoom desde la zona de visitantes.", "Stop at designated points, leave room for the group to pass and use zoom from the visitor area.", "在指定点停下，让同行游客通过。拍照时留在游客区使用变焦。"]
+  },
+  "worship": {
+    "slugs": "stupa-bon parroquia maranatha santa-maria-ahuacatlan stupa-de-la-paz santuario-carmen-tlalpujahua exconvento-san-juan-bautista calvario-metepec parroquia-san-jeronimo-amanalco",
+    "labels": ["Patrimonio religioso", "Religious heritage", "宗教建筑与场所"],
+    "plan": ["Empieza por el exterior. Comprueba en el acceso si hay culto, retiro o una actividad programada antes de entrar.", "Start outside. At the entrance, check for a service, retreat or scheduled activity before going in.", "先从外部看起。入内前在入口留意当天是否有礼拜、静修或活动。"],
+    "question": ["¿Qué puedo ver si hay una ceremonia?", "What can I see during a ceremony?", "碰到仪式时还能看什么？"],
+    "answer": ["Quédate en la zona exterior abierta al público y deja el paso libre. Consulta con el recinto cuándo se reanuda la visita interior.", "Stay in the public outdoor area and keep access clear. Ask the venue when interior visits resume.", "在对公众开放的外部区域参观，给仪式参与者留出通道。入内参观的时段可向场地方询问。"]
+  },
+  "market": {
+    "slugs": "mercado-municipal mercado-de-artesanias mercado-el-oro casa-santa-claus-tlalpujahua mercado-artesanias-metepec",
+    "labels": ["Comercio local y artesanía", "Local shopping and crafts", "市集与手工艺"],
+    "plan": ["Haz una primera vuelta antes de comprar. Pregunta por el origen de las piezas y deja las compras frágiles para el final.", "Take a first look around before buying. Ask where pieces are made and leave fragile purchases until the end.", "先逛一圈再买，问问制品在哪里做的。易碎品留到离开前再买。"],
+    "question": ["¿Cómo preparo compras frágiles para el viaje?", "How should I pack fragile purchases for the trip?", "易碎的手工艺品怎么带走？"],
+    "answer": ["Pide que envuelvan cada pieza y protege las partes salientes. Coloca lo más delicado arriba cuando prepares el equipaje.", "Ask for each piece to be wrapped individually and protect protruding details. Pack delicate items at the top.", "请店家分别包好每件物品，保护凸出的部分。装行李时把最脆弱的物品放在上方。"]
+  },
+  "studio": {
+    "slugs": "centro-ceramista-otumba gaspart-studio proyecto-panoramica taller-sergio-lopez-orozco nane-wenhamar",
+    "labels": ["Taller o espacio de arte", "Studio or art space", "工艺工作室或艺术空间"],
+    "plan": ["Distingue una visita corta de una clase. Si vas a trabajar con materiales, pregunta cuánto dura la actividad y cómo se recoge la pieza.", "Choose between a short visit and a class. For a hands-on session, ask how long it lasts and how to collect the finished piece.", "先区分短时参观和正式课程。参加动手课前，问清活动时长和成品领取方式。"],
+    "question": ["¿Qué conviene preguntar al concertar la visita?", "What should I ask when arranging a visit?", "预约参观时要问什么？"],
+    "answer": ["Indica el tamaño del grupo y si prefieres ver el espacio o participar en una actividad. Pide el punto exacto de encuentro.", "Give your group size and say whether you want to see the space or take part. Ask for the exact meeting point.", "告诉对方人数，以及单纯参观还是想参加活动，再问清具体集合位置。"]
+  },
+  "civic": {
+    "slugs": "jardin-central el-pino alameda-bicentenario estacion-ferrocarril-el-oro tiro-norte-el-oro palacio-municipal-el-oro",
+    "labels": ["Patrimonio y espacio público", "Heritage and public space", "公共空间与历史地标"],
+    "plan": ["Haz primero el recorrido exterior. Escoge la salida que queda más cerca de tu siguiente parada antes de continuar a pie.", "Start with the exterior. Pick the exit closest to your next stop before continuing on foot.", "先走外部路线。继续步行前，看好哪侧出口更接近下一站。"],
+    "question": ["¿Cómo enlazo esta parada con otra a pie?", "How do I link this stop with another on foot?", "怎样步行接上下一站？"],
+    "answer": ["Consulta el mapa de la siguiente parada antes de salir y vuelve a la calle principal si quieres orientarte con facilidad.", "Check the next stop’s map before leaving. Return to the main street if you want an easy point of reference.", "离开前先看下一站的地图。拿不准方向时，可先返回主街辨认方位。"]
+  },
+  "culture": {
+    "slugs": "museo-pagaza museo-arqueologico museo-arte-popular centro-regional-cultura centro-ceremonial-mazahua museo-mineria-el-oro teatro-juarez-el-oro museo-hermanos-lopez-rayon centro-literario-tres-arboles espacio-odiseo mina-dos-estrellas cosmovitral museo-acuarela-toluca museo-estampa-toluca bellas-artes-toluca casa-toluca-1920 torres-bicentenario museo-antropologia-toluca museo-arte-moderno-toluca museo-virreinal-zinacantepec calixtlahuaca museo-del-barro",
+    "labels": ["Patrimonio y cultura", "Heritage and culture", "文博与文化场馆"],
+    "plan": ["Empieza por el plano o la cartelera de entrada. Elige qué salas o tramos ver primero y reserva tiempo para el exterior antes de salir.", "Start with the map or programme at the entrance. Decide which galleries or sections to see first, and leave time for the exterior before you go.", "先看入口导览图或活动公告，选出最想看的展厅或参观段，离开前留些时间看场馆外部。"],
+    "question": ["¿Cómo aprovecho una visita corta?", "How can I make the most of a short visit?", "只有一小段时间怎么逛？"],
+    "answer": ["Elige primero el espacio principal y lee con calma unas pocas cartelas. Revisa si la última entrada es anterior al cierre.", "Go to the main area first and take time to read a few labels. Check whether last entry is earlier than closing time.", "先到主要展区，选几件展品细读说明。出发前查看最后入场时间是否早于闭馆。"]
+  }
+}

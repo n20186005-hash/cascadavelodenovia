@@ -49,7 +49,17 @@
       "Espacio Odisea is the nonprofit that runs the community learning centre.",
       "社区学习中心由非营利机构 Espacio Odisea 运营。"
     ],
-    "previous_source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf"
+    "previous_source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf",
+    "hours": [
+      "Lun.–vie. 10:00–19:00. Consulta el horario de cada evento con el centro.",
+      "Mon–Fri 10:00–19:00. Check individual event times with the centre.",
+      "周一至周五 10:00–19:00。活动开始时间向中心查询。"
+    ],
+    "admission": [
+      "Consulta el precio y el registro de cada evento al 417 192 0592.",
+      "Ask about fees and registration for individual events at 417 192 0592.",
+      "活动费用和报名安排可致电 417 192 0592 查询。"
+    ]
   },
   "gaspart-studio": {
     "source": "https://www.gaspartstudio.com/inicio",
@@ -60,7 +70,18 @@
       "木作和陶艺课程由 Gaspart Studio 运营，教师分别是加斯帕尔·特列斯和法蒂玛·阿拉内拉。"
     ],
     "photo": "https://www.gaspartstudio.com/inicio",
-    "previous_source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf"
+    "previous_source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf",
+    "hours": [
+      "El directorio cultural indica lun.–sáb. 09:00–14:00. Las clases tienen su propio calendario.",
+      "The cultural directory lists Mon–Sat 09:00–14:00. Classes run to their own schedule.",
+      "市文化名录列出的时段为周一至周六 09:00–14:00。课程另有排期。"
+    ],
+    "admission": [
+      "Consulta el precio del taller y qué materiales incluye al reservar.",
+      "Ask about the class fee and included materials when booking.",
+      "预约时查询课程费用及所含材料。"
+    ],
+    "access_source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf"
   },
   "proyecto-panoramica": {
     "source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf",
@@ -199,11 +220,21 @@
   },
   "cosmovitral": {
     "source": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=51",
-    "address": "Juárez y Sebastián Lerdo de Tejada s/n, Centro, CP 50000, Toluca, Estado de México",
+    "address": "Benito Juárez y Sebastián Lerdo de Tejada s/n, Centro, Toluca, 50000",
     "operator": [
       "Secretaría de Cultura y Turismo del Estado de México.",
       "State of Mexico Department of Culture and Tourism.",
       "墨西哥州文化与旅游厅。"
+    ],
+    "hours": [
+      "Mar.–dom. y festivos 10:00–17:40. Cierra el 25 de diciembre y 1 de enero.",
+      "Tue–Sun and public holidays 10:00–17:40. Closed 25 December and 1 January.",
+      "周二至周日和节假日 10:00–17:40。12 月 25 日和 1 月 1 日闭馆。"
+    ],
+    "admission": [
+      "Tarifa general publicada: 26 MXN (mar. y jue.–dom.). Consulta la tarifa del miércoles en taquilla.",
+      "Listed general admission: MXN 26 (Tue and Thu–Sun). Ask the ticket office about Wednesday admission.",
+      "公布的普通门票为 26 墨西哥比索（周二和周四至周日）。周三票价请问售票处。"
     ]
   },
   "museo-acuarela-toluca": {
@@ -359,13 +390,25 @@
     ]
   },
   "calixtlahuaca": {
-    "source": "https://sic.gob.mx/ficha.php?table=zona_arqueologica&table_id=32",
+    "source": "https://www.inah.gob.mx/zonas/129-zona-arqueologica-calixtlahuaca",
     "address": "Cto. perimetral (Hidalgo) Loc. de San Francisco Calixtlahuaca, Centro, CP 55855, Toluca, México",
     "operator": [
       "La zona arqueológica está a cargo del INAH.",
       "Mexico’s National Institute of Anthropology and History (INAH) oversees the site.",
       "遗址由墨西哥国家人类学与历史研究所（INAH）管理。"
-    ]
+    ],
+    "hours": [
+      "Mar.–dom. 10:00–17:00.",
+      "Tue–Sun 10:00–17:00.",
+      "周二至周日 10:00–17:00。"
+    ],
+    "admission": [
+      "145 MXN de entrada general. Nacionales y residentes en México: 80 MXN.",
+      "General admission MXN 145. Mexican nationals and residents: MXN 80.",
+      "普通门票 145 墨西哥比索。墨西哥公民及在墨西哥居住者 80 墨西哥比索。"
+    ],
+    "previous_source": "https://sic.gob.mx/ficha.php?table=zona_arqueologica&table_id=32",
+    "photo": "https://sic.gob.mx/ficha.php?table=zona_arqueologica&table_id=32"
   },
   "museo-del-barro": {
     "source": "https://sic.gob.mx/ficha.php?table=museo&table_id=1658",
@@ -425,7 +468,18 @@
     ],
     "address": "Aquiles Serdán s/n, Barrio del Espíritu Santo, 52140 Metepec, Estado de México",
     "map_name": "Parque Ambiental Bicentenario",
-    "previous_source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_metepec.pdf#page=7"
+    "previous_source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_metepec.pdf#page=7",
+    "hours": [
+      "Horario listado para el parque: mar.–dom. 06:00–18:00.",
+      "Listed park hours: Tue–Sun 06:00–18:00.",
+      "地图列出的公园开放时间为周二至周日 06:00–18:00。"
+    ],
+    "admission": [
+      "Consulta con el parque las condiciones de acceso de la actividad elegida.",
+      "Ask the park about access for the activity you choose.",
+      "参加活动的入园安排可向公园查询。"
+    ],
+    "access_source": "https://www.waze.com/es/live-map/directions/parque-ambiental-bicentenario-metepec-av.-estado-de-mexico-san-lorenzo-coacalco?to=place.w.170655936.1706690437.473800"
   },
   "zacango": {
     "source": "https://cepanaf.edomex.gob.mx/",

@@ -148,7 +148,7 @@ for line in (root / '.build/nearby-expansion.txt').read_text().splitlines():
     if 'operator' in visit:
         management[slug] = visit['operator']
     if 'hours' in visit:
-        access[slug] = (address, visit['source'], visit['hours'] + visit['admission'])
+        access[slug] = (address, visit.get('access_source', visit['source']), visit['hours'] + visit['admission'])
     area_groups.setdefault(area, []).append(slug)
     area_by_slug[slug] = area
 
@@ -160,6 +160,16 @@ related_places['calixtlahuaca'] = ['cosmovitral', 'museo-virreinal-zinacantepec'
 related_places['zacango'] = ['museo-del-barro', 'parque-bicentenario-metepec']
 
 names_by_slug = {record[0]: record[2:5] for record in records}
+visit_types = json.loads((root / '.build/nearby-visit-types.json').read_text())
+type_by_slug = {slug: group for group in visit_types.values() for slug in group['slugs'].split()}
+if type_by_slug.keys() != names_by_slug.keys():
+    raise ValueError('Each attraction needs a visit type')
+detail_labels = {
+    'es': ('Descubre {name}', 'Qué ver', 'Descubre su historia y carácter', 'Tipo de visita', 'Cómo moverse'),
+    'en': ('Discover {name}', 'Highlights', 'Discover its history and character', 'Visit type', 'Getting around'),
+    'zh': ('探索{name}', '景点特色', '发现魅力', '游览类型', '游览交通'),
+}
+
 route_slug = 'ruta-avandaro-acatitlan-amanalco'
 route_stops = ('cascada-el-molino', 'stupa-bon', 'parroquia-san-jeronimo-amanalco')
 route_copy = json.loads((root / '.build/amanalco-route.json').read_text())
@@ -236,6 +246,7 @@ for i, (lang, labels) in enumerate(languages.items()):
     cards = []
     outings = []
     outing_heading, half_day, full_day = outing_labels[lang]
+    intro_title, highlights_title, discovery_title, type_title, transport_title = detail_labels[lang]
     for slug, query, *translations in records:
         name, description = map(escape, (translations[i], translations[i+3]))
         path = f'{hub}{slug}/'
@@ -283,7 +294,9 @@ for i, (lang, labels) in enumerate(languages.items()):
         photo = f'/images/nearby/{slug}.jpg'
         credit = visit['photo'] if visit else photo_credits.get(slug, tourism)
         address = escape(place)
-        subhead = address
+        visit_type = type_by_slug[slug]
+        subhead = escape(visit_type['labels'][i])
+        visit_planning = escape(visit_type['plan'][i])
         if slug == 'lago-avandaro':
             photo = '/images/lago-avandaro-valle-de-bravo-1.jpg'
             credit = ''
@@ -388,7 +401,8 @@ for i, (lang, labels) in enumerate(languages.items()):
         else:
             about = escape(management[slug][i])
             if slug in expansion:
-                about += f' {source_link}'
+                operator_source = escape(expansion[slug]['source'])
+                about += f' <a href="{operator_source}">{source_labels[lang]}</a>'
         if slug in {'museo-pagaza', 'museo-arqueologico'}:
             details += f' {source_link}'
         prior_source = expansion.get(slug, {}).get('previous_source')
@@ -455,12 +469,15 @@ for i, (lang, labels) in enumerate(languages.items()):
         route = '<ol>' + ''.join(f'<li>{step}</li>' for step in route_steps) + '</ol>'
         facts_table = (
             f'<table><tbody><tr><th scope="row">{name_label}</th><td>{name}</td></tr>'
+            f'<tr><th scope="row">{type_title}</th><td>{subhead}</td></tr>'
             f'<tr><th scope="row">{address_label}</th><td>{address}<br>{map_link}</td></tr>'
-            f'<tr><th scope="row">{hours_heading}</th><td>{hours}</td></tr>'
-            f'<tr><th scope="row">{admission_heading}</th><td>{admission}</td></tr></tbody></table>'
+            f'<tr><th scope="row">{hours_heading}</th><td>{hours}<br>{source_link}</td></tr>'
+            f'<tr><th scope="row">{admission_heading}</th><td>{admission}</td></tr>'
+            f'<tr><th scope="row">{transport_title}</th><td>{transport}</td></tr></tbody></table>'
         )
         faq_items = list(zip([*questions, combo_question, preparation_question],
                              [instructions[0], observation, details, f'{transport} {map_link}', combo, preparation]))
+        faq_items.append((escape(visit_type['question'][i]), escape(visit_type['answer'][i])))
         if slug in interpretation:
             photo_question = ('¿Desde dónde conviene hacer fotos?', 'Where should I stand for photos?', '从哪里取景比较合适？')[i]
             faq_items.append((photo_question, escape(interpretation[slug][i+3])))
@@ -471,14 +488,16 @@ for i, (lang, labels) in enumerate(languages.items()):
         if slug in {*route_stops, 'corral-de-piedra'}:
             route_title = escape(route_copy[lang]['title'])
             nearby_section += section(route_title, f'<p><a href="{guide_url(prefix, route_slug)}">{route_title}</a></p>')
-        about_body = f'<p>{about}</p>'
-        if slug in interpretation:
-            if slug in management:
-                manager_label = ('Gestión del lugar', 'Site management', '景点管理主体')[i]
-            else:
-                manager_label = ('Contacto para la visita', 'Visitor contact', '参观联系')[i]
-            about_body = f'<p><strong>{manager_label}</strong><br>{about}</p><p>{escape(interpretation[slug][i])}</p>'
+        if slug in management or slug in {'museo-pagaza', 'museo-arqueologico'}:
+            manager_label = ('Gestión del lugar', 'Site management', '景点管理主体')[i]
+        else:
+            manager_label = ('Contacto para la visita', 'Visitor contact', '参观联系')[i]
+        about_body = f'<p><strong>{manager_label}</strong><br>{about}</p>'
         about_section = section(about_label.format(name=name), about_body, True)
+        discovery = escape(interpretation[slug][i]) if slug in interpretation else observation
+        discovery_body = f'<p>{discovery}</p><p>{details}</p>'
+        highlights = observation if slug in interpretation else instructions[0]
+        facts_anchor = section(basics, facts_table, True).replace('<section ', '<section id="datos-basicos" ', 1)
         if slug in interpretation:
             photo_tip = escape(interpretation[slug][i+3])
         elif slug in {'piedra-herrada', 'el-capulin'}:
@@ -515,24 +534,26 @@ for i, (lang, labels) in enumerate(languages.items()):
 <p class="crumbs"><a href="{hub}">{nearby}</a></p>
 <h1>{name}</h1>
 <p class="subhero-lead">{subhead}</p>
+<p>{address}</p>
 <p>{hours}</p>{review_summary}
-<div class="subnav">{map_link}<a href="{hub}#guias-de-lugares">{nearby}</a></div>
+<div class="subnav">{map_link}<a href="#datos-basicos">{basics}</a><a href="{hub}#guias-de-lugares">{nearby}</a></div>
 </div></section>
+{section(intro_title.format(name=name), f'<p>{description}</p>')}
+{section(planning, f'<p>{visit_planning}</p>', True)}
+{section(highlights_title, f'<p>{highlights}</p>')}
 {about_section}
-{section(planning, f'<p>{description}</p>')}
-{section(feature_label, f'<p>{observation}</p>')}
-{section(basics, facts_table, True)}
+{facts_anchor}
 {section(hours_heading, f'<p>{hours} {source_link}</p>')}
 {section(admission_heading, f'<p>{admission}</p>', True)}
-{section(info, f'<p>{details}</p>')}
-{section(location, f'<p>{transport}</p>', True)}
+{section(location, f'<p>{transport}</p>')}
+{section(discovery_title, discovery_body, True)}
 {section(route_label, route)}
 {section(caution_heading, f'<p>{preparation}</p>', True)}
 {photo_section}
-{section(faq_label, faq)}
 {section(stay_heading, f'<p>{stay}</p>')}
 {section(reviews, f'{review_summary}<p>{review_link}</p>', True)}
 {section(arrival_heading, f'<p>{address}</p><p>{map_link}</p>')}
+{section(faq_label, faq)}
 {nearby_section}
 </main>
 {footer}
