@@ -121,7 +121,15 @@ areas = {
     'zacango': 'Calimaya, Estado de México',
     'amanalco': 'Amanalco de Becerra, Estado de México',
 }
+interpretation = dict(
+    (slug, texts) for slug, *texts in
+    (line.split('|') for line in (root / '.build/nearby-interpretation.txt').read_text().splitlines())
+)
+if interpretation.keys() != expansion.keys() or any(len(texts) != 9 for texts in interpretation.values()):
+    raise ValueError('Each recent guide needs three history paragraphs three photo tips and three route steps')
+
 area_groups = {}
+area_by_slug = {}
 for line in (root / '.build/nearby-expansion.txt').read_text().splitlines():
     area, slug, es, en, zh, *texts = line.split('|')
     visit = expansion[slug]
@@ -142,6 +150,7 @@ for line in (root / '.build/nearby-expansion.txt').read_text().splitlines():
     if 'hours' in visit:
         access[slug] = (address, visit['source'], visit['hours'] + visit['admission'])
     area_groups.setdefault(area, []).append(slug)
+    area_by_slug[slug] = area
 
 for area, group in area_groups.items():
     for index, slug in enumerate(group):
@@ -237,6 +246,11 @@ for i, (lang, labels) in enumerate(languages.items()):
         if slug == 'stupa-bon':
             place = 'Los Álamos, San Mateo Acatitlán, Valle de Bravo'
         maps = visit.get('map') or 'https://www.google.com/maps/search/?' + urlencode({'api': 1, 'query': (query + ', ' + access_address if access_address else query) + ', México'})
+        if slug in expansion:
+            search_name = expansion[slug].get('map_name', translations[0])
+            maps = 'https://www.google.com/maps/search/?' + urlencode({
+                'api': 1, 'query': f'{search_name}, {place}, México',
+            })
         if slug == 'stupa-bon':
             maps = 'https://www.google.com/maps/search/?' + urlencode({
                 'api': 1, 'query': 'Gran Stupa Bön, Los Álamos, Valle de Bravo',
@@ -293,11 +307,25 @@ for i, (lang, labels) in enumerate(languages.items()):
         if figure:
             schema['image'] = domain + photo
         if slug in expansion:
-            transport = (
-                f'Usa el punto de llegada de {name} del mapa. {description}',
-                f'Use the map pin for {name} as your destination. {description}',
-                f'导航时以{name}的地图定位为目的地。{description}',
-            )[i]
+            area = area_by_slug[slug]
+            if slug in {'presa-victoria', 'parque-rayon', 'zacango', 'calixtlahuaca'}:
+                transport = (
+                    f'Para el trayecto en coche, guarda el punto del mapa de {name}. Al llegar, sigue el acceso señalizado para visitantes.',
+                    f'For the drive, save the map pin for {name}. On arrival, follow the signs for the visitor entrance.',
+                    f'自驾先保存{name}的地图定位，抵达后沿游客入口标识进入。',
+                )[i]
+            elif area in {'valle', 'oro', 'toluca', 'metepec', 'amanalco'}:
+                transport = (
+                    f'Navega hasta {address} y completa a pie el último tramo desde el estacionamiento o la parada de tu transporte.',
+                    f'Head to {address}, then walk the final stretch from where you park or get dropped off.',
+                    f'先导航到 {address}。自驾停好车或下车后，最后一段步行前往。',
+                )[i]
+            else:
+                transport = (
+                    f'Usa {address} para ubicar el acceso. Si tienes cita o visita guiada, pide al recinto la referencia exacta donde comienza.',
+                    f'Use {address} to find the entrance. For an appointment or tour, ask the venue where to meet.',
+                    f'先用 {address} 确认入口。预约或参加导览时，向场地问清具体会合位置。',
+                )[i]
         elif slug in downtown:
             transport = (
                 'Empieza en el centro de Valle de Bravo y completa el último tramo a pie. Si llegas en auto, el directorio municipal reúne opciones de estacionamiento.',
@@ -363,6 +391,10 @@ for i, (lang, labels) in enumerate(languages.items()):
                 about += f' {source_link}'
         if slug in {'museo-pagaza', 'museo-arqueologico'}:
             details += f' {source_link}'
+        prior_source = expansion.get(slug, {}).get('previous_source')
+        if prior_source:
+            prior_label = ('Referencia adicional', 'Additional reference', '补充资料')[i]
+            details += f' <a href="{escape(prior_source)}">{prior_label}</a>'
         if slug in downtown:
             preparation = (
                 'Lleva calzado cómodo para el adoquín y deja el coche en un estacionamiento antes de recorrer el centro.',
@@ -407,6 +439,9 @@ for i, (lang, labels) in enumerate(languages.items()):
             about += f' <a href="{escape(lake_source)}">{source_labels[lang]}</a>'
         if slug == 'museo-arte-popular':
             about += f' {source_link}'
+        if slug in expansion and 'visitor_contact' in expansion[slug]:
+            about += f'<br>' if about else ''
+            about += f'{escape(expansion[slug]["visitor_contact"][i])} {source_link}'
         if not about:
             about = (
                 f'La información para visitantes se publica aquí: {source_link}.',
@@ -414,22 +449,39 @@ for i, (lang, labels) in enumerate(languages.items()):
                 f'参观和到达安排可查阅{source_link}。',
             )[i]
         instructions = re.split(r'(?<=[.!?]) +', description) if lang != 'zh' else re.findall(r'[^。！？]+[。！？]?', description)
-        route = '<ol>' + ''.join(f'<li>{step}</li>' for step in instructions) + '</ol>'
+        route_steps = instructions
+        if slug in interpretation:
+            route_steps = [*instructions, escape(interpretation[slug][i+6])]
+        route = '<ol>' + ''.join(f'<li>{step}</li>' for step in route_steps) + '</ol>'
         facts_table = (
             f'<table><tbody><tr><th scope="row">{name_label}</th><td>{name}</td></tr>'
             f'<tr><th scope="row">{address_label}</th><td>{address}<br>{map_link}</td></tr>'
             f'<tr><th scope="row">{hours_heading}</th><td>{hours}</td></tr>'
             f'<tr><th scope="row">{admission_heading}</th><td>{admission}</td></tr></tbody></table>'
         )
-        faq = '<div class="faq-list">'  + ''.join(
+        faq_items = list(zip([*questions, combo_question, preparation_question],
+                             [instructions[0], observation, details, f'{transport} {map_link}', combo, preparation]))
+        if slug in interpretation:
+            photo_question = ('¿Desde dónde conviene hacer fotos?', 'Where should I stand for photos?', '从哪里取景比较合适？')[i]
+            faq_items.append((photo_question, escape(interpretation[slug][i+3])))
+        faq = '<div class="faq-list">' + ''.join(
             f'<details><summary>{question}</summary><div>{answer}</div></details>'
-            for question, answer in zip([*questions, combo_question, preparation_question], [instructions[0], observation, details, f'{transport} {map_link}', combo, preparation])
+            for question, answer in faq_items
         ) + '</div>'
         if slug in {*route_stops, 'corral-de-piedra'}:
             route_title = escape(route_copy[lang]['title'])
             nearby_section += section(route_title, f'<p><a href="{guide_url(prefix, route_slug)}">{route_title}</a></p>')
-        about_section = section(about_label.format(name=name), f'<p>{about}</p>', True)
-        if slug in {'piedra-herrada', 'el-capulin'}:
+        about_body = f'<p>{about}</p>'
+        if slug in interpretation:
+            if slug in management:
+                manager_label = ('Gestión del lugar', 'Site management', '景点管理主体')[i]
+            else:
+                manager_label = ('Contacto para la visita', 'Visitor contact', '参观联系')[i]
+            about_body = f'<p><strong>{manager_label}</strong><br>{about}</p><p>{escape(interpretation[slug][i])}</p>'
+        about_section = section(about_label.format(name=name), about_body, True)
+        if slug in interpretation:
+            photo_tip = escape(interpretation[slug][i+3])
+        elif slug in {'piedra-herrada', 'el-capulin'}:
             photo_tip = ('Fotografía desde el punto que indique el guía y desactiva el flash antes de llegar a la colonia.', 'Take photos from the spot indicated by the guide and turn off flash before reaching the colony.', '在向导指定的位置拍摄，到达蝶群前先关闭闪光灯。')[i]
         elif slug.startswith('museo-') or slug == 'centro-regional-cultura':
             photo_tip = ('Empieza con una foto de la entrada. En sala, pide indicaciones sobre fotografía antes de encuadrar las piezas.', 'Start with a photo at the entrance. In the galleries, check the photography rules before framing objects.', '可以先拍入口。进入展厅后先看拍摄规定，再为展品取景。')[i]
@@ -518,6 +570,22 @@ for i, (lang, labels) in enumerate(languages.items()):
                 lambda match: f'<a href="{target}">{match[1]}</a>',
                 homepage, count=1,
             )
+    home_title = ('Más sitios y rutas para visitar', 'More places and routes to explore', '更多周边游览')[i]
+    home_guides = ['muelle-municipal', 'centro-literario-tres-arboles', 'parroquia-san-jeronimo-amanalco']
+    home_links = ''.join(
+        f'<li class="place-card"><h3><a href="{guide_url(prefix, slug)}">{escape(names_by_slug[slug][i])}</a></h3></li>'
+        for slug in home_guides
+    )
+    home_route = escape(route_copy[lang]['title'])
+    home_links += f'<li class="place-card"><h3><a href="{guide_url(prefix, route_slug)}">{home_route}</a></h3></li>'
+    home_block = f'<div class="section-foot" id="new-nearby"><h2>{home_title}</h2><ul class="place-grid">{home_links}</ul></div>'
+    home_start = '<!-- recent-nearby:start -->'
+    home_end = '<!-- recent-nearby:end -->'
+    if home_start in homepage:
+        homepage = replace_or_insert(homepage, home_start, home_end, home_block)
+    else:
+        homepage = homepage.replace('        <p class="section-foot" data-t="p_around_more">',
+                                    f'        {home_start}\n{home_block}\n{home_end}\n        <p class="section-foot" data-t="p_around_more">', 1)
     if homepage != home.read_text():
         home.write_text(homepage)
 

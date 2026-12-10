@@ -13,9 +13,9 @@
     "source": "https://sic.cultura.gob.mx/ficha.php?table=casa_artesania&table_id=507",
     "address": "Alfareros 125, Otumba, Valle de Bravo",
     "operator": [
-      "Contacto del taller en el directorio municipal: 726 262 4117.",
-      "The municipal directory lists 726 262 4117 as the workshop contact.",
-      "市文化目录提供的陶艺中心电话为 726 262 4117。"
+      "Cooperativa de artesanos del Centro Ceramista Valle de Bravo.",
+      "The Centro Ceramista Valle de Bravo artisans’ cooperative runs the workshop.",
+      "工坊由巴耶德布拉沃陶艺中心的工匠合作社运营。"
     ],
     "photo": "https://sic.cultura.gob.mx/ficha.php?table=casa_artesania&table_id=507",
     "hours": [
@@ -40,17 +40,27 @@
     ]
   },
   "espacio-odiseo": {
-    "source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf",
-    "address": "Parque Santa María Ahuacatlán 10, Valle de Bravo"
+    "source": "https://espacioodisea.org/",
+    "address": "Parque Santa María 10, esquina Ameyal, Santa María Ahuacatlán, Valle de Bravo",
+    "photo": "https://espacioodisea.org/",
+    "map_name": "Espacio Odisea",
+    "operator": [
+      "Espacio Odisea es la organización sin fines de lucro que opera el centro de aprendizaje ciudadano.",
+      "Espacio Odisea is the nonprofit that runs the community learning centre.",
+      "社区学习中心由非营利机构 Espacio Odisea 运营。"
+    ],
+    "previous_source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf"
   },
   "gaspart-studio": {
-    "source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf",
+    "source": "https://www.gaspartstudio.com/inicio",
     "address": "Espinazo del Diablo 80, Otumba, Valle de Bravo",
     "operator": [
-      "Gaspar Téllez y Fatimah Aranera imparten ebanistería y cerámica, respectivamente.",
-      "Gaspar Téllez teaches woodworking and Fatimah Aranera teaches ceramics.",
-      "加斯帕尔·特列斯和法蒂玛·阿拉内拉分别教授木工和陶艺。"
-    ]
+      "Gaspart Studio organiza las clases de ebanistería y cerámica de Gaspar Téllez y Fatimah Aranera.",
+      "Gaspart Studio runs the woodworking and ceramics classes led by Gaspar Téllez and Fatimah Aranera.",
+      "木作和陶艺课程由 Gaspart Studio 运营，教师分别是加斯帕尔·特列斯和法蒂玛·阿拉内拉。"
+    ],
+    "photo": "https://www.gaspartstudio.com/inicio",
+    "previous_source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf"
   },
   "proyecto-panoramica": {
     "source": "https://turismo.valledebravo.gob.mx/assets/MAPA_DE_RUTA_CULTURAL.pdf",
@@ -102,23 +112,53 @@
       "Consulta las tarifas en el enlace de visita.",
       "See visitor information for current prices.",
       "费用请查看参观信息。"
-    ]
+    ],
+    "operator": [
+      "Nane Wenhammar dirige su taller de tintes naturales y recibe visitas con cita.",
+      "Nane Wenhammar runs her natural-dye workshop and receives visitors by appointment.",
+      "天然染色工坊由纳内·温哈马尔主持，参观需预约。"
+    ],
+    "map_name": "Taller Nane Wenhammar"
   },
   "estacion-ferrocarril-el-oro": {
     "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/3252",
-    "address": "Av. del Ferrocarril, Centro, El Oro de Hidalgo, Estado de México"
+    "address": "Av. del Ferrocarril, Centro, El Oro de Hidalgo, Estado de México",
+    "visitor_contact": [
+      "El INAH documenta la antigua estación. Para la salida del tranvía, dirígete al prestador en la misma avenida.",
+      "INAH documents the old station. For tram departures, contact the operator on the same avenue.",
+      "旧火车站建筑由墨西哥国家人类学与历史研究所记录。旅游电车班次请向同一条大道上的运营方查询。"
+    ]
   },
   "tiro-norte-el-oro": {
     "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_el_oro.pdf#page=38",
-    "photo": "https://www.reforma.com/viaja-al-pasado-minero-en-el-pueblo-magico-el-oro/ar2013723"
+    "photo": "https://www.reforma.com/viaja-al-pasado-minero-en-el-pueblo-magico-el-oro/ar2013723",
+    "visitor_contact": [
+      "La Dirección de Turismo de El Oro es el punto de consulta para organizar la visita al castillete.",
+      "El Oro’s tourism office is a point of contact for planning a visit to the headframe.",
+      "参观井架的安排可向埃尔奥罗旅游部门查询。"
+    ]
   },
   "presa-victoria": {
     "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_el_oro.pdf#page=38",
     "photo": "https://commons.wikimedia.org/wiki/File:Presa_Victoria_de_El_Oro.jpg",
-    "photographer": "Alitzel Gwyneth Nava González"
+    "photographer": "Alitzel Gwyneth Nava González",
+    "visitor_contact": [
+      "Consulta con el prestador del recorrido de El Oro las condiciones de llegada a la ribera de la Presa Victoria.",
+      "Check shoreline access for Victoria Reservoir with the El Oro tour operator.",
+      "维多利亚水库的岸边到达安排，可向埃尔奥罗游线运营方查询。"
+    ]
   },
   "mercado-el-oro": {
-    "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_el_oro.pdf#page=38"
+    "source": "https://www.eloromexico.gob.mx/mejoraregulatoria/tramites2025/DESARROLLOECONOMICO/3LICENCIA.pdf#page=3",
+    "operator": [
+      "Mercado municipal de El Oro. La Dirección de Desarrollo Económico del Ayuntamiento atiende en la planta alta.",
+      "El Oro’s municipal market houses the town’s Economic Development Office upstairs.",
+      "这座市场是埃尔奥罗市政市场，市政府经济发展处在楼上办公。"
+    ],
+    "photo": "https://lugares.inah.gob.mx/es/node/6150",
+    "map_name": "Mercado Municipal Álvaro Obregón",
+    "address": "Avenida del Ferrocarril, Centro, El Oro de Hidalgo, Estado de México",
+    "previous_source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_el_oro.pdf#page=38"
   },
   "mina-dos-estrellas": {
     "source": "https://sic.gob.mx/ficha.php?table=museo&table_id=1125",
@@ -150,7 +190,12 @@
   "casa-santa-claus-tlalpujahua": {
     "source": "https://sic.gob.mx/ficha.php?table=casa_artesania&table_id=373",
     "address": "Allende 10, Centro, CP 61060, Tlalpujahua, Michoacán de Ocampo",
-    "photo": "https://cnnespanol.cnn.com/2023/12/23/tlalpujahua-pueblo-mexico-esferas-navidad-orix"
+    "photo": "https://cnnespanol.cnn.com/2023/12/23/tlalpujahua-pueblo-mexico-esferas-navidad-orix",
+    "operator": [
+      "La Casa de Santa Claus atiende su establecimiento particular de esferas.",
+      "The Casa de Santa Claus runs this privately operated ornament shop.",
+      "这家售卖圣诞挂球的店铺由圣诞老人之家独立经营。"
+    ]
   },
   "cosmovitral": {
     "source": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=51",
@@ -342,19 +387,45 @@
     ]
   },
   "exconvento-san-juan-bautista": {
-    "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_metepec.pdf#page=7",
-    "photo": "https://www.reforma.com/descubre-en-familia-el-pueblo-magico-de-metepec/ar2037027"
+    "source": "https://catalogonacionalmhi.inah.gob.mx/consulta_publica/generarPdfDetallePublico/30206#page=2",
+    "photo": "https://www.reforma.com/descubre-en-familia-el-pueblo-magico-de-metepec/ar2037027",
+    "visitor_contact": [
+      "Para acceso al templo, consulta a la parroquia de San Juan Bautista. El INAH documenta el conjunto histórico.",
+      "Ask San Juan Bautista parish about access to the church. INAH documents the historic complex.",
+      "教堂开放安排可向圣若翰洗者堂区查询。旧修道院建筑群由墨西哥国家人类学与历史研究所记录。"
+    ],
+    "previous_source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_metepec.pdf#page=7"
   },
   "calvario-metepec": {
-    "source": "https://arquidiocesistoluca.org.mx/templo-del-calvario-de-metepec/"
+    "source": "https://arquidiocesistoluca.org.mx/templo-del-calvario-de-metepec/",
+    "visitor_contact": [
+      "La Arquidiócesis de Toluca documenta el templo. Consulta el acceso interior con la comunidad del templo.",
+      "The Archdiocese of Toluca documents the church. Ask the local church community about interior access.",
+      "托卢卡总教区提供礼拜堂的历史介绍，内部开放安排可向当地教堂团体查询。"
+    ],
+    "map_name": "Templo del Calvario de Metepec"
   },
   "mercado-artesanias-metepec": {
     "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_metepec.pdf#page=7",
-    "photo": "https://x.com/MetepecGobierno/status/1967241935980265830"
+    "photo": "https://x.com/MetepecGobierno/status/1967241935980265830",
+    "visitor_contact": [
+      "El Ayuntamiento de Metepec informa sobre el mercado artesanal. Cada taller o puesto atiende sus propias ventas.",
+      "Metepec’s town hall publishes visitor information for the craft market. Each workshop or stall handles its own sales.",
+      "梅特佩克市政府发布手工艺市场信息，商品由各作坊或摊位独立销售。"
+    ],
+    "map_name": "Centro de Exposición y Venta Artesanal Árbol de la Vida"
   },
   "parque-bicentenario-metepec": {
-    "source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_metepec.pdf#page=7",
-    "photo": "https://miescaparate.com.mx/parque-bicentenario-metepec/"
+    "source": "https://copladem.edomex.gob.mx/sites/copladem.edomex.gob.mx/files/pdf/Planes%20y%20programas/Mpales-2025-2027/PDM_2025-2027_METEPEC.pdf#page=98",
+    "photo": "https://miescaparate.com.mx/parque-bicentenario-metepec/",
+    "operator": [
+      "La Secretaría del Medio Ambiente y Desarrollo Sostenible del Estado de México administra este parque ambiental.",
+      "The State of Mexico Department of Environment and Sustainable Development manages this environmental park.",
+      "二百周年环境公园由墨西哥州环境与可持续发展厅管理。"
+    ],
+    "address": "Aquiles Serdán s/n, Barrio del Espíritu Santo, 52140 Metepec, Estado de México",
+    "map_name": "Parque Ambiental Bicentenario",
+    "previous_source": "https://turismo.edomex.gob.mx/sites/turismo.edomex.gob.mx/files/files/pdf/Catalogos%20experiencias/cat_metepec.pdf#page=7"
   },
   "zacango": {
     "source": "https://cepanaf.edomex.gob.mx/",
