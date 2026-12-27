@@ -1,5 +1,5 @@
 /* Service Worker – caché de la guía para acceso sin conexión */
-const VERSION = "cvdn-v2";
+const VERSION = "cvdn-v3";
 const CORE_ASSETS = [
   "/",
   "/index.html",
@@ -8,7 +8,6 @@ const CORE_ASSETS = [
   "/css/styles.css",
   "/js/main.js",
   "/js/i18n.js",
-  "/js/weather.js",
   "/manifest.webmanifest",
   "/images/cascada-velo-de-novia-vista-principal-1.jpg",
   "/images/cascada-velo-de-novia-salto-agua-1.jpg",
@@ -41,7 +40,6 @@ self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
   if (url.origin !== self.location.origin) return;
   if (url.pathname.startsWith("/api/")) {
-    // El clima siempre se intenta en línea; si falla se informa en la página.
     return;
   }
 

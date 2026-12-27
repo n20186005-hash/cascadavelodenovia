@@ -1,4 +1,4 @@
-/* Inicialización del clima y del modo sin conexión. */
+/* Inicialización del modo sin conexión. */
 (function () {
   "use strict";
 
@@ -15,9 +15,6 @@
       return;
     }
 
-    if (window.CVDNWeather) {
-      window.CVDNWeather.init(document.documentElement.lang);
-    }
 
     var isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
     if ("serviceWorker" in navigator && (location.protocol === "https:" || isLocal)) {
