@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 620" width="640" height="620">
+<title>Valle de Bravo · Avándaro · Amanalco</title>
+<rect width="640" height="620" rx="20" fill="#f4f2df"/>
+<path fill="#dfe8c9" d="M310 66Q377 25 464 52L484 115Q435 171 371 211L386 271 504 291Q568 345 545 428L465 534 374 606 260 596 223 559 304 516 339 435 342 373 389 326 351 288 358 224 306 183 267 130Z"/>
+<path fill="#b6dbe4" stroke="#648d9d" stroke-width="2" d="M0 91Q58 88 89 136Q118 169 128 176L112 189Q105 207 127 221Q157 233 164 193L180 187Q212 204 220 239L213 273 190 278 180 305 187 333 223 348 213 370 237 402 213 430 194 447 188 482 170 507 136 508Q93 484 105 454L86 423 56 420 36 436 0 446Z"/>
+<g fill="none" stroke="#738b5e" stroke-width="1.5" opacity=".5">
+<path d="M397 287Q459 272 501 308T513 388Q498 409 433 416M407 299Q451 285 482 313T496 377M471 438Q503 447 482 481T420 529M426 449Q463 429 454 468T404 508M331 567Q373 552 398 572M362 123Q394 87 459 79M461 265Q505 239 560 265M476 275Q508 257 541 268"/>
+</g>
+<g stroke="#73a5b5" stroke-width="2" fill="none" opacity=".65"><path d="M19 234q20-10 40 0t40 0m-85 44q20-10 40 0t40 0m-60 100q20-10 40 0t40 0m-3 69q13-7 27 0t28 0"/></g>
+<g fill="#27463f" font-family="system-ui, sans-serif">
+<text x="54" y="52" font-size="21" font-weight="700" text-anchor="middle">N</text>
+<path d="M54 61l-11 27 11-7 11 7z" fill="#27463f"/>
+<text x="86" y="345" font-size="19" font-weight="650">Presa de Valle</text>
+<text x="87" y="369" font-size="19" font-weight="650">de Bravo</text>
+<text x="269" y="202" font-size="19" font-weight="650">Valle de Bravo</text>
+<text x="394" y="352" font-size="19" font-weight="650">Monte Alto</text>
+<text x="313" y="470" font-size="19" font-weight="650">Avándaro</text>
+<text x="482" y="59" font-size="19" font-weight="650">Amanalco</text>
+</g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M301 226 Q314 243 288 263 L321 279 Q335 307 319 326" stroke="#8a3b49" stroke-width="4.5" stroke-dasharray="6 5"/>
+<path d="M432 386 Q458 442 359 497 Q317 550 253 535" stroke="#276741" stroke-width="4.5" stroke-dasharray="11 5"/>
+<path d="M149 167 Q201 157 231 210 Q262 244 235 279 L199 304" stroke="#175d92" stroke-width="4.5" stroke-dasharray="4 5"/>
+<path d="M304 376 Q300 400 272 406 Q241 405 231 380" stroke="#714c8a" stroke-width="4.5" stroke-dasharray="2 5"/>
+<path d="M401 146 Q457 107 531 94 Q601 132 543 225" stroke="#8b570d" stroke-width="4.5" stroke-dasharray="13 6 3 6"/>
+</g>
+<g font-family="system-ui, sans-serif">
+<g transform="translate(301 226)"><circle r="19" fill="#8a3b49" stroke="#fffdf6" stroke-width="3"/><text y="6.5" fill="white" text-anchor="middle" font-size="17" font-weight="750">1.1</text></g>
+<g transform="translate(288 263)"><circle r="19" fill="#8a3b49" stroke="#fffdf6" stroke-width="3"/><text y="6.5" fill="white" text-anchor="middle" font-size="17" font-weight="750">1.2</text></g>
+<g transform="translate(321 279)"><circle r="19" fill="#8a3b49" stroke="#fffdf6" stroke-width="3"/><text y="6.5" fill="white" text-anchor="middle" font-size="17" font-weight="750">1.3</text></g>
+<g transform="translate(319 326)"><circle r="19" fill="#8a3b49" stroke="#fffdf6" stroke-width="3"/><text y="6.5" fill="white" text-anchor="middle" font-size="17" font-weight="750">1.4</text></g>
+<g transform="translate(432 386)"><circle r="19" fill="#276741" stroke="#fffdf6" stroke-width="3"/><text y="6.5" fill="white" text-anchor="middle" font-size="17" font-weight="750">2.1</text></g>
+<g transform="translate(359 497)"><circle r="19" fill="#276741" stroke="#fffdf6" stroke-width="3"/><text y="6.5" fill="white" text-anchor="middle" font-size="17" font-weight="750">2.2</text></g>
+<g transform="translate(253 535)"><circle r="19" fill="#276741" stroke="#fffdf6" stroke-width="3"/><text y="6.5" fill="white" text-anchor="middle" font-size="17" font-weight="750">2.3</text></g>
+<g transform="translate(149 167)"><circle r="19" fill="#175d92" stroke="#fffdf6" stroke-width="3"/><text y="6.5" fill="white" text-anchor="middle" font-size="17" font-weight="750">3.1</text></g>
+<g transform="translate(235 279)"><circle r="19" fill="#175d92" stroke="#fffdf6" stroke-width="3"/><text y="6.5" fill="white" text-anchor="middle" font-size="17" font-weight="750">3.2</text></g>
+<g transform="translate(199 304)"><circle r="19" fill="#175d92" stroke="#fffdf6" stroke-width="3"/><text y="6.5" fill="white" text-anchor="middle" font-size="17" font-weight="750">3.3</text></g>
+<g transform="translate(304 376)"><circle r="19" fill="#714c8a" stroke="#fffdf6" stroke-width="3"/><text y="6.5" fill="white" text-anchor="middle" font-size="17" font-weight="750">4.1</text></g>
+<g transform="translate(272 406)"><circle r="19" fill="#714c8a" stroke="#fffdf6" stroke-width="3"/><text y="6.5" fill="white" text-anchor="middle" font-size="17" font-weight="750">4.2</text></g>
+<g transform="translate(231 380)"><circle r="19" fill="#714c8a" stroke="#fffdf6" stroke-width="3"/><text y="6.5" fill="white" text-anchor="middle" font-size="17" font-weight="750">4.3</text></g>
+<g transform="translate(401 146)"><circle r="19" fill="#8b570d" stroke="#fffdf6" stroke-width="3"/><text y="6.5" fill="white" text-anchor="middle" font-size="17" font-weight="750">5.1</text></g>
+<g transform="translate(531 94)"><circle r="19" fill="#8b570d" stroke="#fffdf6" stroke-width="3"/><text y="6.5" fill="white" text-anchor="middle" font-size="17" font-weight="750">5.2</text></g>
+<g transform="translate(543 225)"><circle r="19" fill="#8b570d" stroke="#fffdf6" stroke-width="3"/><text y="6.5" fill="white" text-anchor="middle" font-size="17" font-weight="750">5.3</text></g>
+</g>
+</svg>

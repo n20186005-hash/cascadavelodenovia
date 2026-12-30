@@ -1,0 +1,731 @@
+{
+  "copy": {
+    "es": {
+      "title": "Valle de Bravo y Velo de Novia en 5 rutas",
+      "seo": "Mapa de Valle de Bravo y Velo de Novia: 5 rutas",
+      "description": "Explora Valle de Bravo con cinco rutas por el centro, la presa y Velo de Novia. Elige paradas y consulta traslados, accesos y alternativas.",
+      "titles": [
+        "Mapa de Valle de Bravo y Velo de Novia en cinco rutas",
+        "De Ahuacatlán a Amanalco: rincones tranquilos de Valle de Bravo",
+        "Valle de Bravo en época seca: bosque, cascadas y lago",
+        "Valle de Bravo a pie: del mercado al atrio de Ahuacatlán",
+        "Dónde fotografiar el lago y las cascadas de Valle de Bravo",
+        "Cómo organizar Valle de Bravo: traslados, accesos y cinco rutas"
+      ],
+      "entry": "Mapa de Valle de Bravo y Velo de Novia",
+      "lead": "Elige una zona según el tiempo y el transporte que tengas. Recorre el centro histórico o Ahuacatlán a pie, dedica otra mañana al bosque y las cascadas, pasa por la ribera de la presa o reserva el día para conducir a Amanalco.",
+      "home": "Cascada Velo de Novia",
+      "nearby": "Qué ver cerca",
+      "language": "Idioma de la guía",
+      "contents": "En esta guía",
+      "skip": "Saltar al contenido",
+      "map": "Mapa e índice de paradas",
+      "mapAlt": "Mapa esquemático con la presa al oeste, La Peña al noroeste, el centro y Ahuacatlán en la ribera oriental, Avándaro al sur, Monte Alto al este y Amanalco hacia el noreste. Las cinco líneas numeradas se explican en el índice.",
+      "caption": "Mapa orientativo con el norte arriba. Los trazos enlazan paradas; para calles, accesos y cierres, usa las guías de cada lugar.",
+      "routes": "Cinco rutas para elegir",
+      "tipsTitle": "Antes de salir",
+      "faqTitle": "Preguntas frecuentes",
+      "sourcesTitle": "Fuentes para planear la visita",
+      "privacy": "Privacidad",
+      "privacyText": "El mapa y la guía se cargan desde este sitio. La página no carga solicitudes de publicidad ni analítica. Los enlaces abren otras páginas cuando los eliges.",
+      "checks": "Fuentes consultadas el 29 de diciembre de 2026. Verifica horarios, cierres y salidas para tu fecha.",
+      "tip": [
+        [
+          "Escoge la hora",
+          "El clima local suele ser lluvioso en verano. Empieza las salidas de bosque temprano y consulta el pronóstico oficial la víspera y el mismo día. Si hay avisos, cambia a una ruta urbana."
+        ],
+        [
+          "Confirma lo que depende del día",
+          "Contacta al museo, al parque o al operador antes de salir. En fines de semana y festivos, reserva con antelación el traslado de regreso y los servicios que tengan cupo. Reconfirma senderos y navegación el mismo día."
+        ],
+        [
+          "Traslados, pagos y conexión",
+          "Los autobuses salen de la Terminal Poniente de Ciudad de México. Reserva unas 2–3 h por trayecto, según la corrida. Lleva pesos para puestos y taxis y guarda el mapa sin conexión antes de ir al bosque. Si viajas desde el extranjero, revisa si tu cargador usa clavija tipo A/B y comprueba la cobertura de tu plan de datos."
+        ],
+        [
+          "Documentos y seguridad",
+          "Si llegas del extranjero, comprueba en el INM qué requisitos corresponden a tu nacionalidad, guarda copias offline del pasaporte y de la reserva y lleva los datos del seguro. Guarda el 911. Respeta los avisos de Protección Civil, pide permiso antes de fotografiar a personas y mantén silencio durante los oficios."
+        ]
+      ],
+      "faq": [
+        [
+          "¿Qué ruta conviene si solo tengo medio día?",
+          "Empieza con el centro histórico. Puedes desayunar en el mercado, caminar a la plaza y visitar el museo si está abierto. Si lo que buscas es el agua, ve directamente a la alameda y al muelle."
+        ],
+        [
+          "¿Puedo visitar Valle de Bravo y Velo de Novia sin coche?",
+          "Sí. Llega en autobús al pueblo, camina por el centro o Ahuacatlán y acuerda un taxi con regreso para el parque de la cascada. Para Amanalco y Corral de Piedra, reserva un traslado de ida y vuelta o usa coche."
+        ],
+        [
+          "¿Cuándo conviene caminar hacia la cascada?",
+          "Elige una mañana con condiciones estables y sendero habilitado. El verano húmedo puede traer más caudal y suelo resbaladizo. Con tormenta, cierre o crecida, usa la alternativa urbana."
+        ],
+        [
+          "¿Qué ruta es más sencilla con niños pequeños o si se suspende la navegación?",
+          "Haz el paseo de Ahuacatlán o limita la ruta lacustre a la alameda y la orilla. Si el museo está cerrado, conserva las dos paradas exteriores. Evita la subida rocosa de La Peña con carriola."
+        ]
+      ],
+      "sources": [
+        "Mapa turístico municipal",
+        "Museo Pagaza · Sistema de Información Cultural",
+        "Museo Arqueológico · Sistema de Información Cultural",
+        "Parque Estatal Monte Alto · CEPANAF",
+        "Cuencas protegidas · CONANP",
+        "Pronóstico oficial por municipio · SMN",
+        "Prevención ante lluvias · Protección Civil",
+        "Reglas de navegación de la presa · SEMAR",
+        "Capitanías de Puerto · SEMAR",
+        "Amanalco · Visit México",
+        "Corral de Piedra · Visit México",
+        "Acceso a Carmel Maranatha",
+        "Autobús desde Ciudad de México · Turismo municipal",
+        "Horarios y boletos · Zina-Bus",
+        "Requisitos para entrar a México · INM",
+        "Emergencias 911 · Estado de México"
+      ],
+      "transport": "Cómo llegar"
+    },
+    "en": {
+      "title": "Valle de Bravo and Velo de Novia in 5 routes",
+      "seo": "Valle de Bravo & Velo de Novia Map: 5 Routes",
+      "description": "Explore five routes around Valle de Bravo and Velo de Novia. Pick a walk or drive with stop-by-stop timings, access notes and rainy-day options.",
+      "titles": [
+        "Valle de Bravo and Velo de Novia in five mapped routes",
+        "Quiet stops from Ahuacatlán to Amanalco",
+        "Valle de Bravo in the drier months: forest, falls and lake",
+        "A Valle de Bravo walk from the market to Ahuacatlán",
+        "Where to photograph Valle de Bravo’s lake and waterfalls",
+        "How to plan Valle de Bravo: five routes, transport and access"
+      ],
+      "entry": "Valle de Bravo and Velo de Novia map",
+      "lead": "Choose one area based on your time and transport. Walk the historic centre or Ahuacatlán, spend another morning in the forest and at the waterfalls, head to the reservoir shore, or set aside a day to drive to Amanalco.",
+      "home": "Cascada Velo de Novia",
+      "nearby": "What to see nearby",
+      "language": "Guide language",
+      "contents": "On this page",
+      "skip": "Skip to content",
+      "map": "Map and stop index",
+      "mapAlt": "Schematic map with the reservoir to the west, La Peña to the northwest, the centre and Ahuacatlán on the eastern shore, Avándaro to the south, Monte Alto to the east and Amanalco to the northeast. The index explains the five numbered routes.",
+      "caption": "Schematic map with north at the top. The lines connect stops. Use each place guide for streets, entrances and closures.",
+      "routes": "Five routes to choose from",
+      "tipsTitle": "Before you go",
+      "faqTitle": "Frequently asked questions",
+      "sourcesTitle": "Sources for planning your visit",
+      "privacy": "Privacy",
+      "privacyText": "The map and guide load from this site. This page makes no advertising or analytics requests. Links open other pages when you follow them.",
+      "checks": "Sources checked on 29 December 2026. Confirm hours, closures and departures for your date.",
+      "tip": [
+        [
+          "Pick your timing",
+          "Summer is typically rainy here. Start forest outings early and check the official forecast the day before and again before leaving. If advisories are in effect, pick a town route."
+        ],
+        [
+          "Confirm what can change",
+          "Contact the museum, park or operator before setting out. For weekends and holidays, arrange return transport and capacity-limited services ahead of time. Confirm trail and boat access on the day."
+        ],
+        [
+          "Getting around, paying and staying connected",
+          "Buses leave Mexico City’s Terminal Poniente. Allow roughly 2–3 hours each way, depending on the service. Carry pesos for stalls and taxis and save an offline map before heading into the forest. International visitors should check Type A/B plug compatibility and their mobile data coverage."
+        ],
+        [
+          "Documents and safety",
+          "If arriving from abroad, check the INM requirements for your nationality, save offline copies of your passport and bookings, and carry your insurance details. Save 911. Follow Civil Protection advisories, ask before photographing people and stay quiet during services."
+        ]
+      ],
+      "faq": [
+        [
+          "What if I only have half a day?",
+          "Start in the historic centre. Have breakfast at the market, walk down to the square and visit the museum if it is open. If you came for the water, go straight to the Alameda and pier."
+        ],
+        [
+          "Can I visit Valle de Bravo and Velo de Novia without a car?",
+          "Yes. Take a bus to town, walk in the centre or Ahuacatlán, and arrange a taxi and pickup for the waterfall park. For Amanalco and Corral de Piedra, book a return transfer or use a car."
+        ],
+        [
+          "When is a good time to walk to the waterfall?",
+          "Choose a morning with stable conditions and an open trail. Summer rain can bring higher flows and slippery ground. Switch to a town route during storms, closures or rising water."
+        ],
+        [
+          "What is easiest with young children or if boats are suspended?",
+          "Walk Ahuacatlán or keep the lake route to the Alameda and the shore. If the museum is closed, keep the two outdoor stops. Skip La Peña’s rocky climb with a stroller."
+        ]
+      ],
+      "sources": [
+        "Municipal tourist map",
+        "Pagaza Museum · Cultural Information System",
+        "Archaeological Museum · Cultural Information System",
+        "Monte Alto State Park · CEPANAF",
+        "Protected watersheds · CONANP",
+        "Official town forecast · SMN",
+        "Rain safety · Civil Protection",
+        "Reservoir navigation rules · SEMAR",
+        "Port Authority directory · SEMAR",
+        "Amanalco · Visit Mexico",
+        "Corral de Piedra · Visit Mexico",
+        "Carmel Maranatha visitor contact",
+        "Bus from Mexico City · Municipal tourism",
+        "Timetables and tickets · Zina-Bus",
+        "Mexico entry requirements · INM",
+        "Emergency number 911 · State of Mexico"
+      ],
+      "transport": "Getting there"
+    },
+    "zh": {
+      "title": "巴耶-德布拉沃与新娘面纱瀑布 5 条路线",
+      "seo": "巴耶-德布拉沃旅游地图：新娘面纱瀑布与 5 条路线",
+      "description": "用地图挑选巴耶-德布拉沃五条主题路线，串联新娘面纱瀑布、湖岸、老城和阿马纳尔科。查看各站耗时、交通衔接及雨天备选。",
+      "titles": [
+        "巴耶-德布拉沃与新娘面纱瀑布五线地图",
+        "从阿瓦卡特兰到阿马纳尔科的清静去处",
+        "巴耶-德布拉沃较干季节的森林、瀑布与湖岸",
+        "巴耶-德布拉沃慢步走：从市政市场到阿瓦卡特兰",
+        "巴耶-德布拉沃拍照路线：湖湾、古树和瀑布",
+        "巴耶-德布拉沃怎么安排：五条路线、交通和入口"
+      ],
+      "entry": "巴耶-德布拉沃与新娘面纱瀑布地图",
+      "lead": "按空闲时间和交通方式选一片区域。可以步行逛老城或阿瓦卡特兰，选一个上午去森林和瀑布，到水库岸边看湖景，或留一天自驾去阿马纳尔科。",
+      "home": "新娘面纱瀑布",
+      "nearby": "周边景点",
+      "language": "指南语言",
+      "contents": "本页目录",
+      "skip": "跳转到正文",
+      "map": "地图与点位索引",
+      "mapAlt": "方位示意图。水库在西侧，La Peña 在西北，镇中心和阿瓦卡特兰沿东岸分布，阿万多罗在南侧，Monte Alto 在东侧，阿马纳尔科在东北侧。图中五条路线的编号见点位索引。",
+      "caption": "方位示意图，上方为北。连线标出游览顺序，实际道路、出入口和关闭情况请查看各站指南。",
+      "routes": "五条主题路线",
+      "tipsTitle": "出发前准备",
+      "faqTitle": "常见问题",
+      "sourcesTitle": "行程资料来源",
+      "privacy": "隐私",
+      "privacyText": "地图和指南由本站提供，页面不会发出广告或分析请求。点击链接后才会进入其他页面。",
+      "checks": "资料核对日期为 2026 年 12 月 29 日。请按自己的出行日期确认时间、关闭通知和班次。",
+      "tip": [
+        [
+          "挑合适的时段",
+          "当地夏季通常多雨。森林行程安排在上午，前一晚和当天早上都查官方预报。遇官方警报时改走城镇路线。"
+        ],
+        [
+          "确认当天开放",
+          "出发前联系博物馆、公园或运营者。周末和节假日提前落实返程以及有名额限制的服务。当天再核对步道和船班。"
+        ],
+        [
+          "交通、支付与上网",
+          "从墨西哥城西站（Terminal Poniente）乘大巴，按车次为单程留约 2–3 小时。备些墨西哥比索付小摊和出租车。进林前下载离线地图，国际游客可提前确认 A/B 型插头和移动数据覆盖。"
+        ],
+        [
+          "证件与安全",
+          "从境外入境时，按国籍查阅墨西哥国家移民局要求，离线备份护照与预订资料，带好保险信息。记下紧急号码 911，遵从民防提示，拍人物先征得同意，礼拜期间保持安静。"
+        ]
+      ],
+      "faq": [
+        [
+          "只有半天怎么安排？",
+          "初访可从老城人文线开始，市场吃早餐，步行到广场，博物馆开门就进去看看。想专程看水景，可以直接去滨水广场和码头。"
+        ],
+        [
+          "没有车能游巴耶-德布拉沃和新娘面纱瀑布吗？",
+          "可以。乘大巴到镇上，步行逛中心区或阿瓦卡特兰，再约出租车去瀑布并落实回程。去阿马纳尔科和 Corral de Piedra 可自驾或提前约往返接送。"
+        ],
+        [
+          "什么时候适合徒步去瀑布？",
+          "选天气稳定、步道开放的上午。夏季雨水可能增加流量，也会让步道湿滑。雷雨、河水上涨或关闭时，改走镇内路线。"
+        ],
+        [
+          "带小朋友或遇停航，哪条线省力？",
+          "选阿瓦卡特兰亲子线，或只走滨水广场和岸边。遇博物馆关闭仍可玩两个户外点，推婴儿车时跳过 La Peña 岩石上坡。"
+        ]
+      ],
+      "sources": [
+        "市旅游地图",
+        "帕加萨博物馆 · 墨西哥文化资料库",
+        "考古博物馆 · 墨西哥文化资料库",
+        "Monte Alto 州立公园 · 州公园管理机构",
+        "流域保护区 · 墨西哥自然保护区委员会",
+        "按市镇查询官方天气 · 墨西哥国家气象局",
+        "降雨防护提示 · 民防部门",
+        "水库航行规定 · 墨西哥海军主管机构",
+        "港务部门名录 · 墨西哥海军主管机构",
+        "阿马纳尔科 · 墨西哥旅游局",
+        "Corral de Piedra · 墨西哥旅游局",
+        "Carmel Maranatha 参观联系",
+        "墨西哥城大巴指引 · 市旅游部门",
+        "班次与车票 · Zina-Bus",
+        "墨西哥入境要求 · 国家移民局",
+        "紧急号码 911 · 墨西哥州政府"
+      ],
+      "transport": "交通指南"
+    }
+  },
+  "routes": [
+    {
+      "id": "cultura",
+      "color": "#8a3b49",
+      "dash": "6 5",
+      "stops": [
+        "mercado-municipal",
+        "jardin-central",
+        "parroquia",
+        "museo-pagaza"
+      ],
+      "points": [
+        [
+          301,
+          226
+        ],
+        [
+          288,
+          263
+        ],
+        [
+          321,
+          279
+        ],
+        [
+          319,
+          326
+        ]
+      ],
+      "es": [
+        "Centro histórico y cultura",
+        "2–3 h · A pie · Mercado Municipal → Museo Pagaza",
+        "Empieza con un desayuno en el mercado y acaba en la casa de Joaquín Arcadio Pagaza. Es un recorrido compacto para una primera mañana en el pueblo.",
+        [
+          [
+            "Mercado Municipal",
+            "25–40 min · Por la mañana. Empieza en Hidalgo. Entrada al mercado por cuenta propia y consumo aparte. Compara los puestos antes de sentarte."
+          ],
+          [
+            "Jardín Central",
+            "15–25 min · Baja a pie por Hidalgo, unos 5–10 min. El quiosco y los portales se recorren libremente."
+          ],
+          [
+            "Parroquia de San Francisco de Asís",
+            "15–25 min · Cruza desde el jardín, 1–3 min a pie. Mira las torres desde la plaza y entra solo cuando el culto lo permita."
+          ],
+          [
+            "Museo Joaquín Arcadio Pagaza",
+            "30–45 min · Camina 5–10 min hasta la calle Pagaza 201. Ve a media mañana y confirma horario y entrada en la ficha cultural, sobre todo en festivos."
+          ]
+        ],
+        "Deja el coche estacionado. El adoquín y las pendientes hacen que el regreso a la terminal tome más tiempo que la bajada.",
+        "Paseo autoguiado. Para una visita en grupo, consulta al museo antes de salir. Si está cerrado, dedica ese tiempo a los portales y la plaza."
+      ],
+      "en": [
+        "Old town and culture",
+        "2–3 hours · Walk · Municipal Market → Pagaza Museum",
+        "Start with breakfast at the market and finish at the former home of Joaquín Arcadio Pagaza. The compact walk fits a first morning in town.",
+        [
+          [
+            "Municipal Market",
+            "25–40 min · Morning. Start on Hidalgo. Walk in independently and pay for what you order. Take a look around before choosing where to eat."
+          ],
+          [
+            "Jardín Central",
+            "15–25 min · Walk downhill along Hidalgo for about 5–10 min. The bandstand and arcades are public spaces."
+          ],
+          [
+            "San Francisco de Asís Parish Church",
+            "15–25 min · Cross from the square on foot in 1–3 min. See the towers from the square and enter when services allow."
+          ],
+          [
+            "Joaquín Arcadio Pagaza Museum",
+            "30–45 min · Walk 5–10 min to Pagaza 201. Visit midmorning and use the cultural listing to check hours and admission, especially on public holidays."
+          ]
+        ],
+        "Leave the car parked. Cobbles and hills make the walk back to the bus station slower than the walk down.",
+        "Explore independently. For a group visit, contact the museum before setting out. If it is closed, spend longer at the arcades and square."
+      ],
+      "zh": [
+        "老城人文线",
+        "2–3 小时 · 步行 · 市场 → 帕加萨博物馆",
+        "从市场早餐开始，最后参观诗人华金·阿卡迪奥·帕加萨的故居。初到小镇，可以用一个上午走完。",
+        [
+          [
+            "市政市场",
+            "25–40 分钟 · 适合早上。由 Hidalgo 街进入，自由逛市场，吃喝另付。先看几家摊位再选早餐。"
+          ],
+          [
+            "中央花园",
+            "15–25 分钟 · 沿 Hidalgo 街下坡步行约 5–10 分钟。凉亭与拱廊是开放的公共空间。"
+          ],
+          [
+            "圣方济各堂",
+            "15–25 分钟 · 从广场穿过去约 1–3 分钟。先在外面看双塔，礼拜允许时再入内。"
+          ],
+          [
+            "华金·阿卡迪奥·帕加萨博物馆",
+            "30–45 分钟 · 步行约 5–10 分钟至 Pagaza 街 201 号。适合上午稍晚时参观，节假日尤其要通过文化部门页面核对时间和入场安排。"
+          ]
+        ],
+        "停车后全程步行。老城石板路和坡道较多，返回车站的上坡比来时慢。",
+        "适合自助游。团体出发前可联系博物馆，闭馆时把时间留给广场和拱廊。"
+      ]
+    },
+    {
+      "id": "bosque",
+      "color": "#276741",
+      "dash": "11 5",
+      "stops": [
+        "monte-alto",
+        "cascada-el-molino",
+        "@senderismo-y-miradores"
+      ],
+      "points": [
+        [
+          432,
+          386
+        ],
+        [
+          359,
+          497
+        ],
+        [
+          253,
+          535
+        ]
+      ],
+      "es": [
+        "Bosque y cascadas",
+        "4–5 h · Coche o taxi acordado · Monte Alto → Velo de Novia",
+        "Camina primero entre pinos y encinos y sigue después hacia Avándaro. Los tres accesos son distintos. Incluye una pausa para comer y margen para regresar.",
+        [
+          [
+            "Parque Estatal Monte Alto",
+            "70–100 min · Empieza temprano en la caseta de acceso. Consulta a CEPANAF y pregunta en sitio por el tramo peatonal abierto y sus condiciones. Haz ida y vuelta por la misma señalización."
+          ],
+          [
+            "Cascada El Molino",
+            "20–35 min · Baja en coche hacia Ruta del Bosque, unos 20–35 min según la caseta y el tráfico. Visita de día. Verifica el acceso y evita bajar por los escalones si están mojados."
+          ],
+          [
+            "Cascada Velo de Novia",
+            "60–90 min · Continúa por calles de Avándaro hasta el acceso del parque, unos 10–20 min en coche. Confirma acceso y posibles cobros de servicios. Sigue el sendero habilitado y vuelve de día."
+          ]
+        ],
+        "Si hay tormenta, aumento de caudal o cierre, evita los senderos de ribera y cruces de agua. Cambia las cascadas por el centro. En Monte Alto, pregunta por tramos compartidos con bicicletas.",
+        "Para ir sin coche propio, acuerda taxi de ida y recogida antes de salir. Confirma primero los accesos con Turismo municipal y la caseta del parque."
+      ],
+      "en": [
+        "Forest and waterfalls",
+        "4–5 hours · Car or prearranged taxi · Monte Alto → Velo de Novia",
+        "Walk among pines and oaks first, then drive towards Avándaro. Each stop has its own entrance. Allow a meal break and time to get back.",
+        [
+          [
+            "Monte Alto State Park",
+            "70–100 min · Start early at the park entrance. Check with CEPANAF and ask at the gate which walking trail is open and what condition it is in. Follow the same marked trail back."
+          ],
+          [
+            "El Molino Waterfall",
+            "20–35 min · Drive downhill towards Ruta del Bosque, about 20–35 min depending on the gate and traffic. Go in daylight. Check access and skip the steps if they are wet."
+          ],
+          [
+            "Velo de Novia Waterfall",
+            "60–90 min · Follow Avándaro streets to the park entrance, about 10–20 min by car. Check access and any service charges. Stay on the open trail and return before dark."
+          ]
+        ],
+        "If there is a storm, rising water or a closure, stay away from river paths and crossings. Switch to the town centre. At Monte Alto, ask which sections are shared with cyclists.",
+        "If you are travelling without a car, arrange a taxi and a pickup time before leaving. Check access first with municipal tourism and the park gate."
+      ],
+      "zh": [
+        "森林生态线",
+        "4–5 小时 · 自驾或约车 · Monte Alto → 新娘面纱瀑布",
+        "先走松栎林，再开往阿万多罗。三站各有入口，预留用餐及返程时间。",
+        [
+          [
+            "Monte Alto 州立公园",
+            "70–100 分钟 · 早上从公园值守入口出发。向州公园管理机构 CEPANAF 及入口工作人员确认开放步道和路况，沿同一条标记步道返回。"
+          ],
+          [
+            "El Molino 瀑布",
+            "20–35 分钟 · 开车下坡前往 Ruta del Bosque，视公园出口和交通约 20–35 分钟。白天到访，先确认入口可用，台阶湿滑时停止下行。"
+          ],
+          [
+            "新娘面纱瀑布",
+            "60–90 分钟 · 沿阿万多罗镇道路开往公园入口，约 10–20 分钟。确认开放及可能的服务费用，走允许通行的步道，天黑前返回。"
+          ]
+        ],
+        "遇雷雨、河水上涨或入口关闭，避开沿河步道和涉水点，改逛镇中心。在 Monte Alto 询问哪些步道与自行车共用。",
+        "没有自驾时，出发前约定出租车和返程接送。先向市旅游部门及公园入口问清当天开放情况。"
+      ]
+    },
+    {
+      "id": "lago",
+      "color": "#175d92",
+      "dash": "4 5",
+      "stops": [
+        "la-pena",
+        "alameda-bicentenario",
+        "muelle-municipal"
+      ],
+      "points": [
+        [
+          149,
+          167
+        ],
+        [
+          235,
+          279
+        ],
+        [
+          199,
+          304
+        ]
+      ],
+      "es": [
+        "Miradores y ribera",
+        "2–3 h en tierra · Taxi y paseo a pie · La Peña → Muelle Municipal",
+        "La presa de Valle de Bravo es la parada de agua de esta guía. Mira primero la península desde arriba y luego el lago desde el paseo público.",
+        [
+          [
+            "Mirador La Peña",
+            "45–70 min · Llega temprano y comprueba que la subida esté habilitada. Hay roca irregular y bordes expuestos. Si está mojado o no te sientes cómodo con la subida, empieza en la alameda."
+          ],
+          [
+            "Alameda Bicentenario",
+            "20–35 min · Desde el acceso de La Peña, calcula 10–20 min en taxi hacia el frente lacustre. Pasea de día por el espacio público habilitado y sigue cualquier desvío señalizado."
+          ],
+          [
+            "Muelle Municipal",
+            "25–40 min en tierra · Continúa hacia la Plaza del Ángel y el embarcadero, unos 5–10 min a pie. Desde la orilla puedes hacer la visita por tu cuenta. Si embarcas, añade el tiempo del paseo acordado."
+          ]
+        ],
+        "Deja el ascenso para suelo seco y buena luz. Ante oleaje, viento fuerte o limitaciones de la Capitanía de Puerto, quédate en la ribera y respeta los cierres.",
+        "Si quieres lancha, pregunta a un prestador autorizado por salida, duración, tarifa, regreso y chaleco de tu talla antes de pagar. El paseo en tierra funciona por sí solo."
+      ],
+      "en": [
+        "Lakefront and viewpoints",
+        "2–3 hours ashore · Taxi and walking · La Peña → Municipal Pier",
+        "The Valle de Bravo reservoir is the water stop on this inland itinerary. See the peninsula from above, then follow the public lakefront.",
+        [
+          [
+            "La Peña Viewpoint",
+            "45–70 min · Arrive early and check that the climb is open. Expect uneven rock and exposed edges. If it is wet or the climb feels uncomfortable, start at the Alameda."
+          ],
+          [
+            "Alameda Bicentenario",
+            "20–35 min · From the La Peña trail entrance, allow 10–20 min by taxi to the waterfront. Visit open public areas in daylight and follow posted diversions."
+          ],
+          [
+            "Municipal Pier",
+            "25–40 min ashore · Walk about 5–10 min towards Plaza del Ángel and the pier. Look out over the reservoir from shore at your own pace. If you board, add the trip time you agree on."
+          ]
+        ],
+        "Climb when the rock is dry and visibility is good. In rough water, strong wind or under Port Authority restrictions, stay ashore and follow closures.",
+        "For a boat ride, ask an authorised operator for the departure, duration, price, return point and a life jacket that fits before paying. The shore walk makes a full visit on its own."
+      ],
+      "zh": [
+        "湖岸观景线",
+        "岸上 2–3 小时 · 出租车加步行 · La Peña → 市政码头",
+        "这里的水景是内陆水库。先从半岛高处看湖湾走向，再沿公共湖岸散步。",
+        [
+          [
+            "La Peña 观景台",
+            "45–70 分钟 · 早到并确认登高通道开放。岩面不平，部分边缘临空。地面湿滑或不适合攀登时，直接从湖岸广场起步。"
+          ],
+          [
+            "二百周年滨水广场",
+            "20–35 分钟 · 从 La Peña 步道入口乘出租车到湖岸约 10–20 分钟。白天在开放的公共区域散步，遇施工绕行按现场标识走。"
+          ],
+          [
+            "市政码头",
+            "岸上 25–40 分钟 · 徒步约 5–10 分钟到天使广场和码头。可留在岸边自助观景，乘船需加上与经营者约定的时间。"
+          ]
+        ],
+        "等岩面干燥、能见度好再登高。遇大风、浪大或港务部门限航，遵守现场关闭措施并留在岸上。",
+        "如想乘船，付款前向持牌经营者确认开航、时长、价格、返回码头和适合体型的救生衣。岸上路线独立成行。"
+      ]
+    },
+    {
+      "id": "familia",
+      "color": "#714c8a",
+      "dash": "2 5",
+      "stops": [
+        "el-pino",
+        "santa-maria-ahuacatlan",
+        "museo-arqueologico"
+      ],
+      "points": [
+        [
+          304,
+          376
+        ],
+        [
+          272,
+          406
+        ],
+        [
+          231,
+          380
+        ]
+      ],
+      "es": [
+        "En familia por Ahuacatlán",
+        "1½–2½ h · A pie · El Pino → Museo Arqueológico",
+        "Tres paradas breves para familias que prefieren mirar, preguntar y descansar. El barrio permite recortar el recorrido sin depender de una lancha.",
+        [
+          [
+            "El Pino",
+            "15–25 min · Empieza de mañana en 5 de Mayo. Mira el ahuehuete desde el paso público y mantén libre la zona de raíces."
+          ],
+          [
+            "Templo de Santa María Ahuacatlán",
+            "15–25 min · Camina 5–10 min por el barrio. Busca el atrio y plantea la visita interior solo fuera de los oficios."
+          ],
+          [
+            "Museo Arqueológico de Valle de Bravo",
+            "30–50 min · Sigue hacia avenida Costera, unos 5–10 min a pie. Pregunta a los niños qué animal o cara distinguen en las piezas. El SIC indica entrada gratuita, pero su horario difiere del mapa municipal. Confirma la apertura con el recinto antes de ir."
+          ]
+        ],
+        "Hay adoquín y cambios de nivel. Si llevas carriola, comprueba los accesos y cruza avenida Costera por un paso habilitado. Deja un rato para una merienda.",
+        "Hazlo por tu cuenta. Verifica primero la apertura del museo. Si está cerrado, quédate en el barrio y prolonga la pausa junto al lago si el tiempo acompaña."
+      ],
+      "en": [
+        "Family walk in Ahuacatlán",
+        "1½–2½ hours · Walk · El Pino → Archaeological Museum",
+        "Three short stops with time to look, ask questions and rest. It is easy to shorten the neighbourhood walk without relying on a boat ride.",
+        [
+          [
+            "El Pino",
+            "15–25 min · Start in the morning on 5 de Mayo. See the old ahuehuete tree from the public path and stay off the roots."
+          ],
+          [
+            "Santa María Ahuacatlán Church",
+            "15–25 min · Walk through the neighbourhood for 5–10 min. Stop in the church forecourt and visit inside only when services allow."
+          ],
+          [
+            "Valle de Bravo Archaeological Museum",
+            "30–50 min · Walk about 5–10 min towards Avenida Costera. Ask children what faces or animals they can spot in the exhibits. The federal cultural listing says admission is free, but its hours differ from the municipal map. Check opening with the museum before setting out."
+          ]
+        ],
+        "Expect cobbles and changes in level. If you bring a stroller, check access and cross Avenida Costera at a designated crossing. Leave time for a snack.",
+        "Do the walk independently. Check the museum first. If it is closed, spend longer in the neighbourhood and take a lakeside break if the weather allows."
+      ],
+      "zh": [
+        "阿瓦卡特兰亲子线",
+        "1.5–2.5 小时 · 步行 · El Pino → 考古博物馆",
+        "三站都可以短暂停留，让孩子边找边看，中间留出休息时间。不必依赖游船，随时可以缩短行程。",
+        [
+          [
+            "El Pino 古树",
+            "15–25 分钟 · 早上从 5 de Mayo 街起步，在公共步道上观察古老的墨西哥落羽杉，避开树根保护区。"
+          ],
+          [
+            "圣玛丽亚·阿瓦卡特兰教堂",
+            "15–25 分钟 · 沿街区步行 5–10 分钟。先看教堂前庭，有礼拜时在外参观。"
+          ],
+          [
+            "巴耶-德布拉沃考古博物馆",
+            "30–50 分钟 · 往 Costera 大道步行约 5–10 分钟。让孩子从展品中找人脸或动物。联邦文化资料库标注免费，但开放时间与市级地图有出入，出发前向馆方确认。"
+          ]
+        ],
+        "街区有石板路和高低落差。推婴儿车时先看坡道，从指定过街点穿过 Costera 大道，安排时间吃点心。",
+        "适合自助步行。先确认博物馆开放，遇闭馆就在街区多走一会儿，天气好时到湖边休息。"
+      ]
+    },
+    {
+      "id": "campo",
+      "color": "#8b570d",
+      "dash": "13 6 3 6",
+      "stops": [
+        "maranatha",
+        "parroquia-san-jeronimo-amanalco",
+        "corral-de-piedra"
+      ],
+      "points": [
+        [
+          401,
+          146
+        ],
+        [
+          531,
+          94
+        ],
+        [
+          543,
+          225
+        ]
+      ],
+      "es": [
+        "Camino rural a Amanalco",
+        "5–7 h ida y vuelta · Coche · Valle de Bravo → Corral de Piedra",
+        "Sal por la carretera vía Amanalco. Combina una casa de oración, la cabecera de Amanalco y el parque del ejido. Deja la tarde suficiente para volver a Valle de Bravo con luz.",
+        [
+          [
+            "Carmel Maranatha",
+            "25–45 min · Unos 10–20 min en coche desde el centro hacia El Arco. El recinto está en la carretera vía Amanalco. Consulta a los carmelitas y visita en silencio las áreas permitidas."
+          ],
+          [
+            "Parroquia de San Jerónimo de Amanalco",
+            "30–60 min · Sigue por carretera hacia Amanalco de Becerra, unos 25–45 min. Ve al atrio y almuerza en el centro. La entrada al interior depende del culto."
+          ],
+          [
+            "Parque Ecoturístico Corral de Piedra",
+            "75–120 min · Desde la cabecera, calcula 20–35 min por el camino al parque. Confirma con el ejido el estado del último tramo, el acceso y las tarifas. Recorre solo las orillas y senderos habilitados."
+          ]
+        ],
+        "Regresa por carreteras principales indicadas en el navegador. Reserva 60–90 min para la vuelta desde el parque según la vía y el tráfico. Descarga el mapa antes de salir y evita atajos de tierra.",
+        "Si quieres una cabaña, pesca o un servicio de comida en el parque, confirma la disponibilidad con el ejido antes de conducir. Para una salida sin reserva, haz el atrio y comprueba el acceso de día con el parque."
+      ],
+      "en": [
+        "Country drive to Amanalco",
+        "5–7 hours round trip · Car · Valle de Bravo → Corral de Piedra",
+        "Take the road via Amanalco to a prayer centre, the town of Amanalco and a community-run park. Leave enough afternoon daylight to drive back to Valle de Bravo.",
+        [
+          [
+            "Carmel Maranatha",
+            "25–45 min · Drive about 10–20 min from central Valle towards El Arco. The prayer centre is on the road via Amanalco. Check with the Carmelites and keep quiet in visitor areas."
+          ],
+          [
+            "San Jerónimo Parish Church, Amanalco",
+            "30–60 min · Continue by road to Amanalco de Becerra, about 25–45 min. Visit the forecourt and have lunch in town. Interior access depends on services."
+          ],
+          [
+            "Corral de Piedra Ecotourism Park",
+            "75–120 min · Allow 20–35 min from the town centre on the road to the park. Ask the community operator about the final stretch, access and charges. Use open shore areas and marked trails."
+          ]
+        ],
+        "Return by the main roads shown on your navigation map. Allow 60–90 min from the park depending on the road and traffic. Download an offline map before leaving and avoid unpaved shortcuts.",
+        "For a cabin, fishing or a meal at the park, check availability with the community before driving. On a trip without bookings, visit the church forecourt and ask the park about day access."
+      ],
+      "zh": [
+        "阿马纳尔科乡野线",
+        "往返 5–7 小时 · 自驾 · 巴耶-德布拉沃 → Corral de Piedra",
+        "走经阿马纳尔科的公路，将静修院、阿马纳尔科镇中心与村社经营的生态公园串在一天。下午留出足够时间，在天黑前开回巴耶-德布拉沃。",
+        [
+          [
+            "Carmel Maranatha 静修院",
+            "25–45 分钟 · 从巴耶镇中心向 El Arco 开约 10–20 分钟，静修院在经阿马纳尔科的公路上。向加尔默罗会确认参访时间，在允许参观的区域保持安静。"
+          ],
+          [
+            "阿马纳尔科圣热罗尼莫堂",
+            "30–60 分钟 · 沿公路继续到阿马纳尔科镇中心约 25–45 分钟。看教堂前庭，在镇上吃午饭。教堂内部开放视礼拜而定。"
+          ],
+          [
+            "Corral de Piedra 生态公园",
+            "75–120 分钟 · 从镇中心按公园指示驾车约 20–35 分钟。向村社管理方确认最后一段路况、入场及收费，沿开放的岸边和标记步道走。"
+          ]
+        ],
+        "返程走导航所示主要公路，从公园回镇视道路和交通预留 60–90 分钟。出发前下载离线地图，避开土路捷径。",
+        "想住小木屋、钓鱼或在园内用餐，出发前向村社管理方确认。无需订活动的日游可逛教堂前庭，再向公园询问当日入场。"
+      ]
+    }
+  ],
+  "sourceUrls": [
+    "https://turismo.valledebravo.gob.mx/assets/MAPA_VALLE_DE_BRAVO.pdf",
+    "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=281",
+    "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=1472",
+    "https://cepanaf.edomex.gob.mx/sites/cepanaf.edomex.gob.mx/files/files/Monte%20Alto.pdf",
+    "https://simec.conanp.gob.mx/informacion/ficha/41?reg=7",
+    "https://smn.conagua.gob.mx/es/pronostico-del-tiempo-por-municipios",
+    "https://www.proteccioncivil.gob.mx/work/models/ProteccionCivil/swbcalendario_ElementoSeccion/592/TRIPTICO_LLUVIAS_IMP..PDF",
+    "https://sidof.segob.gob.mx/notas/docFuente/5596025",
+    "https://www.gob.mx/semar%7Cunaman/documentos/directorio-de-las-capitanias-de-puerto",
+    "https://visitmexico.com/en/destino/17786/amanalco-de-becerra-pueblo-con-encanto",
+    "https://visitmexico.com/es/destino/2797/parque-ecoturistico-corral-de-piedra",
+    "https://carmelmaranatha.wixsite.com/ocd-en-valle/contacto",
+    "https://turismo.valledebravo.gob.mx/ruta-cdmx-valle-de-bravo.html",
+    "https://www.autobuseszinacantepec.com.mx/",
+    "https://www.gob.mx/inm/documentos/paises-y-regiones-que-no-requieren-visa-para-viajar-a-mexico?idiom=es",
+    "https://edomex.gob.mx/emergencias_911"
+  ]
+}

@@ -1590,4 +1590,27 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cascadavelodenovia.com/que-ver-cerca/ruta-avandaro-acatitlan-amanalco/" />
   </url>
 <!-- nearby-guides:end -->
+<!-- valle-map:start -->
+  <url>
+    <loc>https://cascadavelodenovia.com/que-ver-cerca/mapa-valle-de-bravo/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cascadavelodenovia.com/que-ver-cerca/mapa-valle-de-bravo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cascadavelodenovia.com/en/que-ver-cerca/mapa-valle-de-bravo/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://cascadavelodenovia.com/zh/que-ver-cerca/mapa-valle-de-bravo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cascadavelodenovia.com/que-ver-cerca/mapa-valle-de-bravo/" />
+  </url>
+  <url>
+    <loc>https://cascadavelodenovia.com/en/que-ver-cerca/mapa-valle-de-bravo/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cascadavelodenovia.com/que-ver-cerca/mapa-valle-de-bravo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cascadavelodenovia.com/en/que-ver-cerca/mapa-valle-de-bravo/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://cascadavelodenovia.com/zh/que-ver-cerca/mapa-valle-de-bravo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cascadavelodenovia.com/que-ver-cerca/mapa-valle-de-bravo/" />
+  </url>
+  <url>
+    <loc>https://cascadavelodenovia.com/zh/que-ver-cerca/mapa-valle-de-bravo/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cascadavelodenovia.com/que-ver-cerca/mapa-valle-de-bravo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cascadavelodenovia.com/en/que-ver-cerca/mapa-valle-de-bravo/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://cascadavelodenovia.com/zh/que-ver-cerca/mapa-valle-de-bravo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cascadavelodenovia.com/que-ver-cerca/mapa-valle-de-bravo/" />
+  </url>
+<!-- valle-map:end -->
 </urlset>

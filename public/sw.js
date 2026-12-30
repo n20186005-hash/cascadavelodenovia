@@ -43,6 +43,11 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
+  // El mapa usa la red para evitar sustituirlo por la portada sin conexión.
+  if (/^\/(?:en\/|zh\/)?que-ver-cerca\/mapa-valle-de-bravo(?:\/index\.html|\/)?$/.test(url.pathname)) {
+    return;
+  }
+
   event.respondWith(
     caches.match(event.request).then((cached) => {
       const network = fetch(event.request)
