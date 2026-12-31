@@ -1,11 +1,13 @@
 /* Service Worker – caché de la guía para acceso sin conexión */
-const VERSION = "cvdn-v3";
+const VERSION = "cvdn-v4";
 const CORE_ASSETS = [
   "/",
   "/index.html",
   "/en/",
   "/zh/",
   "/css/styles.css",
+  "/css/analytics-consent.css",
+  "/js/analytics-consent.js",
   "/js/main.js",
   "/js/i18n.js",
   "/manifest.webmanifest",
@@ -21,7 +23,7 @@ self.addEventListener("install", (event) => {
   event.waitUntil(
     caches
       .open(VERSION)
-      .then((cache) => cache.addAll(CORE_ASSETS))
+      .then((cache) => cache.addAll(CORE_ASSETS.map((path) => new Request(path, { cache: "reload" }))))
       .then(() => self.skipWaiting())
   );
 });
@@ -49,8 +51,8 @@ self.addEventListener("fetch", (event) => {
   }
 
   event.respondWith(
-    caches.match(event.request).then((cached) => {
-      const network = fetch(event.request)
+    caches.match(event.request, { cacheName: VERSION }).then((cached) => {
+      const network = fetch(event.request, event.request.mode === "navigate" ? { cache: "no-cache" } : {})
         .then((response) => {
           if (response && response.ok && !url.pathname.startsWith("/api/")) {
             const copy = response.clone();
@@ -63,7 +65,7 @@ self.addEventListener("fetch", (event) => {
           if (event.request.mode === "navigate") {
             const locale = url.pathname.split("/")[1];
             const homepage = locale === "en" || locale === "zh" ? `/${locale}/` : "/index.html";
-            return caches.match(homepage);
+            return caches.match(homepage, { cacheName: VERSION });
           }
           return new Response("", { status: 503, statusText: "Sin conexión" });
         });

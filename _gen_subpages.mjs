@@ -1001,13 +1001,8 @@ function buildHead(slug, page, lang) {
   ${JSON.stringify(faqSchema, null, 2)}
   </script>
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-HXM22WWPKP');
-  </script>
+  <link rel="stylesheet" href="/css/analytics-consent.css">
+  <script defer src="/js/analytics-consent.js"></script>
 </head>`;
 }
 

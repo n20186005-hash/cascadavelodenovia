@@ -1,0 +1,31 @@
+.site-foot .analytics-privacy {
+  margin-top: 1.5rem;
+  overflow-wrap: anywhere;
+}
+.analytics-privacy summary {
+  cursor: pointer;
+  padding-block: 0.8rem;
+  font-weight: bold;
+}
+.analytics-privacy p {
+  max-width: 72ch;
+  margin: 0 0 0.75rem;
+}
+.analytics-privacy button {
+  background: #fff;
+  color: #12332c;
+  font: inherit;
+  min-height: 48px;
+  padding: 0.5rem 1rem;
+  border: 1px solid currentColor;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  margin: 0.25rem 0.75rem 0.25rem 0;
+}
+.analytics-privacy :focus-visible {
+  outline: 3px solid #ffe392;
+  outline-offset: 3px;
+}
+@media (max-width: 36rem) {
+  .analytics-privacy button { width: 100%; margin-inline: 0; }
+}
