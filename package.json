@@ -9,6 +9,12 @@
     "deploy": "wrangler deploy",
     "serve:static": "python -m http.server 8080 --directory public"
   },
+  "overrides": {
+    "miniflare": {
+      "ws": "8.23.4",
+      "undici": "7.30.5"
+    }
+  },
   "devDependencies": {
     "wrangler": "^4.0.0"
   }
